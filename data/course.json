@@ -1,0 +1,1028 @@
+{
+  "v": 1,
+  "engine": "1.0.0",
+  "build": {
+    "at": "2026-12-09T15:09:49Z",
+    "version": "2027.1.0",
+    "commit": "eab2c83"
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "langs": [
+    "en"
+  ],
+  "alt": {},
+  "course": {
+    "id": "ds-406",
+    "code": "DS-406",
+    "version": "2027.1.0",
+    "title": "Measuring the Impact of Data and AI Programmes",
+    "tagline": "Show whether a data or AI programme worked, how sure you are, and what to do next",
+    "description": "Participants evaluate three programmes of the fictional Al-Rawdah Municipal Services Authority: a drafting assistant rolled out in phases to 24 permit offices, a citizen service chatbot and a data-sharing platform. They turn claims into outcome measures, design a trial for a rollout still to come, estimate the effect of one that has happened while correcting for the keenest offices adopting first, carry the uncertainty into a value case, and brief a panel playing the executive committee on whether to stop, continue or scale. DS-302 and DS-303 teach the methods; this course applies them to programmes.",
+    "track": "data-science",
+    "track_name": "Data Science Track",
+    "level": 400,
+    "badge": {
+      "name": "Data Science",
+      "level": "Expert"
+    },
+    "audience": "Specialists. Data scientists who have completed the level 300 core and practicum, or can show equivalent work: an analysis they led from question to recommendation and defended.",
+    "prerequisites": [
+      "DS-302 Online Experiments and A/B Testing",
+      "DS-303 Causal Inference from Observational Data",
+      "Estimates a difference-in-differences model and reads an event-study plot",
+      "Runs a power calculation by simulation"
+    ],
+    "url": "https://sdaiaacademy.github.io/ds-406/",
+    "repo": "SDAIAAcademy/ds-406",
+    "home": "../index.html",
+    "format": "intensive",
+    "format_note": "Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task",
+    "shape": "4 teaching days + capstone day",
+    "hours": {
+      "instruction": 6,
+      "lab": 7,
+      "guided_self_study": 6,
+      "assessment": 1,
+      "capstone": 6,
+      "total": 26
+    },
+    "unit": "day",
+    "outcomes": [
+      {
+        "id": "LO1",
+        "text": "Prepare an outcome framework that separates activity, speed, quality and value and links each measure to a programme claim, given the programme charter and the operational data available",
+        "level": "Applied",
+        "evidence": "a logic model and a measure table with source and owner"
+      },
+      {
+        "id": "LO2",
+        "text": "Design an evaluation for a programme before rollout, choosing among randomised, stepped-wedge and encouragement designs and setting unit, duration and power, given the constraint that every office receives the tool within a year",
+        "level": "Performance",
+        "evidence": "a measurement plan with a power simulation, fixed before the capstone data are released"
+      },
+      {
+        "id": "LO3",
+        "text": "Estimate the effect of a completed rollout while correcting for selection into adoption, and test the result's sensitivity, given a weekly panel of 24 offices in which the keenest adopted first",
+        "level": "Performance",
+        "evidence": "a notebook with an event-study plot, the naive comparison for contrast, effects by office and citizen group, and a sensitivity table"
+      },
+      {
+        "id": "LO4",
+        "text": "Build a value case that carries the effect's uncertainty through costs, benefits and break-even, given an effect interval, licence and review costs and adoption rates",
+        "level": "Performance",
+        "evidence": "a simulated return distribution with the probability of breaking even"
+      },
+      {
+        "id": "LO5",
+        "text": "Evaluate an impact report from a vendor or internal team and decide whether it supports scaling, given a report with seeded flaws such as a self-selected pilot and a survey-only outcome",
+        "level": "Performance",
+        "evidence": "a graded review and a scaling decision memo"
+      },
+      {
+        "id": "LO6",
+        "text": "Present programme impact to leadership with uncertainty in plain words and one clear recommendation, given a panel playing the executive committee",
+        "level": "Performance",
+        "evidence": "a two-page brief and a ten-minute briefing scored on a rubric"
+      }
+    ],
+    "case_study": {
+      "name": "Al-Rawdah Municipal Services Authority",
+      "summary": "Al-Rawdah Municipal Services Authority is a fictional municipal authority with 24 permit offices and three programmes: Sayigh, a drafting assistant rolled out in phases with five volunteer offices first; Mujib, a citizen service chatbot tested with a randomised text-message encouragement; and Manhal, a data-sharing platform still to be rolled out. Participants work as its head of programme evaluation on a synthetic 52-week panel of 24 offices and three applicant groups, generated with a fixed seed, with planted selection into adoption, a fading effect, spillover to neighbouring offices and harm to one applicant group, so every estimate can be checked against the truth."
+    },
+    "days": [
+      {
+        "id": "day1",
+        "kind": "day",
+        "n": 1,
+        "number": 1,
+        "label": "Day 1",
+        "title": "What would show it worked",
+        "subtitle": "",
+        "shape": "4 sessions · 4 labs",
+        "deck": "../slides/day1.html",
+        "md": "../slides/day1.md",
+        "url": "https://sdaiaacademy.github.io/ds-406/slides/day1.html",
+        "sessions": [
+          {
+            "n": 1,
+            "label": "Session 1",
+            "title": "Claims, logic models and estimands",
+            "summary": "From a charter's claims to a logic model and one estimand per claim",
+            "outcomes": [
+              "Separate inputs, activities, outputs, outcomes and impact in a logic model",
+              "Write an estimand per claim: population, unit, outcome, contrast and horizon",
+              "Spot claims that no data could test"
+            ],
+            "lo": [
+              "LO1"
+            ],
+            "minutes": 50,
+            "lab": {
+              "id": "1.1",
+              "title": "Charter to logic model and estimands",
+              "summary": "Turn the programme charter into a logic model with one estimand per claim, then mark which claims the available data can test.",
+              "minutes": 25,
+              "href": "../labs/D1_1_logic_model.ipynb",
+              "steps": [
+                {
+                  "text": "Read the charter and list the claims",
+                  "minutes": 4
+                },
+                {
+                  "text": "The logic model, five levels",
+                  "minutes": 7
+                },
+                {
+                  "text": "One estimand per claim",
+                  "minutes": 9
+                },
+                {
+                  "text": "Which claims can the data test?",
+                  "minutes": 5
+                }
+              ],
+              "stretch": "A logic model for Mujib from its charter paragraph"
+            }
+          },
+          {
+            "n": 2,
+            "label": "Session 2",
+            "title": "Outcomes that matter",
+            "summary": "Activity, speed, quality and value, and the rework that activity counts hide",
+            "outcomes": [
+              "Classify a measure as activity, speed, quality or value",
+              "Compute rework and its cost from case data",
+              "Write a measure table with source and owner"
+            ],
+            "lo": [
+              "LO1"
+            ],
+            "minutes": 50,
+            "lab": {
+              "id": "1.2",
+              "title": "From activity counts to outcome measures",
+              "summary": "Replace five activity counts with outcome measures, including rework and error cost, and write the measure table with source and owner.",
+              "minutes": 25,
+              "href": "../labs/D1_2_outcome_measures.ipynb",
+              "steps": [
+                {
+                  "text": "The five activity counts on the vendor dashboard",
+                  "minutes": 4
+                },
+                {
+                  "text": "Speed: minutes per decision and days to decision",
+                  "minutes": 6
+                },
+                {
+                  "text": "Quality: returns for correction within 30 days",
+                  "minutes": 5
+                },
+                {
+                  "text": "Value: the cost of rework in riyals",
+                  "minutes": 5
+                },
+                {
+                  "text": "The measure table with source and owner",
+                  "minutes": 5
+                }
+              ],
+              "stretch": "Find an office whose drafts rose while its returns rose too"
+            }
+          },
+          {
+            "n": 3,
+            "label": "Session 3",
+            "title": "Measuring quality by blind review",
+            "summary": "Sampled decisions rated without knowing how they were drafted, and how far raters agree",
+            "outcomes": [
+              "Design a blind-rating plan: sample, rubric, raters, blinding",
+              "Compute percent agreement and Cohen's kappa",
+              "Show what an unblinded rating adds"
+            ],
+            "lo": [
+              "LO1"
+            ],
+            "minutes": 50,
+            "lab": {
+              "id": "1.3",
+              "title": "A blind-rating plan and rater agreement",
+              "summary": "Design a blind-rating plan for permit decisions and compute rater agreement on 40 rated cases, then compare the blind ratings with a manager's unblinded ones.",
+              "minutes": 25,
+              "href": "../labs/D1_3_blind_review.ipynb",
+              "steps": [
+                {
+                  "text": "The plan: sample, rubric, blinding",
+                  "minutes": 6
+                },
+                {
+                  "text": "Percent agreement and kappa on 40 cases",
+                  "minutes": 7
+                },
+                {
+                  "text": "Weighted kappa and the lenient rater",
+                  "minutes": 6
+                },
+                {
+                  "text": "Blind against unblinded",
+                  "minutes": 6
+                }
+              ],
+              "stretch": "How many rated cases for a kappa interval no wider than 0.2?"
+            }
+          },
+          {
+            "n": 4,
+            "label": "Session 4",
+            "title": "Perceived versus measured gains",
+            "summary": "What officers say they saved against what the logs show, office by office",
+            "outcomes": [
+              "Explain why self-reported savings exceed measured ones",
+              "Compute each office's measured change against offices not yet using the tool",
+              "Report both and say which one decides"
+            ],
+            "lo": [
+              "LO1"
+            ],
+            "minutes": 50,
+            "lab": {
+              "id": "1.4",
+              "title": "Self-reports against the logs",
+              "summary": "Compare self-reported time savings with logged handling times for the same offices, and find where the gap is largest.",
+              "minutes": 25,
+              "href": "../labs/D1_4_perceived_measured.ipynb",
+              "steps": [
+                {
+                  "text": "The survey: minutes saved as reported",
+                  "minutes": 4
+                },
+                {
+                  "text": "Measured: each office against not-yet offices",
+                  "minutes": 9
+                },
+                {
+                  "text": "The gap, office by office",
+                  "minutes": 6
+                },
+                {
+                  "text": "Who over-reports, and why",
+                  "minutes": 6
+                }
+              ],
+              "stretch": "Who answered the survey? Response rates by office"
+            }
+          }
+        ]
+      },
+      {
+        "id": "day2",
+        "kind": "day",
+        "n": 2,
+        "number": 2,
+        "label": "Day 2",
+        "title": "Design before the rollout",
+        "subtitle": "",
+        "shape": "4 sessions · 4 labs",
+        "deck": "../slides/day2.html",
+        "md": "../slides/day2.md",
+        "url": "https://sdaiaacademy.github.io/ds-406/slides/day2.html",
+        "sessions": [
+          {
+            "n": 1,
+            "label": "Session 1",
+            "title": "Units, clusters and design effects",
+            "summary": "Which unit to randomise, and what clustering costs in sample size",
+            "outcomes": [
+              "Choose a randomisation unit that contains spillover and matches the rollout",
+              "Estimate the intraclass correlation from data before the rollout",
+              "Turn a design effect into an effective sample size"
+            ],
+            "lo": [
+              "LO2"
+            ],
+            "minutes": 50,
+            "lab": {
+              "id": "2.1",
+              "title": "The unit and the design effect for Manhal",
+              "summary": "Choose the randomisation unit for Manhal and estimate the design effect from the intraclass correlation of eight weeks of applications.",
+              "minutes": 25,
+              "href": "../labs/D2_1_design_effect.ipynb",
+              "steps": [
+                {
+                  "text": "Three candidate units, and what leaks between them",
+                  "minutes": 5
+                },
+                {
+                  "text": "The intraclass correlation from eight weeks",
+                  "minutes": 8
+                },
+                {
+                  "text": "Design effect and effective sample size",
+                  "minutes": 6
+                },
+                {
+                  "text": "What 24 offices can detect",
+                  "minutes": 6
+                }
+              ],
+              "stretch": "The intraclass correlation from a mixed model"
+            }
+          },
+          {
+            "n": 2,
+            "label": "Session 2",
+            "title": "Stepped-wedge rollouts",
+            "summary": "When every office gets the tool within a year, randomise the order",
+            "outcomes": [
+              "Lay out a stepped-wedge schedule that meets a rollout deadline",
+              "Simulate the power of a stepped-wedge plan with office and week effects",
+              "Compare it with a parallel cluster trial over the same weeks"
+            ],
+            "lo": [
+              "LO2"
+            ],
+            "minutes": 50,
+            "lab": {
+              "id": "2.2",
+              "title": "Power of a six-step stepped wedge",
+              "summary": "Simulate the power of a six-step stepped-wedge plan across 24 offices for Manhal, and compare it with a parallel trial of 12 offices against 12.",
+              "minutes": 25,
+              "href": "../labs/D2_2_stepped_wedge.ipynb",
+              "steps": [
+                {
+                  "text": "The schedule: 24 offices, six steps",
+                  "minutes": 5
+                },
+                {
+                  "text": "Simulate one trial and estimate the effect",
+                  "minutes": 7
+                },
+                {
+                  "text": "Power over many simulated trials",
+                  "minutes": 8
+                },
+                {
+                  "text": "Against a parallel trial of 12 and 12",
+                  "minutes": 5
+                }
+              ],
+              "stretch": "A time trend nobody planned for"
+            }
+          },
+          {
+            "n": 3,
+            "label": "Session 3",
+            "title": "When use cannot be forced",
+            "summary": "Randomise the invitation, not the use, and estimate the effect among compliers",
+            "outcomes": [
+              "Explain an encouragement design and who the compliers are",
+              "Estimate intention to treat, take-up and the complier effect",
+              "Say why comparing users with non-users misleads"
+            ],
+            "lo": [
+              "LO2"
+            ],
+            "minutes": 50,
+            "lab": {
+              "id": "2.3",
+              "title": "Mujib's effect among compliers",
+              "summary": "Estimate the chatbot's effect among compliers from a randomised encouragement of 20,000 applicants, and compare it with users against non-users.",
+              "minutes": 25,
+              "href": "../labs/D2_3_encouragement.ipynb",
+              "steps": [
+                {
+                  "text": "Users against non-users",
+                  "minutes": 4
+                },
+                {
+                  "text": "Intention to treat",
+                  "minutes": 5
+                },
+                {
+                  "text": "Take-up: the first stage",
+                  "minutes": 5
+                },
+                {
+                  "text": "The complier effect and its interval",
+                  "minutes": 7
+                },
+                {
+                  "text": "Who the estimate is about",
+                  "minutes": 4
+                }
+              ],
+              "stretch": "Calls to the contact centre as a second outcome"
+            }
+          },
+          {
+            "n": 4,
+            "label": "Session 4",
+            "title": "The measurement plan",
+            "summary": "Fix the outcome, the analysis and the decision rule before any data arrive",
+            "outcomes": [
+              "Fix the primary outcome, analysis and stopping rule before data",
+              "State the result that would change the decision",
+              "Write data terms and the notice to measured staff"
+            ],
+            "lo": [
+              "LO2"
+            ],
+            "minutes": 50,
+            "lab": {
+              "id": "2.4",
+              "title": "The measurement plan for Manhal",
+              "summary": "Write the primary outcome, analysis, stopping rule, the result that would change the decision and the notice to measured staff, then fingerprint the plan.",
+              "minutes": 25,
+              "href": "../labs/D2_4_measurement_plan.ipynb",
+              "steps": [
+                {
+                  "text": "Primary outcome and analysis",
+                  "minutes": 6
+                },
+                {
+                  "text": "Stopping rule and the result that changes the decision",
+                  "minutes": 6
+                },
+                {
+                  "text": "Data terms: purpose, minimisation, retention",
+                  "minutes": 6
+                },
+                {
+                  "text": "The notice to staff",
+                  "minutes": 4
+                },
+                {
+                  "text": "Fingerprint the plan",
+                  "minutes": 3
+                }
+              ],
+              "stretch": "A plan for Mujib's next encouragement wave"
+            }
+          }
+        ]
+      },
+      {
+        "id": "day3",
+        "kind": "day",
+        "n": 3,
+        "number": 3,
+        "label": "Day 3",
+        "title": "After the rollout",
+        "subtitle": "",
+        "shape": "4 sessions · 4 labs",
+        "deck": "../slides/day3.html",
+        "md": "../slides/day3.md",
+        "url": "https://sdaiaacademy.github.io/ds-406/slides/day3.html",
+        "sessions": [
+          {
+            "n": 1,
+            "label": "Session 1",
+            "title": "Selection into adoption",
+            "summary": "The keenest offices adopted first, so simple comparisons flatter the tool",
+            "outcomes": [
+              "Explain how keen units adopting first bias a comparison",
+              "Show the bias of adopter against non-adopter and before-after comparisons",
+              "Name what an estimator must hold fixed"
+            ],
+            "lo": [
+              "LO3"
+            ],
+            "minutes": 50,
+            "lab": {
+              "id": "3.1",
+              "title": "How the naive comparison overstates",
+              "summary": "Show how comparing adopters with non-adopters, and pilot offices before and after, overstates Sayigh's effect against the known truth.",
+              "minutes": 25,
+              "href": "../labs/D3_1_selection.ipynb",
+              "steps": [
+                {
+                  "text": "Who adopted first",
+                  "minutes": 5
+                },
+                {
+                  "text": "Adopters against non-adopters",
+                  "minutes": 6
+                },
+                {
+                  "text": "Before and after in the pilot offices",
+                  "minutes": 7
+                },
+                {
+                  "text": "The two biases side by side",
+                  "minutes": 7
+                }
+              ],
+              "stretch": "Match on minutes before the rollout: does it fix it?"
+            }
+          },
+          {
+            "n": 2,
+            "label": "Session 2",
+            "title": "The phased rollout as evidence",
+            "summary": "Group-time effects with not-yet-treated offices as controls, and the event study",
+            "outcomes": [
+              "Estimate group-time effects with not-yet-treated offices as controls",
+              "Read an event study for anticipation and pre-trends",
+              "Contrast the result with two-way fixed effects"
+            ],
+            "lo": [
+              "LO3"
+            ],
+            "minutes": 50,
+            "lab": {
+              "id": "3.2",
+              "title": "Staggered estimate and event study",
+              "summary": "Estimate the effect with a staggered-adoption estimator, using offices not yet treated as controls, plot the event study and contrast it with two-way fixed effects.",
+              "minutes": 25,
+              "href": "../labs/D3_2_staggered_rollout.ipynb",
+              "steps": [
+                {
+                  "text": "The training week and the base window",
+                  "minutes": 4
+                },
+                {
+                  "text": "One cohort by hand",
+                  "minutes": 6
+                },
+                {
+                  "text": "All cohorts, aggregated, with a bootstrap interval",
+                  "minutes": 6
+                },
+                {
+                  "text": "The event-study plot",
+                  "minutes": 6
+                },
+                {
+                  "text": "Two-way fixed effects for contrast",
+                  "minutes": 3
+                }
+              ],
+              "stretch": "Offices never treated in the window as the only controls"
+            }
+          },
+          {
+            "n": 3,
+            "label": "Session 3",
+            "title": "Who gains and who loses",
+            "summary": "Effects by office and applicant group, and the harm an average can hide",
+            "outcomes": [
+              "Estimate effects by office size, region and applicant group",
+              "Find harm to one group hidden by the average",
+              "Report subgroup results without fishing"
+            ],
+            "lo": [
+              "LO3"
+            ],
+            "minutes": 50,
+            "lab": {
+              "id": "3.3",
+              "title": "Effects by office and citizen group",
+              "summary": "Estimate effects by office size, region and citizen group (individual, business and developer applicants) and check whether the average hides harm to one group.",
+              "minutes": 25,
+              "href": "../labs/D3_3_who_gains.ipynb",
+              "steps": [
+                {
+                  "text": "Minutes by office size and region",
+                  "minutes": 6
+                },
+                {
+                  "text": "Minutes and returns by applicant group",
+                  "minutes": 7
+                },
+                {
+                  "text": "The harm the average hides",
+                  "minutes": 6
+                },
+                {
+                  "text": "A subgroup table that is honest about chance",
+                  "minutes": 6
+                }
+              ],
+              "stretch": "Days to decision by applicant group"
+            }
+          },
+          {
+            "n": 4,
+            "label": "Session 4",
+            "title": "Effects that spill or fade",
+            "summary": "Novelty that wears off, neighbours that benefit, and the sensitivity table",
+            "outcomes": [
+              "Test whether an effect fades after the first weeks",
+              "Test for spillover to untreated neighbouring offices",
+              "Build a sensitivity table for the main estimate"
+            ],
+            "lo": [
+              "LO3"
+            ],
+            "minutes": 50,
+            "lab": {
+              "id": "3.4",
+              "title": "Fading, spillover and the sensitivity table",
+              "summary": "Test whether the effect decays after eight weeks or spills to neighbouring offices, correct the controls, and build the sensitivity table.",
+              "minutes": 25,
+              "href": "../labs/D3_4_fade_spill.ipynb",
+              "steps": [
+                {
+                  "text": "Early against late weeks",
+                  "minutes": 6
+                },
+                {
+                  "text": "Spillover to untreated offices in the same region",
+                  "minutes": 7
+                },
+                {
+                  "text": "Correct the controls and estimate again",
+                  "minutes": 5
+                },
+                {
+                  "text": "The sensitivity table",
+                  "minutes": 7
+                }
+              ],
+              "stretch": "A novelty test on the last cohort alone"
+            }
+          }
+        ]
+      },
+      {
+        "id": "day4",
+        "kind": "day",
+        "n": 4,
+        "number": 4,
+        "label": "Day 4",
+        "title": "From estimate to decision",
+        "subtitle": "",
+        "shape": "4 sessions · 4 labs",
+        "deck": "../slides/day4.html",
+        "md": "../slides/day4.md",
+        "url": "https://sdaiaacademy.github.io/ds-406/slides/day4.html",
+        "sessions": [
+          {
+            "n": 1,
+            "label": "Session 1",
+            "title": "Value with uncertainty",
+            "summary": "A value case as a distribution of outcomes, with the chance of breaking even",
+            "outcomes": [
+              "Express a value case as a distribution, not a point",
+              "Propagate an effect interval through costs and benefits",
+              "Find the probability of breaking even and the break-even adoption rate"
+            ],
+            "lo": [
+              "LO4"
+            ],
+            "minutes": 50,
+            "lab": {
+              "id": "4.1",
+              "title": "A value case as a distribution",
+              "summary": "Propagate the effect interval through costs and benefits, find the probability of breaking even and the break-even adoption rate.",
+              "minutes": 25,
+              "href": "../labs/D4_1_value_case.ipynb",
+              "steps": [
+                {
+                  "text": "Inputs and their uncertainty",
+                  "minutes": 5
+                },
+                {
+                  "text": "One year's net value, simulated",
+                  "minutes": 8
+                },
+                {
+                  "text": "The probability of breaking even",
+                  "minutes": 5
+                },
+                {
+                  "text": "The break-even adoption rate",
+                  "minutes": 7
+                }
+              ],
+              "stretch": "Which input matters most? A one-at-a-time table"
+            }
+          },
+          {
+            "n": 2,
+            "label": "Session 2",
+            "title": "A programme view for leadership",
+            "summary": "One screen with targets, intervals and what would have happened without the tool",
+            "outcomes": [
+              "Choose the few numbers a committee needs to decide",
+              "Show targets, intervals and a counterfactual line on one screen",
+              "Avoid views that present activity as success"
+            ],
+            "lo": [
+              "LO6",
+              "LO4"
+            ],
+            "minutes": 50,
+            "lab": {
+              "id": "4.2",
+              "title": "One screen for the committee",
+              "summary": "Design a one-screen view with targets, intervals and a counterfactual line for the executive committee.",
+              "minutes": 25,
+              "href": "../labs/D4_2_programme_view.ipynb",
+              "steps": [
+                {
+                  "text": "What the committee decides, and the four numbers",
+                  "minutes": 5
+                },
+                {
+                  "text": "Observed against the counterfactual line",
+                  "minutes": 8
+                },
+                {
+                  "text": "Intervals and the target",
+                  "minutes": 6
+                },
+                {
+                  "text": "Quality by group and the value case",
+                  "minutes": 6
+                }
+              ],
+              "stretch": "The same view as a Quarto page"
+            }
+          },
+          {
+            "n": 3,
+            "label": "Session 3",
+            "title": "Reviewing an impact report",
+            "summary": "Grade a vendor's claims against the evidence and decide whether they support scaling",
+            "outcomes": [
+              "Find the seeded flaws in an impact report",
+              "Grade each claim as supported, partly supported or unsupported",
+              "Re-run claims from the data and write the decision memo"
+            ],
+            "lo": [
+              "LO5"
+            ],
+            "minutes": 50,
+            "lab": {
+              "id": "4.3",
+              "title": "Review the vendor's report",
+              "summary": "Mark the seeded flaws in a vendor impact report, grade each claim, re-run two claims from the data and write the scaling decision memo.",
+              "minutes": 25,
+              "href": "../labs/D4_3_report_review.ipynb",
+              "steps": [
+                {
+                  "text": "Read the report and mark the flaws",
+                  "minutes": 7
+                },
+                {
+                  "text": "Grade each claim",
+                  "minutes": 6
+                },
+                {
+                  "text": "Re-run two claims from the data",
+                  "minutes": 7
+                },
+                {
+                  "text": "The scaling decision memo",
+                  "minutes": 5
+                }
+              ],
+              "stretch": "What evidence would have made R1 sound?"
+            }
+          },
+          {
+            "n": 4,
+            "label": "Session 4",
+            "title": "Stop, continue or scale",
+            "summary": "One recommendation, its conditions, and uncertainty in plain words",
+            "outcomes": [
+              "Write a two-page brief with one recommendation",
+              "Say uncertainty in plain words",
+              "Rehearse a three-minute version"
+            ],
+            "lo": [
+              "LO6"
+            ],
+            "minutes": 50,
+            "lab": {
+              "id": "4.4",
+              "title": "The brief and its three-minute version",
+              "summary": "Draft the two-page brief and rehearse a three-minute version with a partner.",
+              "minutes": 25,
+              "href": "../labs/D4_4_brief.ipynb",
+              "steps": [
+                {
+                  "text": "The recommendation and its conditions",
+                  "minutes": 5
+                },
+                {
+                  "text": "What we know, in numbers with intervals",
+                  "minutes": 7
+                },
+                {
+                  "text": "Uncertainty in plain words",
+                  "minutes": 5
+                },
+                {
+                  "text": "The three-minute version",
+                  "minutes": 5
+                },
+                {
+                  "text": "Rehearse with a partner",
+                  "minutes": 3
+                }
+              ],
+              "stretch": "Answer the committee's hardest question in two sentences"
+            }
+          }
+        ]
+      },
+      {
+        "id": "capstone",
+        "kind": "capstone",
+        "n": 5,
+        "number": null,
+        "label": "Capstone",
+        "title": "Capstone: the impact briefing",
+        "subtitle": "A seven-minute briefing to the executive committee, three minutes of questions, one estimate re-run live",
+        "shape": "",
+        "deck": "../slides/capstone.html",
+        "md": "../slides/capstone.md",
+        "url": "https://sdaiaacademy.github.io/ds-406/slides/capstone.html",
+        "sessions": []
+      }
+    ],
+    "capstone": {
+      "summary": "An impact evaluation and value case for one of three synthetic programmes, or an approved, anonymised employer programme, in a public repository whose README reports estimates with intervals, then a ten-minute briefing with questions",
+      "submission": "A public GitHub repository link. Its README reports the estimates with 95% intervals, the value case with the probability of breaking even, and the recommendation; the repository holds the measurement plan with its fingerprint and the date it was fixed, before the data were released, the notebook, the sensitivity table and the two-page brief. Then a ten-minute briefing to a panel playing the executive committee, questions included, in which the participant re-runs one estimate the panel selects.",
+      "talk_minutes": 7,
+      "qa_minutes": 3,
+      "rubric": [
+        {
+          "criterion": "Design",
+          "weight": 25
+        },
+        {
+          "criterion": "Analysis",
+          "weight": 25
+        },
+        {
+          "criterion": "Value case",
+          "weight": 15
+        },
+        {
+          "criterion": "Communication",
+          "weight": 25
+        },
+        {
+          "criterion": "Reproducibility",
+          "weight": 10
+        }
+      ]
+    },
+    "labs": {
+      "kind": "notebooks",
+      "base": "labs/"
+    },
+    "tools": [
+      {
+        "slot": "Analysis language and notebooks",
+        "examples": [
+          "Python with Jupyter or marimo",
+          "R with Quarto"
+        ]
+      },
+      {
+        "slot": "Panel and difference-in-differences estimation",
+        "examples": [
+          "linearmodels",
+          "statsmodels",
+          "did for R",
+          "fixest for R"
+        ]
+      },
+      {
+        "slot": "Power and value simulation",
+        "examples": [
+          "NumPy",
+          "R",
+          "a spreadsheet with scenario tables"
+        ]
+      },
+      {
+        "slot": "Programme views and briefs",
+        "examples": [
+          "Quarto",
+          "Apache Superset",
+          "Metabase"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "group": "Programme evaluation and measured gains",
+        "items": [
+          {
+            "title": "HM Treasury: The Magenta Book, central government guidance on evaluation",
+            "url": "https://www.gov.uk/government/publications/the-magenta-book"
+          },
+          {
+            "title": "METR (2025): Measuring the impact of early-2025 AI on experienced open-source developer productivity",
+            "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
+          },
+          {
+            "title": "Brynjolfsson, Li and Raymond: Generative AI at work (NBER working paper 31161)",
+            "url": "https://www.nber.org/papers/w31161"
+          }
+        ]
+      },
+      {
+        "group": "Designs before the rollout",
+        "items": [
+          {
+            "title": "Hussey and Hughes (2007): Design and analysis of stepped wedge cluster randomized trials, Contemporary Clinical Trials",
+            "url": "https://doi.org/10.1016/j.cct.2006.05.007"
+          },
+          {
+            "title": "Hemming, Haines, Chilton, Girling and Lilford (2015): The stepped wedge cluster randomised trial: rationale, design, analysis, and reporting, BMJ",
+            "url": "https://doi.org/10.1136/bmj.h391"
+          },
+          {
+            "title": "Angrist, Imbens and Rubin (1996): Identification of causal effects using instrumental variables, JASA",
+            "url": "https://doi.org/10.1080/01621459.1996.10476902"
+          }
+        ]
+      },
+      {
+        "group": "Estimating a rollout that happened",
+        "items": [
+          {
+            "title": "Callaway and Sant'Anna (2021): Difference-in-differences with multiple time periods, Journal of Econometrics",
+            "url": "https://doi.org/10.1016/j.jeconom.2020.12.001"
+          },
+          {
+            "title": "Goodman-Bacon (2021): Difference-in-differences with variation in treatment timing, Journal of Econometrics",
+            "url": "https://doi.org/10.1016/j.jeconom.2021.03.014"
+          },
+          {
+            "title": "Rambachan and Roth (2023): A more credible approach to parallel trends, Review of Economic Studies",
+            "url": "https://doi.org/10.1093/restud/rdad018"
+          }
+        ]
+      },
+      {
+        "group": "Tools",
+        "items": [
+          {
+            "title": "linearmodels documentation",
+            "url": "https://bashtage.github.io/linearmodels/"
+          },
+          {
+            "title": "statsmodels: cohens_kappa",
+            "url": "https://www.statsmodels.org/stable/generated/statsmodels.stats.inter_rater.cohens_kappa.html"
+          },
+          {
+            "title": "did for R (CRAN)",
+            "url": "https://cran.r-project.org/package=did"
+          },
+          {
+            "title": "fixest for R (CRAN)",
+            "url": "https://cran.r-project.org/package=fixest"
+          },
+          {
+            "title": "marimo",
+            "url": "https://marimo.io/"
+          },
+          {
+            "title": "Quarto",
+            "url": "https://quarto.org/"
+          },
+          {
+            "title": "Apache Superset",
+            "url": "https://superset.apache.org/"
+          },
+          {
+            "title": "Metabase",
+            "url": "https://www.metabase.com/"
+          }
+        ]
+      },
+      {
+        "group": "National references",
+        "items": [
+          {
+            "title": "AI Adoption Framework (SDAIA)",
+            "url": "https://sdaia.gov.sa/en/SDAIA/about/Files/AIAdoptionFramework.pdf"
+          },
+          {
+            "title": "Data Management and Personal Data Protection Standards (National Data Management Office, SDAIA)",
+            "url": "https://sdaia.gov.sa/en/SDAIA/about/Documents/DataManagementPersonalDataProtectionStandards.pdf"
+          },
+          {
+            "title": "Personal Data Protection Law (SDAIA)",
+            "url": "https://sdaia.gov.sa/en/SDAIA/about/Documents/PersonalDataProtectionLaw.pdf"
+          },
+          {
+            "title": "Implementing Regulation of the Personal Data Protection Law (SDAIA)",
+            "url": "https://sdaia.gov.sa/en/SDAIA/about/Documents/ImplementingRegulationPersonalDataProtectionLaw.pdf"
+          },
+          {
+            "title": "AI Ethics Principles (SDAIA)",
+            "url": "https://sdaia.gov.sa/en/SDAIA/about/Documents/ai-principles.pdf"
+          }
+        ]
+      }
+    ]
+  }
+}

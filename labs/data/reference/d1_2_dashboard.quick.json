@@ -1,0 +1,37 @@
+{
+ "__frame__": {
+  "columns": [
+   "weeks 1-26",
+   "weeks 27-52"
+  ],
+  "index": [
+   "drafts_generated",
+   "logins",
+   "templates_used",
+   "chat_prompts",
+   "training_hours"
+  ],
+  "data": [
+   [
+    12434,
+    40396
+   ],
+   [
+    7108,
+    22692
+   ],
+   [
+    7456,
+    24195
+   ],
+   [
+    29898,
+    96985
+   ],
+   [
+    1002,
+    324
+   ]
+  ]
+ }
+}

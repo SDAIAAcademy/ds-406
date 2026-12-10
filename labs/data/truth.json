@@ -1,0 +1,77 @@
+{
+ "seed": 406,
+ "att_minutes_overall": -7.053,
+ "att_minutes_by_event_week": {
+  "0": -4.54,
+  "1": -7.112,
+  "2": -9.405,
+  "3": -9.461,
+  "4": -9.369,
+  "5": -9.346,
+  "6": -9.406,
+  "7": -9.318,
+  "8": -9.444,
+  "9": -8.667,
+  "10": -7.894,
+  "11": -7.699,
+  "12": -7.086,
+  "13": -6.919,
+  "14": -6.842,
+  "15": -6.514,
+  "16": -6.464,
+  "17": -6.254,
+  "18": -6.224,
+  "19": -6.112,
+  "20": -6.023,
+  "21": -6.047,
+  "22": -5.982,
+  "23": -5.963,
+  "24": -5.856,
+  "25": -5.994,
+  "26": -5.922
+ },
+ "att_minutes_weeks_0_7": -8.494,
+ "att_minutes_weeks_8_plus": -6.539,
+ "att_minutes_pilot_weeks_12_17": -8.96,
+ "att_minutes_treated_weeks_27_30": -7.776,
+ "rework_effect_by_group": {
+  "individual": 0.03,
+  "business": -0.012,
+  "developer": -0.01
+ },
+ "minutes_multiplier_by_group": {
+  "individual": 0.6,
+  "business": 1.0,
+  "developer": 1.2
+ },
+ "minutes_multiplier_by_size": {
+  "small": 1.25,
+  "medium": 1.0,
+  "large": 0.85
+ },
+ "wait_days_effect_medium_office": -1.2,
+ "spillover_minutes_per_share_treated": -1.0,
+ "keenest_offices": [
+  "PO-23",
+  "PO-13",
+  "PO-01",
+  "PO-18",
+  "PO-10"
+ ],
+ "mujib_complier_share": 0.22,
+ "mujib_effect_compliers": -0.08,
+ "manhal_office_sd": 2.3,
+ "manhal_residual_sd": 6.2,
+ "manhal_icc": 0.121,
+ "vendor_numbers": {
+  "r1_pre": 53.057,
+  "r1_post": 43.517,
+  "r1_pct": 17.981,
+  "r2": 20.78,
+  "r3": 10284,
+  "r4": 0.8,
+  "r5": 4.028,
+  "r6": 58.743,
+  "r7": 3.433
+ }
+}

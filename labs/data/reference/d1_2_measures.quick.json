@@ -1,0 +1,70 @@
+{
+ "__frame__": {
+  "columns": [
+   "measure",
+   "kind",
+   "claim",
+   "definition",
+   "source",
+   "owner"
+  ],
+  "index": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "data": [
+   [
+    "officer minutes per decision",
+    "speed",
+    "C1",
+    "decision-weighted mean handling minutes, by office-week",
+    "case management system",
+    "director of permit offices"
+   ],
+   [
+    "days to decision",
+    "speed",
+    "C2",
+    "days from complete application to signed decision",
+    "case management system",
+    "director of permit offices"
+   ],
+   [
+    "return rate within 30 days",
+    "quality",
+    "C3",
+    "decisions returned for correction within 30 days / decisions, by applicant group",
+    "case management system",
+    "quality unit"
+   ],
+   [
+    "blind-rated quality",
+    "quality",
+    "C3",
+    "mean rubric score of sampled decisions, raters blind to drafting",
+    "blind review (Lab 1.3)",
+    "head of programme evaluation"
+   ],
+   [
+    "cost per 100 decisions",
+    "value",
+    "C5",
+    "100 x (minutes x SAR 2.6 + return rate x SAR 180)",
+    "case management system and finance",
+    "finance directorate"
+   ],
+   [
+    "weekly active officers",
+    "activity",
+    "C4",
+    "officers with at least one draft in the week / officers",
+    "Sayigh logs",
+    "Nasaq Analytics, reported to the chief data office"
+   ]
+  ]
+ }
+}

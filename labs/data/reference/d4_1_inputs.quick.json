@@ -1,0 +1,10 @@
+{
+ "decisions": 140511,
+ "decisions_by_group": {
+  "business": 49023,
+  "developer": 28292,
+  "individual": 63196
+ },
+ "use_measured": 0.765885664224869,
+ "fixed_cost": 1630000
+}

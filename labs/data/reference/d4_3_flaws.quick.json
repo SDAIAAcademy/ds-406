@@ -1,0 +1,26 @@
+{
+ "R1": [
+  "BEFORE_AFTER",
+  "NOVELTY"
+ ],
+ "R2": [
+  "SELF_REPORT"
+ ],
+ "R3": [
+  "ACTIVITY"
+ ],
+ "R4": [
+  "UNBLINDED"
+ ],
+ "R5": [
+  "SELF_REPORT",
+  "ACTIVITY"
+ ],
+ "R6": [
+  "SELECTION",
+  "NOVELTY"
+ ],
+ "R7": [
+  "EXTRAPOLATION"
+ ]
+}

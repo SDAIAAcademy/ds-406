@@ -1,0 +1,11 @@
+{
+ "purpose": "to evaluate whether Manhal shortens the time to a permit decision; not to assess or rank individual officers",
+ "minimisation": [
+  "office, week, applicant group and timestamps only; no applicant names, ID numbers or addresses",
+  "officer identifiers replaced by a key held by the data office; the evaluation team never sees names",
+  "no free text from applications"
+ ],
+ "retention": "analysis extract deleted 12 months after the committee's decision; the published estimates keep aggregates only",
+ "access": "the evaluation unit and the data protection officer; no access for office managers",
+ "reporting": "aggregates only, by office-week or larger; no table with fewer than 10 decisions in a cell"
+}
