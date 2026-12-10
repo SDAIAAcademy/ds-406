@@ -1,0 +1,22 @@
+{
+ "C1": [
+  "yes",
+  "case management system: officer handling minutes by office and week"
+ ],
+ "C2": [
+  "yes",
+  "case management system: days from application to decision"
+ ],
+ "C3": [
+  "partly",
+  "returns within 30 days are logged; quality needs the blind review (Lab 1.3)"
+ ],
+ "C4": [
+  "yes",
+  "Sayigh logs: logins and drafts; but it is an output, not an effect"
+ ],
+ "C5": [
+  "partly",
+  "needs the effect estimates of C1 and C3 and the costs: the value case (Lab 4.1)"
+ ]
+}

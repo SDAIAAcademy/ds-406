@@ -1,0 +1,422 @@
+<section class="slide title" id="title" data-auto="title">
+  <aside class="notes"><p>Yesterday Manhal got a plan before any data. Sayigh never had one: five keen offices volunteered and went first, the vendor measured the first weeks, and the committee now wants to know what Sayigh did. Today you answer that from the panel, and check every answer against the truth the generator planted.</p></aside>
+</section>
+
+<section class="slide" id="agenda" data-auto="agenda">
+  <aside class="notes"><p>Today serves LO3: estimate the effect of a completed rollout while correcting for selection into adoption, and test its sensitivity. The evidence is a notebook with the event study, the naive comparison for contrast, effects by office and citizen group and a sensitivity table: Labs 3.1 to 3.4 build it piece by piece.</p></aside>
+</section>
+
+<section class="slide" id="review-day2" data-lo="LO2" data-label="Review">
+  <div class="kicker">Review of Day 2</div>
+  <h2>Which design would have avoided today's problem?</h2>
+  <div class="quiz" data-type="single" data-lo="LO2">
+    <p class="lead">Had the director of permit offices asked you before Sayigh's rollout, with every office to be equipped within a year, which design would you have proposed?</p>
+    <div class="opts">
+      <div class="opt" data-why="Keeps half the offices without the tool for a year, which the rule forbids">Twelve offices now, twelve never</div>
+      <div class="opt" data-why="Lets the keenest offices go first, which is exactly today's selection problem">Volunteers first, the rest when ready</div>
+      <div class="opt" data-why="Applies to a tool people may refuse to use, not to an office-wide installation">A randomised text-message encouragement</div>
+      <div class="opt" data-ok>A stepped wedge with the order of offices drawn at random</div>
+    </div>
+    <div class="callout tip why"><b>Why.</b> Randomising the order keeps the one-year rule and removes the link between keenness and going first.</div>
+  </div>
+  <aside class="notes"><p>Answer: D. Two minutes. Today is what you do when that chance was missed.</p></aside>
+</section>
+
+<!-- Session 1 -->
+
+<section class="slide section" id="s1" data-auto="section" data-session="1"></section>
+
+<section class="slide" id="rollout-waves" data-lo="LO3" data-label="The rollout">
+  <div class="kicker">What happened</div>
+  <h2>Sayigh reached the offices in four waves, the keenest first</h2>
+  <table class="t">
+    <tr><th>Wave</th><th class="num">Go-live week</th><th class="num">Offices</th><th>How chosen</th></tr>
+    <tr><td>Pilot</td><td class="num">10</td><td class="num">5</td><td>volunteered</td></tr>
+    <tr><td>Second</td><td class="num">18</td><td class="num">6</td><td>keen, chosen by the director</td></tr>
+    <tr><td>Third</td><td class="num">26</td><td class="num">6</td><td>by the director</td></tr>
+    <tr><td>Fourth</td><td class="num">40</td><td class="num">4</td><td>by the director</td></tr>
+    <tr><td>Not yet</td><td class="num">-</td><td class="num">3</td><td>next year</td></tr>
+  </table>
+  <aside class="notes"><p>From offices.csv. The order followed keenness, which nobody measured but which shows in every office's speed before the rollout. The training week is the week before go-live in every office.</p></aside>
+</section>
+
+<section class="slide" id="faster-before" data-lo="LO3" data-label="Faster before">
+  <div class="kicker">Lab 3.1, step 1</div>
+  <h2>The earlier a wave adopted, the faster it already was before Sayigh</h2>
+  <div class="bars">
+    <div class="row"><span>Pilot, week 10</span><div class="bar c-teal" style="--w:81%"></div><span class="val">53.8 min</span></div>
+    <div class="row"><span>Week 18</span><div class="bar c-cyan" style="--w:89%"></div><span class="val">59.1 min</span></div>
+    <div class="row"><span>Week 26</span><div class="bar c-cyan" style="--w:89%"></div><span class="val">59.3 min</span></div>
+    <div class="row"><span>Week 40</span><div class="bar c-amber" style="--w:94%"></div><span class="val">62.4 min</span></div>
+    <div class="row"><span>Not yet</span><div class="bar c-coral" style="--w:100%"></div><span class="val">66.5 min</span></div>
+  </div>
+  <p class="small mt">Mean handling minutes per decision in weeks 1 to 9, before any office had Sayigh.</p>
+  <aside class="notes"><p>Whatever made offices volunteer (management, staff, keenness) also made them fast. This is selection into adoption: the units that take up a programme differ from those that do not, before the programme does anything.</p></aside>
+</section>
+
+<section class="slide" id="naive-cross" data-lo="LO3" data-label="Adopters against others">
+  <div class="kicker">Lab 3.1, step 2</div>
+  <h2>Adopters against non-adopters says 13 minutes; the truth is under 8</h2>
+  <div class="cols cols-3">
+    <div class="stat"><div class="big">-13.3</div><div class="lbl">minutes: office-weeks with Sayigh minus without, weeks 27 to 30</div></div>
+    <div class="stat"><div class="big">-7.8</div><div class="lbl">the truth for those office-weeks</div></div>
+    <div class="stat"><div class="big">-5.6</div><div class="lbl">minutes of bias, all selection</div></div>
+  </div>
+  <aside class="notes"><p>Weeks 27 to 30 are when the vendor wrote its report. Its R6 makes exactly this comparison. The bias is almost the gap before the rollout between adopters and the others.</p></aside>
+</section>
+
+<section class="slide" id="before-after" data-lo="LO3" data-label="Before and after">
+  <div class="kicker">Lab 3.1, step 3</div>
+  <h2>Before and after counts every shared change as Sayigh's</h2>
+  <div class="cols cols-2">
+    <ul class="bullets">
+      <li>Pilot offices, weeks 12 to 17 against 1 to 9: <b>-9.5</b> minutes.</li>
+      <li>Offices without Sayigh, the same weeks: <b>-1.3</b>.</li>
+      <li>The difference of the two: <b>-8.3</b>; the truth: <b>-9.0</b>.</li>
+    </ul>
+    <div class="card c-coral"><h4>The drift</h4><p class="small mb0">Offices never on Sayigh went from 66.7 minutes in weeks 1 to 4 to 59.6 in weeks 49 to 52: the case system matures for everyone.</p></div>
+  </div>
+  <aside class="notes"><p>Over eight weeks the drift is small; over a year it is as large as Sayigh's effect. Subtracting the untreated offices' change is the first step of a difference in differences. The remaining gap here is noise: five offices.</p></aside>
+</section>
+
+<section class="slide" id="two-biases" data-lo="LO3" data-label="Two biases">
+  <div class="kicker">Lab 3.1, step 4</div>
+  <h2>Hold each office's level and each week's shared change fixed</h2>
+  <table class="t small">
+    <tr><th>Comparison</th><th class="num">Estimate</th><th class="num">Truth</th><th class="num">Bias</th><th>Source</th></tr>
+    <tr><td>Adopters against non-adopters, weeks 27-30</td><td class="num">-13.3</td><td class="num">-7.8</td><td class="num">-5.6</td><td>selection</td></tr>
+    <tr><td>Pilot before-after, weeks 12-17</td><td class="num">-9.5</td><td class="num">-9.0</td><td class="num">-0.6</td><td>shared drift</td></tr>
+    <tr class="hl"><td>Before-after minus the untreated offices' change</td><td class="num">-8.3</td><td class="num">-9.0</td><td class="num">+0.7</td><td>noise</td></tr>
+  </table>
+  <aside class="notes"><p>The estimator of Session 2 does the last row for every wave and every week, with the offices not yet treated as the comparison. Ask the room which row the vendor's report uses: rows one and two.</p></aside>
+</section>
+
+<section class="slide" id="what-hold-fixed" data-lo="LO3" data-label="The assumption">
+  <div class="kicker">What remains assumed</div>
+  <h2>Correcting for levels does not prove the paths would have stayed parallel</h2>
+  <ul class="bullets">
+    <li>Differences in differences assume adopters would have moved like not-yet offices without Sayigh.</li>
+    <li>Flat leads in the event study support it before go-live; nothing tests it after.</li>
+    <li>Keen offices that also improve faster would bias even the best estimator: say so in the brief.</li>
+  </ul>
+  <aside class="notes"><p>DS-303 covered parallel trends; here it is a sentence the committee must hear. In this synthetic world, keenness acts on levels only, so the assumption holds by construction. In a real programme, keen managers may improve everything at once: the sensitivity table of Lab 3.4 shows how far the answer depends on such choices.</p></aside>
+</section>
+
+<section class="slide" id="check-selection" data-lo="LO3">
+  <div class="kicker">Checkpoint</div>
+  <h2>Why is the dashboard's comparison too good?</h2>
+  <div class="quiz" data-type="single" data-lo="LO3">
+    <p class="lead">The deputy chief executive's dashboard shows that offices using a new inspection-scheduling tool handle files 12 minutes faster than offices without it. The tool reached volunteer offices first. What is the main reason to doubt the 12 minutes?</p>
+    <div class="opts">
+      <div class="opt" data-why="Blames the sample size, when the bias stays however many offices adopt">Too few offices have adopted to be sure</div>
+      <div class="opt" data-ok>The volunteer offices were faster before the tool</div>
+      <div class="opt" data-why="Treats the novelty peak as the main problem, which inflates the effect less than selection here">The first weeks after adoption are always the best</div>
+      <div class="opt" data-why="Thinks the survey is the issue, when this comparison uses logs">Officers over-report their savings</div>
+    </div>
+    <div class="callout tip why"><b>Why.</b> Units that choose a programme first differ from those that do not; comparing them mixes that difference with the effect.</div>
+  </div>
+  <aside class="notes"><p>Answer: B. Option C is also a real bias, Session 4's subject, but selection is the larger one in this kind of comparison.</p></aside>
+</section>
+
+<section class="slide lab" id="lab-3-1" data-auto="lab" data-lab="3.1">
+  <aside class="notes"><p>Fast lab, under a second per cell. Watch for before-after computed as a plain mean of office-weeks instead of weighting by decisions; the difference is small here but matters with uneven offices. The figure of cohort means is saved to artifacts.</p></aside>
+</section>
+
+<!-- Session 2 -->
+
+<section class="slide section" id="s2" data-auto="section" data-session="2"></section>
+
+<section class="slide" id="group-time" data-lo="LO3" data-label="Group-time effects">
+  <div class="kicker">Recap from DS-303, applied</div>
+  <h2>Compare each wave with the offices not yet treated, week by week</h2>
+  <div class="flow">
+    <div class="step c-teal"><b>Wave g, week t</b>change from its base window to week t</div>
+    <div class="arrow">−</div>
+    <div class="step c-cyan"><b>Not-yet offices</b>the same change, same weeks</div>
+    <div class="arrow">=</div>
+    <div class="step c-coral"><b>Effect (g, t)</b>one group-time effect</div>
+  </div>
+  <p class="small mt">Average the post-adoption effects, weighting waves by size, for one number; by weeks since go-live for the event study.</p>
+  <aside class="notes"><p>This is the group-time approach of Callaway and Sant'Anna (2021), unconditional, with not-yet-treated offices as controls. DS-303 Day 3 taught it on yearly regions; here the panel is weekly and the base is a window of four weeks, which steadies a noisy single week. Sources: course sources.</p></aside>
+</section>
+
+<section class="slide" id="training-week" data-lo="LO3" data-label="Training week">
+  <div class="kicker">Lab 3.2, step 1</div>
+  <h2>Leave the training week out of the base, or every later week looks faster</h2>
+  <div class="cols cols-2">
+    <div class="stat"><div class="big">+1.75</div><div class="lbl">minutes in the training week, against the base</div></div>
+    <div class="stat"><div class="big">+0.27</div><div class="lbl">minutes, average of the leads, weeks -10 to -6</div></div>
+  </div>
+  <p class="small mt">The activity log shows 1,326 training hours, all in the week before go-live.</p>
+  <aside class="notes"><p>This is anticipation in the event-study sense: the treatment starts to act before go-live, here by slowing officers down. The base window is the four weeks before the training week. The sensitivity table shows what happens if the training week is left in: the effect grows by half a minute, spuriously.</p></aside>
+</section>
+
+<section class="slide" id="one-cohort" data-lo="LO3" data-label="By hand">
+  <div class="kicker">Lab 3.2, step 2</div>
+  <h2>One wave by hand matches the helper to the third decimal</h2>
+  <pre class="code" data-file="Lab 3.2"><code class="language-python">base = range(g - 5, g - 1)                    # 4 weeks before training
+coh  = adopt == g
+ctrl = (adopt > max(t, g - 1) + 1) & (adopt != g)
+d_t = (m.loc[coh, t] - m.loc[coh, base].mean(axis=1)).mean()
+d_c = (m.loc[ctrl, t] - m.loc[ctrl, base].mean(axis=1)).mean()
+effect_gt = d_t - d_c       # wave 18, weeks 18-25: -8.28 minutes</code></pre>
+  <aside class="notes"><p>Writing one cohort by hand is what makes the helper's output trustworthy. The control set changes with the week: an office stops being a control the week before its own training.</p></aside>
+</section>
+
+<section class="slide" id="att-result" data-lo="LO3" data-label="The estimate">
+  <div class="kicker">Lab 3.2, full mode</div>
+  <h2>Sayigh saves about 6 minutes a decision, a tenth, not the 40% claimed</h2>
+  <div class="cols cols-3">
+    <div class="stat"><div class="big">-5.9</div><div class="lbl">minutes per decision, all waves</div></div>
+    <div class="stat"><div class="big">-6.7 to -5.4</div><div class="lbl">95% interval, 400 resamples of offices</div></div>
+    <div class="stat"><div class="big">-7.1</div><div class="lbl">the truth: just outside the interval</div></div>
+  </div>
+  <aside class="notes"><p>The interval resamples offices, the cluster, and recomputes everything. The truth lying just outside the interval is the cue for Session 4: the comparison offices are not quite clean. Do not hide this from the room; it is the most useful moment of the day.</p></aside>
+</section>
+
+<section class="slide" id="event-study" data-lo="LO3" data-label="Event study" data-read="scaled">
+  <div class="kicker">Lab 3.2, step 4</div>
+  <h2>Flat before go-live, a peak in the first weeks, then a fade</h2>
+  <figure class="figure">
+    <img src="../assets/sayigh_event_study.png" alt="Event study of Sayigh: effects near zero in weeks -10 to -6, about +1.8 minutes in the training week, falling to about -9 minutes in weeks 2 to 8, then rising to about -4.5 by week 24; the dashed truth line runs about one to two minutes below the estimate in later weeks" width="760">
+    <figcaption>Minutes per decision by weeks since go-live, 95% band from resampling offices; dashed: the truth.</figcaption>
+  </figure>
+  <aside class="notes"><p>Read in order: leads flat (the not-yet offices are a fair comparison before go-live); the training week; the peak in weeks 2 to 8; the fade. The gap between estimate and truth widens in later weeks: as more offices adopt, the remaining controls are more exposed to their neighbours. Session 4.</p></aside>
+</section>
+
+<section class="slide" id="twfe-contrast" data-lo="LO3" data-label="Fixed effects">
+  <div class="kicker">Lab 3.2, step 5</div>
+  <h2>Two-way fixed effects gives another number for reasons you did not choose</h2>
+  <div class="cols cols-2">
+    <div class="stat"><div class="big">-7.8</div><div class="lbl">minutes, two-way fixed effects (standard error 0.43)</div></div>
+    <ul class="bullets small">
+      <li>It uses earlier adopters as controls for later ones.</li>
+      <li>With a fading effect, those comparisons distort the average.</li>
+      <li>Closer to the truth here by luck: two biases offset.</li>
+    </ul>
+  </div>
+  <aside class="notes"><p>Goodman-Bacon (2021) decomposes the fixed-effects estimate into all two-by-two comparisons, including the forbidden ones. Report the staggered estimate; give the fixed-effects number only for contrast, and say why. Sources: course sources.</p></aside>
+</section>
+
+<section class="slide" id="check-staggered" data-lo="LO3">
+  <div class="kicker">Checkpoint</div>
+  <h2>Which offices may serve as controls?</h2>
+  <div class="quiz" data-type="single" data-lo="LO3">
+    <p class="lead">To estimate the week-26 wave's effect in week 30, which offices belong in the comparison group?</p>
+    <div class="opts">
+      <div class="opt" data-why="Uses offices already on Sayigh, whose own changing effect contaminates the comparison">Every office not in the week-26 wave</div>
+      <div class="opt" data-why="Includes the pilot and week-18 offices, which are treated in week 30">Every office that adopted before week 30</div>
+      <div class="opt" data-ok>Offices not yet treated, nor training, in week 30</div>
+      <div class="opt" data-why="Throws away valid not-yet controls and leaves only three offices">Only the three offices never treated in the year</div>
+    </div>
+    <div class="callout tip why"><b>Why.</b> A control must be untreated at both ends of the comparison; the week-40 wave and the three not-yet offices are, the earlier waves are not.</div>
+  </div>
+  <aside class="notes"><p>Answer: C. D is valid but wasteful: the stretch shows it widens the interval. A is what two-way fixed effects implicitly does.</p></aside>
+</section>
+
+<section class="slide lab" id="lab-3-2" data-auto="lab" data-lab="3.2">
+  <aside class="notes"><p>The bootstrap and the event-study band take about 20 seconds each in full mode. Watch for control sets that include offices in their training week. Lab 4.1 uses the bootstrap draws; a reference copy is supplied there.</p></aside>
+</section>
+
+<!-- Session 3 -->
+
+<section class="slide section" id="s3" data-auto="section" data-session="3"></section>
+
+<section class="slide" id="published-heterogeneity" data-lo="LO3" data-label="A published rollout">
+  <div class="kicker">A published staggered rollout</div>
+  <h2>An assistant for 5,179 support agents raised output 14% on average, 34% for novices</h2>
+  <div class="cols cols-2">
+    <ul class="bullets">
+      <li>The average hid a large spread by experience.</li>
+      <li>The most experienced agents gained little.</li>
+      <li>Who gains is a finding, not a footnote.</li>
+    </ul>
+    <div class="card c-teal"><h4>Brynjolfsson, Li and Raymond</h4><p class="small mb0">Generative AI at Work, NBER working paper 31161: a conversational assistant introduced in stages to customer support agents.</p></div>
+  </div>
+  <aside class="notes"><p>From the NBER abstract: issues resolved per hour rose 14% on average, with a 34% improvement for novice and low-skilled workers and minimal impact on experienced and highly skilled workers. Sources: course sources. Today's question goes one step further: does anyone lose?</p></aside>
+</section>
+
+<section class="slide" id="by-size" data-lo="LO3" data-label="By size and region">
+  <div class="kicker">Lab 3.3, step 1</div>
+  <h2>Small offices gain more minutes; regions differ within the noise</h2>
+  <table class="t small">
+    <tr><th>Subgroup</th><th class="num">Offices</th><th class="num">Minutes</th><th class="num">95% interval</th></tr>
+    <tr><td>Small offices</td><td class="num">8</td><td class="num">-7.0</td><td class="num">-9.5 to -6.4</td></tr>
+    <tr><td>Medium offices</td><td class="num">10</td><td class="num">-5.5</td><td class="num">-7.3 to -5.0</td></tr>
+    <tr><td>Large offices</td><td class="num">6</td><td class="num">-5.9</td><td class="num">-6.9 to -5.7</td></tr>
+    <tr><td>East region</td><td class="num">6</td><td class="num">-7.6</td><td class="num">-10.1 to -6.4</td></tr>
+    <tr><td>Other regions</td><td class="num">5 to 7</td><td class="num">-5.5 to -5.8</td><td class="num">overlapping</td></tr>
+  </table>
+  <aside class="notes"><p>With five to ten offices per subgroup, the bootstrap is rough and its intervals lopsided: resamples sometimes lose a whole wave. Treat sizes and regions as description. The planted truth is a larger effect in small offices (a multiplier of 1.25) and no regional difference.</p></aside>
+</section>
+
+<section class="slide" id="by-group-minutes" data-lo="LO3" data-label="By applicant group">
+  <div class="kicker">Lab 3.3, step 2</div>
+  <h2>Developers' files gain twice the minutes of individual applicants' files</h2>
+  <div class="bars">
+    <div class="row"><span>Developer</span><div class="bar c-teal" style="--w:100%"></div><span class="val">-8.7 min</span></div>
+    <div class="row"><span>Business</span><div class="bar c-cyan" style="--w:82%"></div><span class="val">-7.1 min</span></div>
+    <div class="row"><span>Individual</span><div class="bar c-amber" style="--w:46%"></div><span class="val">-4.0 min</span></div>
+  </div>
+  <p class="small mt">Staggered estimates on each group's office-weeks; all 24 offices in each.</p>
+  <aside class="notes"><p>Sayigh's templates were written from business and developer files: long, standard, repetitive. Individual applicants' files are varied. So far this is a smaller gain, not a harm. The next slide is the harm.</p></aside>
+</section>
+
+<section class="slide" id="hidden-harm" data-lo="LO3" data-label="Hidden harm">
+  <div class="kicker">Lab 3.3, step 3</div>
+  <h2>No change in returns on average; more returns for individual applicants</h2>
+  <table class="t">
+    <tr><th>Returned within 30 days</th><th class="num">Effect, points</th><th class="num">95% interval</th></tr>
+    <tr><td>All applicants</td><td class="num">+0.4</td><td class="num">-0.9 to +1.5</td></tr>
+    <tr><td>Business</td><td class="num">-2.0</td><td class="num">-3.4 to -0.7</td></tr>
+    <tr><td>Developer</td><td class="num">-0.8</td><td class="num">-3.8 to +2.1</td></tr>
+    <tr class="hl"><td>Individual</td><td class="num">+2.6</td><td class="num">+0.1 to +5.2</td></tr>
+  </table>
+  <div class="callout warn mt"><b>One more return in every 40 decisions</b> for citizens who are neither businesses nor developers.</div>
+  <aside class="notes"><p>Truth: +3.0 points for individuals, -1.2 for businesses, -1.0 for developers. The interval for individuals only just clears zero: report it as a finding, plan the blind review to confirm it, and put it in the brief. Lab 4.4 puts it in words. This is the responsible-use requirement of the entry: an average gain must not hide harm to one group.</p></aside>
+</section>
+
+<section class="slide" id="honest-subgroups" data-lo="LO3" data-label="Honest table">
+  <div class="kicker">Lab 3.3, step 4</div>
+  <h2>Say how many subgroups you looked at, and which you planned</h2>
+  <div class="cols cols-2">
+    <ul class="bullets small">
+      <li>13 estimates: 3 sizes, 4 regions, 3 groups for minutes, 3 groups for returns.</li>
+      <li>At 95%, about one interval in 20 misses by chance.</li>
+      <li>Applicant groups were planned: Day 1 already showed the raw return gap.</li>
+    </ul>
+    <div class="card c-purple"><h4>In the brief</h4><p class="small mb0">Planned subgroups as findings; the others as description, with the count.</p></div>
+  </div>
+  <aside class="notes"><p>DS-302 covered corrections for many comparisons. The plan does most of the work: a subgroup named before the data is a test; one found afterwards is a lead for the next evaluation.</p></aside>
+</section>
+
+<section class="slide" id="check-subgroups" data-lo="LO3">
+  <div class="kicker">Checkpoint</div>
+  <h2>What goes in the brief?</h2>
+  <div class="quiz" data-type="single" data-lo="LO3">
+    <p class="lead">Your table shows the East region gaining the most minutes, and individual applicants getting more returns. Neither result changes the average much. What should the brief say?</p>
+    <div class="opts">
+      <div class="opt" data-why="Treats a region found after looking at four as a finding, when it is within the noise">Scale fastest in the East, where Sayigh works best</div>
+      <div class="opt" data-why="Hides a planned finding about harm because the average looks fine">Only the average, since subgroups are uncertain</div>
+      <div class="opt" data-why="Corrects the planned finding away with a method meant for unplanned searches">Neither, after a correction for 13 comparisons</div>
+      <div class="opt" data-ok>The harm to individual applicants as a finding; regions as description</div>
+    </div>
+    <div class="callout tip why"><b>Why.</b> A planned subgroup with a large effect, especially a harm, is reported as a finding; unplanned ones are described with the number of comparisons made.</div>
+  </div>
+  <aside class="notes"><p>Answer: D. If many pick B, ask who would be harmed by that omission and whether the data protection officer would sign it.</p></aside>
+</section>
+
+<section class="slide lab" id="lab-3-3" data-auto="lab" data-lab="3.3">
+  <aside class="notes"><p>The longest lab to run: 13 bootstraps take about a minute in full mode, a few seconds in quick mode. Ask participants to start the run and read the Day 1 return table while it works. Watch for subgroups computed by filtering the office-week table on a group column it does not have: the groups need U.office_week(groups=[g]).</p></aside>
+</section>
+
+<!-- Session 4 -->
+
+<section class="slide section" id="s4" data-auto="section" data-session="4"></section>
+
+<section class="slide" id="novelty" data-lo="LO3" data-label="Novelty">
+  <div class="kicker">Lab 3.4, step 1</div>
+  <h2>The effect shrinks by about 1.8 minutes after eight weeks</h2>
+  <div class="cols cols-3">
+    <div class="stat"><div class="big">-7.8</div><div class="lbl">minutes, weeks 0 to 7</div></div>
+    <div class="stat"><div class="big">-6.0</div><div class="lbl">minutes, weeks 8 to 20</div></div>
+    <div class="stat"><div class="big">+1.4 to +2.1</div><div class="lbl">95% interval of the change</div></div>
+  </div>
+  <aside class="notes"><p>Truth: -8.5 in weeks 0 to 7, -6.5 later. New tools get used on every file at first, then only where they help; the first weeks also get extra attention. The vendor measured weeks 12 to 17 of the pilot: the peak. The value case uses the later weeks.</p></aside>
+</section>
+
+<section class="slide" id="spillover-idea" data-lo="LO3" data-label="Spillover">
+  <div class="kicker">Spillover</div>
+  <h2>When neighbours adopt, untreated offices improve too, and the estimate shrinks</h2>
+  <div class="cols cols-2">
+    <ul class="bullets">
+      <li>Offices of a region share templates and a coordinator.</li>
+      <li>Sayigh's letter templates travel to offices without it.</li>
+      <li>The comparison offices get faster: treated minus control is too small.</li>
+    </ul>
+    <div class="card c-coral"><h4>The test</h4><p class="small mb0">On untreated office-weeks only, regress minutes on the share of the region's other offices that have Sayigh, with office and week effects.</p></div>
+  </div>
+  <aside class="notes"><p>Spillover violates the assumption that one office's treatment does not change another's outcome. It is why Day 2 randomised offices, not officers; here it reaches across offices within a region.</p></aside>
+</section>
+
+<section class="slide" id="spillover-result" data-lo="LO3" data-label="Corrected">
+  <div class="kicker">Lab 3.4, steps 2 and 3</div>
+  <h2>Correcting the controls for spillover moves the estimate onto the truth</h2>
+  <div class="bars">
+    <div class="row"><span>Main estimate</span><div class="bar c-amber" style="--w:76%"></div><span class="val">-5.9 min</span></div>
+    <div class="row"><span>Spillover-corrected</span><div class="bar c-teal" style="--w:92%"></div><span class="val">-7.2 min</span></div>
+    <div class="row"><span>Truth</span><div class="bar c-navy" style="--w:90%"></div><span class="val">-7.1 min</span></div>
+  </div>
+  <p class="small mt">Spillover: -1.5 minutes when all neighbours have Sayigh (standard error 0.6; planted: -1.0).</p>
+  <aside class="notes"><p>The correction subtracts the estimated spillover from untreated office-weeks and reruns the estimator. It rests on a model (linear in the share of neighbours treated), so it goes in the sensitivity table, not in place of the main estimate. In a real evaluation you would not know the truth; you would report the range.</p></aside>
+</section>
+
+<section class="slide" id="sensitivity-table" data-lo="LO3" data-label="Sensitivity">
+  <div class="kicker">Lab 3.4, step 4: LO3's evidence</div>
+  <h2>Every reasonable specification saves 5 to 8 minutes, never 40%</h2>
+  <table class="t small">
+    <tr><th>Specification</th><th class="num">Minutes</th><th class="num">95% interval</th></tr>
+    <tr class="hl"><td>Main: not-yet controls, training week excluded, 4-week base</td><td class="num">-5.9</td><td class="num">-6.7 to -5.4</td></tr>
+    <tr><td>Never-treated offices only as controls</td><td class="num">-5.8</td><td class="num">-6.5 to -5.3</td></tr>
+    <tr><td>Training week left in the base</td><td class="num">-6.4</td><td class="num">-7.2 to -5.8</td></tr>
+    <tr><td>2-week base window</td><td class="num">-6.0</td><td class="num">-6.8 to -5.5</td></tr>
+    <tr><td>Without the five volunteer offices</td><td class="num">-6.3</td><td class="num">-7.3 to -5.5</td></tr>
+    <tr><td>Spillover-corrected controls</td><td class="num">-7.2</td><td class="num">-7.8 to -6.7</td></tr>
+    <tr><td>Two-way fixed effects, for contrast</td><td class="num">-7.8</td><td class="num">-8.6 to -7.0</td></tr>
+  </table>
+  <aside class="notes"><p>One choice changes per row. The range of the rows, about 5.5 to 8, is the honest uncertainty the brief carries; it is wider than any single interval. Rambachan and Roth (2023) formalise a related question, how large a violation of parallel trends would overturn the result; their approach is the next step for a contested evaluation. Sources: course sources.</p></aside>
+</section>
+
+<section class="slide" id="what-to-report" data-lo="LO3" data-label="What to report">
+  <div class="kicker">Putting Day 3 together</div>
+  <h2>The answer for the committee, in four lines</h2>
+  <ol class="bullets">
+    <li>Sayigh saves about 6 to 7 minutes a decision, a tenth of officer time on a file.</li>
+    <li>The saving is largest in the first weeks and settles near 6 minutes.</li>
+    <li>Individual applicants' decisions are returned more often, and we can fix it.</li>
+    <li>The vendor's comparisons overstate it: selection and the novelty window.</li>
+  </ol>
+  <aside class="notes"><p>This is the content of LO3's evidence in sentences. Tomorrow turns it into money, a view, a review of the vendor's report and a recommendation.</p></aside>
+</section>
+
+<section class="slide" id="check-spill" data-lo="LO3">
+  <div class="kicker">Checkpoint</div>
+  <h2>Which way does spillover push the estimate?</h2>
+  <div class="quiz" data-type="single" data-lo="LO3">
+    <p class="lead">Offices not yet on Sayigh copied its letter templates from neighbouring offices and got faster. What does that do to the staggered estimate that uses them as controls?</p>
+    <div class="opts">
+      <div class="opt" data-why="Thinks better controls make the effect look larger, when their improvement is subtracted">Makes the effect look larger than it is</div>
+      <div class="opt" data-why="Assumes the estimator adjusts for anything that happens to the controls">Nothing: the estimator removes it</div>
+      <div class="opt" data-ok>Makes the effect look smaller than it is</div>
+      <div class="opt" data-why="Confuses a bias with noise: spillover moves the estimate in one direction">Widens the interval but leaves the estimate unbiased</div>
+    </div>
+    <div class="callout tip why"><b>Why.</b> The controls improve because of the treatment, so the difference between treated and controls understates the effect.</div>
+  </div>
+  <aside class="notes"><p>Answer: C. This is the reason the main estimate sat just above the truth in Session 2.</p></aside>
+</section>
+
+<section class="slide lab" id="lab-3-4" data-auto="lab" data-lab="3.4">
+  <aside class="notes"><p>The sensitivity table runs six bootstraps: about a minute in full mode. Common error: the spillover regression run on all office-weeks, where treated offices dominate. The table is saved to artifacts/sensitivity_table.csv.</p></aside>
+</section>
+
+<section class="slide" id="wrap-up" data-lo="LO3" data-label="Wrap-up">
+  <div class="kicker">Day 3 in three lines</div>
+  <h2>After the rollout</h2>
+  <div class="cols cols-3">
+    <div class="card c-teal"><h4>Selection first</h4><p class="small mb0">Keen units adopt first; compare each wave with the not-yet treated.</p></div>
+    <div class="card c-coral"><h4>Who, and when</h4><p class="small mb0">Averages hide harm and novelty; split by planned groups and by weeks.</p></div>
+    <div class="card c-purple"><h4>Sensitivity</h4><p class="small mb0">Report the range across reasonable choices, and check the controls are clean.</p></div>
+  </div>
+  <aside class="notes"><p>Ask each participant to write the one sentence about Sayigh they would say to the deputy chief executive in a lift. Keep them for Day 4.</p></aside>
+</section>
+
+<section class="slide dark" id="next" data-label="Next">
+  <div class="kicker">Tomorrow</div>
+  <h2>From estimate to decision: money, a view, a vendor's report, a brief</h2>
+  <ul class="bullets">
+    <li>Read <code>labs/data/nasaq_report.md</code>, the vendor's impact report, once.</li>
+    <li>Choose your capstone programme: Sayigh, Mujib or Manhal.</li>
+    <li>Bring your lift sentence.</li>
+  </ul>
+  <aside class="notes"><p>Self-study: read the vendor report without marking it; tomorrow's Lab 4.3 marks it. The capstone choice is confirmed at the end of Day 4.</p></aside>
+</section>

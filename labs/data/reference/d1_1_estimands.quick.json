@@ -1,0 +1,47 @@
+[
+ {
+  "claim": "C1",
+  "population": "permit decisions in offices that adopted Sayigh",
+  "unit": "decision",
+  "outcome": "officer handling minutes per decision",
+  "contrast": "with Sayigh against without Sayigh, same offices and weeks",
+  "horizon": "weeks 0 to 26 after adoption",
+  "summary": "mean difference in minutes, and as a percentage"
+ },
+ {
+  "claim": "C2",
+  "population": "applications decided in adopting offices",
+  "unit": "application",
+  "outcome": "days from application to decision",
+  "contrast": "with Sayigh against without Sayigh, same offices and weeks",
+  "horizon": "weeks 0 to 26 after adoption",
+  "summary": "mean difference in days"
+ },
+ {
+  "claim": "C3",
+  "population": "decisions, by applicant group",
+  "unit": "decision",
+  "outcome": "returned for correction within 30 days (0 or 1); blind-rated quality score",
+  "contrast": "with Sayigh against without Sayigh, same offices and weeks",
+  "horizon": "weeks 0 to 26 after adoption",
+  "summary": "difference in percentage points, per group"
+ },
+ {
+  "claim": "C4",
+  "population": "officers in adopting offices",
+  "unit": "officer-week",
+  "outcome": "used Sayigh at least once in the week (an output, not an effect)",
+  "contrast": "none: a level, not a difference",
+  "horizon": "week 12 after adoption",
+  "summary": "share of officers"
+ },
+ {
+  "claim": "C5",
+  "population": "the Authority",
+  "unit": "year",
+  "outcome": "value of officer time freed and returns avoided, minus licence, review, hosting and training costs",
+  "contrast": "with Sayigh against without Sayigh, same offices and weeks",
+  "horizon": "the first full year",
+  "summary": "distribution of net riyals and the chance it is above zero"
+ }
+]

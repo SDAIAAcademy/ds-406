@@ -1,0 +1,28 @@
+{
+ "inputs": [
+  "240 licence seats at SAR 4,500 a year",
+  "integration and hosting",
+  "one training day per officer",
+  "a blind quality review of sampled decisions"
+ ],
+ "activities": [
+  "Sayigh drafts decision letters from the application and inspection notes",
+  "officers review, edit and sign each draft",
+  "training at go-live"
+ ],
+ "outputs": [
+  "drafts generated",
+  "officers using Sayigh each week",
+  "templates used"
+ ],
+ "outcomes": [
+  "officer minutes per decision",
+  "days from application to decision",
+  "share of decisions returned for correction within 30 days"
+ ],
+ "impact": [
+  "citizens get correct permit decisions sooner",
+  "officer time freed for inspections",
+  "net cost per decision to the Authority"
+ ]
+}

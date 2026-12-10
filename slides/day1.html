@@ -1,0 +1,456 @@
+<section class="slide title" id="title" data-auto="title">
+  <aside class="notes"><p>Welcome. Introduce yourself and the case: you are all, for four days, the head of programme evaluation at Al-Rawdah Municipal Services Authority. Ask the room one question to set the pace: "Who has been asked to prove that a programme worked after it had already been rolled out?" Most hands go up. That is Day 3. Today is what has to be true before any number means anything.</p><p>Rhythm: four sessions, each about 25 minutes of ideas and a 25-minute lab. Press B for a break when the room needs one.</p></aside>
+</section>
+
+<section class="slide" id="agenda" data-auto="agenda">
+  <aside class="notes"><p>Today is about LO1: an outcome framework that separates activity, speed, quality and value, linked to the programme's claims. The evidence is a logic model and a measure table with source and owner; both are built in Labs 1.1 and 1.2. Lab 1.1 is AI-off.</p></aside>
+</section>
+
+<section class="slide" id="three-programmes" data-lo="LO1" data-label="The case">
+  <div class="kicker">The case for four days</div>
+  <h2>Al-Rawdah runs three programmes and must decide what to scale</h2>
+  <div class="cols cols-3">
+    <div class="card c-teal"><h4>Sayigh · صائغ</h4><p class="small mb0">Drafts permit decision letters. Rolled out in phases: five volunteer offices in week 10, then weeks 18, 26 and 40. Three offices start next year.</p></div>
+    <div class="card c-cyan"><h4>Mujib · مُجيب</h4><p class="small mb0">A citizen service chatbot. Applicants cannot be made to use it; a trial texted a link to a random half of 20,000 applicants.</p></div>
+    <div class="card c-purple"><h4>Manhal · منهل</h4><p class="small mb0">A data-sharing platform that pulls land and civil defence records. Every office must have it within a year. Not started.</p></div>
+  </div>
+  <p class="small mt">24 permit offices in four regions. A synthetic 52-week panel, three applicant groups: individuals, businesses, developers. The generator knows the truth, so every estimate can be checked.</p>
+  <aside class="notes"><p>Name the roles once: the deputy chief executive chairs the executive committee that will decide on Day 4; the director of permit offices owns Sayigh; the citizen channels manager owns Mujib; the data protection officer signs off the data terms; Nasaq Analytics is the vendor whose impact report you review on Day 4.</p><p>All data is synthetic, generated with a fixed seed. Nothing describes a real office, officer or citizen.</p></aside>
+</section>
+
+<!-- Session 1 -->
+
+<section class="slide section" id="s1" data-auto="section" data-session="1"></section>
+
+<section class="slide" id="charter-claims" data-lo="LO1" data-label="Five claims">
+  <div class="kicker">Lab 1.1, step 1</div>
+  <h2>The charter makes five claims; only three are about effects</h2>
+  <table class="t small">
+    <tr><th>Claim</th><th>As written</th><th>What kind of claim</th></tr>
+    <tr><td>C1</td><td>Cut officer time per decision by 40%</td><td>an effect on speed</td></tr>
+    <tr><td>C2</td><td>Citizens receive decisions sooner</td><td>an effect on speed, for someone else</td></tr>
+    <tr><td>C3</td><td>More consistent, higher quality, fewer returned</td><td>an effect on quality</td></tr>
+    <tr><td>C4</td><td>90% of officers use it every week</td><td>an output: use, not change</td></tr>
+    <tr><td>C5</td><td>Save SAR 6 million a year</td><td>a value case built on C1 and C3</td></tr>
+  </table>
+  <aside class="notes"><p>Read the claims aloud and ask: which of these could be true while citizens are no better off? C4 can be true with no effect at all. C5 depends on the others. C1 and C2 can move in opposite directions: officers faster, citizens waiting the same.</p></aside>
+</section>
+
+<section class="slide" id="logic-model" data-lo="LO1" data-label="Logic model">
+  <div class="kicker">The logic model</div>
+  <h2>A logic model runs from what is spent to what changes</h2>
+  <div class="flow">
+    <div class="step c-navy"><b>Inputs</b>licences, hosting, training, review</div>
+    <div class="arrow">→</div>
+    <div class="step c-teal"><b>Activities</b>Sayigh drafts; officers edit and sign</div>
+    <div class="arrow frag" data-frag="b">→</div>
+    <div class="step c-cyan frag" data-frag="b"><b>Outputs</b>drafts, active officers, templates</div>
+    <div class="arrow frag" data-frag="c">→</div>
+    <div class="step c-coral frag" data-frag="c"><b>Outcomes</b>minutes per decision, days to decision, returns</div>
+    <div class="arrow frag" data-frag="d">→</div>
+    <div class="step c-purple frag" data-frag="d"><b>Impact</b>correct decisions sooner, time for inspections</div>
+  </div>
+  <div class="callout tip mt"><b>The test.</b> An outcome is visible without the tool's own logs. If only Sayigh can count it, it is an output.</div>
+  <aside class="notes"><p>Press once per level. The Magenta Book, HM Treasury's evaluation guidance, uses the same chain under the name theory of change; the words differ between guides, the order does not. Sources: the Magenta Book (course sources).</p><p>Common failure: putting "officers trained" or "drafts generated" in outcomes. Ask: would a citizen notice?</p></aside>
+</section>
+
+<section class="slide" id="adoption-framework" data-lo="LO1" data-label="National framing">
+  <div class="kicker">SDAIA AI Adoption Framework</div>
+  <h2>The national framework asks for indicators; you turn them into estimands</h2>
+  <div class="cols cols-2">
+    <ul class="bullets small">
+      <li>Link each AI initiative to <b>measurable outputs</b>; its examples include work hours saved, beneficiary satisfaction and model accuracy.</li>
+      <li>Measure <b>internal adoption</b> from usage data and employee surveys.</li>
+      <li>Evaluate <b>economic impact</b>, including return on investment.</li>
+      <li>Review initiatives <b>quarterly</b>.</li>
+    </ul>
+    <div class="card c-teal"><h4>What this course adds</h4><p class="small mb0">"Hours saved" is a number only once you say compared with what, for whom and over how long. That sentence is the estimand.</p></div>
+  </div>
+  <aside class="notes"><p>Paraphrased from section 3.1 of the SDAIA AI Adoption Framework (English edition), read for this course; do not quote it as a checklist. The framework names surveys and usage data as adoption measures; Session 4 shows why a survey of time saved is not a measure of time saved.</p><p>Sources: SDAIA AI Adoption Framework (course sources).</p></aside>
+</section>
+
+<section class="slide" id="estimand-parts" data-lo="LO1" data-label="Estimands">
+  <div class="kicker">Recap from DS-303, applied to a claim</div>
+  <h2>An estimand names the number that would settle the claim</h2>
+  <table class="t small">
+    <tr><th>Part</th><th>C1, written as an estimand</th></tr>
+    <tr><td>Population</td><td>permit decisions in offices that adopted Sayigh</td></tr>
+    <tr><td>Unit</td><td>a decision</td></tr>
+    <tr><td>Outcome</td><td>officer handling minutes</td></tr>
+    <tr><td>Contrast</td><td>with Sayigh against without, same offices and weeks</td></tr>
+    <tr><td>Horizon</td><td>weeks 0 to 26 after adoption</td></tr>
+    <tr><td>Summary</td><td>mean difference in minutes, and as a percentage</td></tr>
+  </table>
+  <aside class="notes"><p>DS-303 taught estimands for policy questions. Here the input is a claim in a charter. One estimand per claim, written before any method is chosen: otherwise the method decides the question. The horizon matters for Sayigh: Day 3 shows the effect fades after eight weeks.</p></aside>
+</section>
+
+<section class="slide" id="vague-claim" data-lo="LO1" data-label="Forty per cent of what">
+  <div class="kicker">Reading a claim as an evaluator</div>
+  <h2>"40% faster" has at least three readings, with different answers</h2>
+  <div class="cols cols-3">
+    <div class="card c-teal"><h4>Officer minutes</h4><p class="small mb0">Time an officer spends on one decision. Sayigh acts here first.</p></div>
+    <div class="card c-cyan"><h4>Citizen days</h4><p class="small mb0">Days from complete application to decision. Mostly queue and inspections.</p></div>
+    <div class="card c-coral"><h4>Drafting only</h4><p class="small mb0">Minutes spent writing the letter, not reviewing it. Not logged anywhere.</p></div>
+  </div>
+  <div class="callout warn mt"><b>What goes wrong.</b> The vendor picks the reading with the biggest number after the data arrive.</div>
+  <aside class="notes"><p>Ask the room which reading the director of permit offices meant. Nobody knows; that is the point. Lab 1.1 makes you choose and write it down. A claim that cannot be pinned to one reading cannot be tested, only argued about.</p></aside>
+</section>
+
+<section class="slide" id="testable" data-lo="LO1" data-label="What the data can test">
+  <div class="kicker">Lab 1.1, step 4</div>
+  <h2>Three claims can be tested now, two only partly</h2>
+  <table class="t small">
+    <tr><th>Claim</th><th>Testable?</th><th>From</th></tr>
+    <tr><td>C1 minutes</td><td>yes</td><td>case management system, by office and week</td></tr>
+    <tr><td>C2 days</td><td>yes</td><td>case management system</td></tr>
+    <tr><td>C3 quality</td><td>partly</td><td>returns are logged; quality needs a blind review</td></tr>
+    <tr><td>C4 use</td><td>yes, but an output</td><td>Sayigh logs</td></tr>
+    <tr><td>C5 money</td><td>partly</td><td>a value case built on C1 and C3 (Day 4)</td></tr>
+  </table>
+  <aside class="notes"><p>The answer key of Lab 1.1, step 4. Participants often mark C5 "yes" because the finance directorate has costs; the benefit side does not exist until C1 and C3 are estimated.</p></aside>
+</section>
+
+<section class="slide" id="check-logic" data-lo="LO1">
+  <div class="kicker">Checkpoint</div>
+  <h2>Where does it go in the logic model?</h2>
+  <div class="quiz" data-type="single" data-lo="LO1">
+    <p class="lead">The monthly report of the director of permit offices says "officers used Sayigh in 31,000 decisions this quarter". Where does that number belong in Sayigh's logic model?</p>
+    <div class="opts">
+      <div class="opt" data-why="Treats heavy use as proof of change: a decision can be drafted with Sayigh and take just as long">An outcome: decisions got faster</div>
+      <div class="opt" data-ok>An output: what the programme produced</div>
+      <div class="opt" data-why="Confuses the purpose of the Authority with a count of tool use">Impact: citizens are better served</div>
+      <div class="opt" data-why="Mixes up resources spent with what was done with them">An input: the licences at work</div>
+    </div>
+    <div class="callout tip why"><b>Why.</b> A count of use is produced by the programme and visible only in its logs; it says nothing about time, quality or cost.</div>
+  </div>
+  <aside class="notes"><p>Answer: B. If many choose A, go back to the test on the logic model slide: would anyone outside Sayigh's logs notice?</p></aside>
+</section>
+
+<section class="slide lab" id="lab-1-1" data-auto="lab" data-lab="1.1">
+  <aside class="notes"><p>AI-off lab: the logic model is assessed without AI assistance, so assistants stay closed. Walk the room during step 3: the common gap is a contrast written as "after against before", which is not a contrast with and without Sayigh for the same weeks. The solution saves artifacts/logic_model.json.</p></aside>
+</section>
+
+<!-- Session 2 -->
+
+<section class="slide section" id="s2" data-auto="section" data-session="2"></section>
+
+<section class="slide" id="dashboard-counts" data-lo="LO1" data-label="The dashboard">
+  <div class="kicker">Lab 1.2, step 1</div>
+  <h2>Every count on the vendor dashboard tripled; none says anything got better</h2>
+  <table class="t">
+    <tr><th>Count, whole Authority</th><th class="num">Weeks 1 to 26</th><th class="num">Weeks 27 to 52</th></tr>
+    <tr><td>Drafts generated</td><td class="num">12,434</td><td class="num">40,396</td></tr>
+    <tr><td>Logins</td><td class="num">7,108</td><td class="num">22,692</td></tr>
+    <tr><td>Templates used</td><td class="num">7,456</td><td class="num">24,195</td></tr>
+    <tr><td>Chat prompts</td><td class="num">29,898</td><td class="num">96,985</td></tr>
+  </table>
+  <aside class="notes"><p>From the solution run of Lab 1.2, full mode. The counts grow because more offices adopted in the second half: that is all they can show. Training hours fell (1,002 to 324) for the same reason. Ask: which of these would fall if Sayigh made decisions worse?</p></aside>
+</section>
+
+<section class="slide" id="four-kinds" data-lo="LO1" data-label="Four kinds">
+  <div class="kicker">The framework</div>
+  <h2>Separate activity, speed, quality and value</h2>
+  <div class="cols cols-4">
+    <div class="card c-navy"><h4>Activity</h4><p class="small mb0">Is it used? Drafts, logins, prompts.</p></div>
+    <div class="card c-teal"><h4>Speed</h4><p class="small mb0">Is it faster? Minutes per decision, days to decision.</p></div>
+    <div class="card c-coral"><h4>Quality</h4><p class="small mb0">Is it right? Returns within 30 days, blind-rated quality.</p></div>
+    <div class="card c-purple"><h4>Value</h4><p class="small mb0">Is it worth it? Riyals per 100 decisions, net of costs.</p></div>
+  </div>
+  <div class="callout warn mt"><b>What goes wrong.</b> Speed without quality rewards fast wrong decisions. Report the two together, always.</div>
+  <aside class="notes"><p>This is the core of LO1. Speed and quality pull against each other: an officer who signs a draft without reading it is fast. Value is where they meet, because a returned decision costs money.</p></aside>
+</section>
+
+<section class="slide" id="per-decision" data-lo="LO1" data-label="Per decision">
+  <div class="kicker">Lab 1.2, step 2</div>
+  <h2>Average per decision, not per row: the unweighted mean is three minutes off</h2>
+  <div class="cols cols-2">
+    <div class="stat"><div class="big">58.7</div><div class="lbl">minutes per decision, week 1, weighted by decisions</div></div>
+    <div class="stat"><div class="big">61.7</div><div class="lbl">the same week, a plain mean of office-group rows</div></div>
+  </div>
+  <p class="small mt">A row of the panel is an office, a week and an applicant group. Small offices and developer files would count far beyond their share.</p>
+  <aside class="notes"><p>Numbers from Lab 1.2, step 2. Developer applications take about nine minutes longer and are a fifth of decisions; a plain mean of rows gives them a third of the weight. The same mistake on a dashboard shifts every number when the mix shifts.</p></aside>
+</section>
+
+<section class="slide" id="returns-by-group" data-lo="LO1" data-label="Returns">
+  <div class="kicker">Lab 1.2, step 3</div>
+  <h2>Returns fell for businesses and rose for individual applicants</h2>
+  <table class="t">
+    <tr><th>Returned within 30 days</th><th class="num">Office-weeks without Sayigh</th><th class="num">With Sayigh</th></tr>
+    <tr><td>Business</td><td class="num">6.4%</td><td class="num">4.3%</td></tr>
+    <tr><td>Developer</td><td class="num">9.2%</td><td class="num">7.6%</td></tr>
+    <tr class="hl"><td>Individual</td><td class="num">10.5%</td><td class="num">13.0%</td></tr>
+  </table>
+  <div class="callout note mt"><b>Not yet an effect.</b> Offices with Sayigh differ from offices without it. Day 3 estimates the effect properly.</div>
+  <aside class="notes"><p>Raw comparison from Lab 1.2. It is the first sign of the harm Day 3, Session 3 finds: Sayigh's templates fit business applications and misfit individual ones. Keep the warning on screen: this table compares different offices.</p></aside>
+</section>
+
+<section class="slide" id="rework-cost" data-lo="LO1" data-label="Value">
+  <div class="kicker">Lab 1.2, step 4</div>
+  <h2>A returned decision costs money: price it, and quality enters the value case</h2>
+  <div class="cols cols-21">
+    <pre class="code" data-file="Lab 1.2"><code class="language-python">cost_per_100 = 100 * (
+    minutes_per_decision * 2.6   # SAR per officer minute
+    + return_rate * 180          # SAR per return
+)</code></pre>
+    <div class="stack">
+      <div class="stat"><div class="big">16,813</div><div class="lbl">SAR per 100 decisions, week 1</div></div>
+      <div class="stat"><div class="big">10%</div><div class="lbl">of that cost is rework</div></div>
+    </div>
+  </div>
+  <aside class="notes"><p>Prices from the charter: an officer minute at SAR 2.6 fully loaded, a return at about SAR 180 (officer time and the applicant's second visit). Week 52 costs SAR 13,977 per 100 decisions. Rework at a tenth of the cost means a small rise in returns can eat a large part of the time saved; Day 4 does that arithmetic.</p></aside>
+</section>
+
+<section class="slide" id="measure-table" data-lo="LO1" data-label="Measure table">
+  <div class="kicker">Lab 1.2, step 5: LO1's evidence</div>
+  <h2>Every measure has a claim, a definition, a source and an owner</h2>
+  <table class="t small">
+    <tr><th>Measure</th><th>Kind</th><th>Claim</th><th>Source</th><th>Owner</th></tr>
+    <tr><td>Minutes per decision</td><td>speed</td><td>C1</td><td>case management</td><td>director of permit offices</td></tr>
+    <tr><td>Days to decision</td><td>speed</td><td>C2</td><td>case management</td><td>director of permit offices</td></tr>
+    <tr><td>Return rate, by group</td><td>quality</td><td>C3</td><td>case management</td><td>quality unit</td></tr>
+    <tr><td>Blind-rated quality</td><td>quality</td><td>C3</td><td>blind review</td><td>programme evaluation</td></tr>
+    <tr><td>Cost per 100 decisions</td><td>value</td><td>C5</td><td>case management, finance</td><td>finance directorate</td></tr>
+    <tr><td>Weekly active officers</td><td>activity</td><td>C4</td><td>Sayigh logs</td><td>vendor, to the data office</td></tr>
+  </table>
+  <aside class="notes"><p>The solution's table. An owner keeps the definition stable and answers for the number. The activity measure stays, labelled as an output: the committee does want to know whether the tool is used. The NDMO Data Management and Personal Data Protection Standards give data ownership its own controls; the course does not restate them.</p></aside>
+</section>
+
+<section class="slide" id="goodhart" data-lo="LO1" data-label="Targets">
+  <div class="kicker">When a measure becomes a target</div>
+  <h2>Target minutes alone and you will get faster wrong decisions</h2>
+  <ul class="bullets">
+    <li>Pair every speed target with a quality floor: returns by group must not rise.</li>
+    <li>Prefer measures the programme's own staff cannot move without doing the work.</li>
+    <li>Keep the activity count off the target sheet; report it beside the outcomes.</li>
+  </ul>
+  <aside class="notes"><p>This is the practical form of Goodhart's law. Ask the room for a measure from their own organisation that was gamed once it became a target. Two minutes.</p></aside>
+</section>
+
+<section class="slide" id="check-measures" data-lo="LO1">
+  <div class="kicker">Checkpoint</div>
+  <h2>Which pair of measures should C1 report?</h2>
+  <div class="quiz" data-type="single" data-lo="LO1">
+    <p class="lead">The deputy chief executive asks for two numbers on Sayigh's claim C1, faster decisions, for the quarterly review. Which pair gives him the claim without rewarding careless speed?</p>
+    <div class="opts">
+      <div class="opt" data-why="Treats use as speed: drafts count the tool's activity, not the time a decision takes">Drafts generated and minutes per decision</div>
+      <div class="opt" data-why="Relies on what officers feel, which runs well above what the logs show">Survey minutes saved and satisfaction</div>
+      <div class="opt" data-why="Measures the citizen's wait twice and leaves quality out">Days to decision and minutes per decision</div>
+      <div class="opt" data-ok>Minutes per decision and the return rate by group</div>
+    </div>
+    <div class="callout tip why"><b>Why.</b> A speed measure must travel with a quality measure; returns by group show whether speed was bought with errors for one group.</div>
+  </div>
+  <aside class="notes"><p>Answer: D. Option C is tempting: both are speed. Without a quality measure beside them, a team can hit both by signing drafts unread.</p></aside>
+</section>
+
+<section class="slide lab" id="lab-1-2" data-auto="lab" data-lab="1.2">
+  <aside class="notes"><p>AI-tutor lab. Watch for unweighted means (step 2) and for return rates computed as a mean of row rates instead of returns over decisions (step 3). The measure table is saved to artifacts/measure_table.csv.</p></aside>
+</section>
+
+<!-- Session 3 -->
+
+<section class="slide section" id="s3" data-auto="section" data-session="3"></section>
+
+<section class="slide" id="why-blind" data-lo="LO1" data-label="Why blind">
+  <div class="kicker">Measuring quality</div>
+  <h2>Returns catch only the errors someone noticed; a blind review finds the rest</h2>
+  <div class="cols cols-2">
+    <ul class="bullets">
+      <li>Sample signed decisions at random every quarter.</li>
+      <li>Two trained raters score each letter on a four-point rubric.</li>
+      <li>Raters never see how a letter was drafted, or which office wrote it.</li>
+    </ul>
+    <div class="card c-coral"><h4>Why blind</h4><p class="small mb0">A rater who knows a letter came from Sayigh rates their expectation of Sayigh along with the letter.</p></div>
+  </div>
+  <aside class="notes"><p>Blinding is the same idea as in a clinical trial: the person measuring must not know the arm. Here the hard part is practical: Sayigh's letters carry a template footer and draft identifiers. The plan removes them.</p></aside>
+</section>
+
+<section class="slide" id="rating-plan" data-lo="LO1" data-label="The plan">
+  <div class="kicker">Lab 1.3, step 1</div>
+  <h2>Write the plan before anyone rates a letter</h2>
+  <table class="t small">
+    <tr><th>Part</th><th>In the solution</th></tr>
+    <tr><td>Sample</td><td>120 decisions a quarter, at random, drawn by the quality unit</td></tr>
+    <tr><td>Strata</td><td>office, applicant group, drafted with Sayigh or by hand</td></tr>
+    <tr><td>Rubric</td><td>1 wrong or no legal basis; 2 reasons incomplete; 3 complete, minor wording; 4 right, complete, clear</td></tr>
+    <tr><td>Blinding</td><td>office, officer, template footer and draft identifiers removed; one letter style</td></tr>
+    <tr><td>Agreement</td><td>weighted kappa every batch; below 0.6 triggers calibration</td></tr>
+    <tr><td>Adjudication</td><td>a third rater when the two differ by two points</td></tr>
+  </table>
+  <aside class="notes"><p>Each row answers an objection the vendor or an office could raise later. Raters come from other offices so nobody rates their own colleagues. The plan becomes part of the measurement plan in Lab 2.4.</p></aside>
+</section>
+
+<section class="slide" id="kappa-idea" data-lo="LO1" data-label="Kappa">
+  <div class="kicker">Agreement beyond chance</div>
+  <h2>Kappa removes the agreement two raters would reach by chance</h2>
+  <div class="cols cols-2">
+    <pre class="code" data-file="Lab 1.3"><code class="language-python">po = mean(a == b)                    # observed
+pe = pa*pb + (1-pa)*(1-pb)           # by chance
+kappa = (po - pe) / (1 - pe)</code></pre>
+    <ul class="bullets small">
+      <li>Two raters who pass almost everything agree often by chance.</li>
+      <li>Kappa 0 is chance; 1 is perfect agreement.</li>
+      <li>On an ordered scale, weight disagreements by their size.</li>
+    </ul>
+  </div>
+  <aside class="notes"><p>Participants write this function by hand in Lab 1.3 and compare it with statsmodels' cohens_kappa. Sources: statsmodels documentation (course sources).</p></aside>
+</section>
+
+<section class="slide" id="kappa-result" data-lo="LO1" data-label="On 40 cases">
+  <div class="kicker">Lab 1.3, full mode</div>
+  <h2>72% agreement is only a kappa of 0.44</h2>
+  <div class="cols cols-3">
+    <div class="stat"><div class="big">72%</div><div class="lbl">agree on pass or fail</div></div>
+    <div class="stat"><div class="big">0.44</div><div class="lbl">Cohen's kappa, pass or fail</div></div>
+    <div class="stat"><div class="big">0.52</div><div class="lbl">quadratic-weighted kappa, four levels</div></div>
+  </div>
+  <p class="small mt">Rater A passes 53% of letters, rater B 70%. Rater B scores 0.35 points higher on average.</p>
+  <aside class="notes"><p>Most disagreements sit one step above the diagonal: rater B is lenient, not random. The fix is calibration on anchor letters, not more raters. Below the plan's 0.6, this batch would trigger a calibration session.</p></aside>
+</section>
+
+<section class="slide" id="unblinded" data-lo="LO1" data-label="Blind or not">
+  <div class="kicker">Lab 1.3, step 4</div>
+  <h2>The manager who knew rated Sayigh letters higher than the blind raters did</h2>
+  <div class="bars">
+    <div class="row"><span>Blind raters, Sayigh minus by hand</span><div class="bar c-teal" style="--w:62%"></div><span class="val">+0.50 points</span></div>
+    <div class="row"><span>Manager, unblinded</span><div class="bar c-coral" style="--w:100%"></div><span class="val">+0.80 points</span></div>
+  </div>
+  <p class="small mt">The same 40 letters. The vendor's report quotes the manager's number.</p>
+  <aside class="notes"><p>The blind gap has a permutation p-value of about 0.05 on 40 cases; a quarter's 120 would settle it. What the 40 show clearly: the manager's ratings cannot support C3, because the manager knew. You grade this claim, R4, in Lab 4.3.</p></aside>
+</section>
+
+<section class="slide" id="sample-size-kappa" data-lo="LO1" data-label="How many">
+  <div class="kicker">Planning the next quarter</div>
+  <h2>Forty cases give a wide interval: plan the sample for the precision you need</h2>
+  <ul class="bullets">
+    <li>The interval around kappa narrows with the square root of the number of cases.</li>
+    <li>Resample the pilot's cases to see how wide it is now, then size the next batch.</li>
+    <li>Stratify so each applicant group has enough letters of its own.</li>
+  </ul>
+  <aside class="notes"><p>This is the lab's stretch. A bootstrap over the 40 cases gives an interval for the weighted kappa of roughly 0.3 wide; quadrupling the sample halves it. Strata matter because Day 3 finds harm in one group.</p></aside>
+</section>
+
+<section class="slide" id="check-blind" data-lo="LO1">
+  <div class="kicker">Checkpoint</div>
+  <h2>What does a low kappa tell you first?</h2>
+  <div class="quiz" data-type="single" data-lo="LO1">
+    <p class="lead">Your next batch of 120 letters has 78% agreement and a weighted kappa of 0.41. Rater B's mean is 0.4 points above rater A's. What should she do before using the scores?</p>
+    <div class="opts">
+      <div class="opt" data-ok>Run a calibration session on anchor letters, then rate again</div>
+      <div class="opt" data-why="Trusts percent agreement, which ignores the agreement chance alone would give">Use the scores: 78% agreement is high enough</div>
+      <div class="opt" data-why="Thinks more raters cancel a bias, when a lenient rater shifts every score the same way">Add a third rater and average all three</div>
+      <div class="opt" data-why="Drops the evidence instead of fixing the measurement">Drop the blind review and use returns only</div>
+    </div>
+    <div class="callout tip why"><b>Why.</b> A systematic shift between raters is a calibration problem: shared anchor letters fix it, and the plan says kappa below 0.6 triggers that session.</div>
+  </div>
+  <aside class="notes"><p>Answer: A. Option C is the common instinct; averaging a lenient rater in still shifts every score.</p></aside>
+</section>
+
+<section class="slide lab" id="lab-1-3" data-auto="lab" data-lab="1.3">
+  <aside class="notes"><p>Watch for the 4 x 4 table: if one level is empty for one rater, crosstab drops it and the weighted kappa is computed on a 3 x 3 table. The reindex in the solution fixes it. The permutation test runs in a few seconds.</p></aside>
+</section>
+
+<!-- Session 4 -->
+
+<section class="slide section" id="s4" data-auto="section" data-session="4"></section>
+
+<section class="slide" id="metr-study" data-lo="LO1" data-label="Felt faster">
+  <div class="kicker">A published trial</div>
+  <h2>Developers took 19% longer with AI tools and believed they were 20% faster</h2>
+  <div class="cols cols-3">
+    <div class="stat"><div class="big">+24%</div><div class="lbl">speed-up they expected before</div></div>
+    <div class="stat"><div class="big">+20%</div><div class="lbl">speed-up they believed afterwards</div></div>
+    <div class="stat"><div class="big">19%</div><div class="lbl">longer to finish, as measured</div></div>
+  </div>
+  <p class="small mt">METR, 2025: 16 experienced open-source developers, 246 real issues, randomised to allow or disallow AI tools.</p>
+  <aside class="notes"><p>From METR's published study page, July 2025. One study, a small number of developers and a particular kind of work: do not generalise its sign. What generalises is the gap between belief and measurement, which runs in the same direction in our survey.</p><p>Sources: METR (2025), course sources.</p></aside>
+</section>
+
+<section class="slide" id="why-overreport" data-lo="LO1" data-label="Why the gap">
+  <div class="kicker">Why self-reports run high</div>
+  <h2>People remember the work they stopped doing, not the work they started</h2>
+  <div class="cols cols-3">
+    <div class="card c-teal"><h4>Salience</h4><p class="small mb0">Drafting disappeared; reviewing and editing the draft did not feel like work.</p></div>
+    <div class="card c-coral"><h4>Investment</h4><p class="small mb0">Volunteer offices chose the tool and want it to work.</p></div>
+    <div class="card c-purple"><h4>Who answers</h4><p class="small mb0">The keenest officers answer surveys most often.</p></div>
+  </div>
+  <aside class="notes"><p>None of these is dishonesty. They are why the national framework's survey measures belong with adoption, not with time saved. Ask the room which of the three a better questionnaire could fix: only partly the third.</p></aside>
+</section>
+
+<section class="slide" id="measured-change" data-lo="LO1" data-label="Measured">
+  <div class="kicker">Lab 1.4, step 2</div>
+  <h2>Measure each office against the offices not yet using the tool</h2>
+  <div class="flow">
+    <div class="step c-teal"><b>Office's change</b>weeks g to g+5 minus weeks g-5 to g-2</div>
+    <div class="arrow">−</div>
+    <div class="step c-cyan"><b>Not-yet offices' change</b>the same weeks</div>
+    <div class="arrow">=</div>
+    <div class="step c-coral"><b>Measured</b>minutes per decision</div>
+  </div>
+  <div class="callout note mt"><b>Week g-1 is left out.</b> It is the training week: officers are slower while they learn.</div>
+  <aside class="notes"><p>A first, rough difference in differences per office: everyone got a little faster each week and the summer season moved everyone. Day 3 does this properly for all offices at once, with an interval. Offices adopting in week 40 have only three offices left as controls, so their numbers are noisier.</p></aside>
+</section>
+
+<section class="slide" id="gap-result" data-lo="LO1" data-label="The gap">
+  <div class="kicker">Lab 1.4, full mode</div>
+  <h2>Officers reported 18 minutes saved; the logs show 7.5</h2>
+  <div class="bars">
+    <div class="row"><span>Reported, volunteer offices</span><div class="bar c-coral" style="--w:100%"></div><span class="val">20.1 min</span></div>
+    <div class="row"><span>Reported, all 21 offices</span><div class="bar c-amber" style="--w:90%"></div><span class="val">18.0 min</span></div>
+    <div class="row"><span>Measured, all 21 offices</span><div class="bar c-teal" style="--w:37%"></div><span class="val">7.5 min</span></div>
+  </div>
+  <p class="small mt">The mean gap is 13.1 minutes in volunteer offices and 9.4 in the others.</p>
+  <aside class="notes"><p>Reported is weighted by respondents. Measured is the per-office difference in differences of step 2. Every one of the 21 offices reports more than it measures. The truth file says the effect in the first weeks is about 9 minutes; this rough measure is in the right range, the survey is not.</p></aside>
+</section>
+
+<section class="slide" id="report-both" data-lo="LO1" data-label="Report both">
+  <div class="kicker">What to do with the survey</div>
+  <h2>Report both numbers; let the logs decide the claim</h2>
+  <div class="cols cols-2">
+    <div class="card c-teal"><h4>The logs</h4><p class="small mb0">Decide C1 and feed the value case.</p></div>
+    <div class="card c-purple"><h4>The survey</h4><p class="small mb0">Says how officers experience Sayigh, which predicts whether they keep using it.</p></div>
+  </div>
+  <div class="callout warn mt"><b>Never multiply survey minutes by officer cost.</b> The vendor's value claim on Day 4 does exactly that.</div>
+  <aside class="notes"><p>Bridge to Day 4: R2 and R7 of the Nasaq report rest on the survey and a before-after comparison. The participants will grade them.</p></aside>
+</section>
+
+<section class="slide" id="check-perceived" data-lo="LO1">
+  <div class="kicker">Checkpoint</div>
+  <h2>Which number goes into the value case?</h2>
+  <div class="quiz" data-type="single" data-lo="LO1">
+    <p class="lead">The citizen channels manager's team surveyed Mujib's users: they say the chatbot saves them a 20-minute call. The contact centre logs show fewer calls from applicants randomly encouraged to use it than from the others. Which belongs in the value case?</p>
+    <div class="opts">
+      <div class="opt" data-why="Takes the users' memory as a measurement, when self-reports run well above logs">20 minutes per user, from the survey</div>
+      <div class="opt" data-why="Averages a belief with a measurement, which keeps half the bias">The mean of the survey and the logs</div>
+      <div class="opt" data-ok>The fall in logged calls, priced per call</div>
+      <div class="opt" data-why="Discards a measured effect because it is smaller than hoped">Neither, until a new survey is run</div>
+    </div>
+    <div class="callout tip why"><b>Why.</b> The logs measure what changed for the contact centre against a comparison group; the survey measures what users believe.</div>
+  </div>
+  <aside class="notes"><p>Answer: C. The encouragement design behind "those encouraged" is Day 2, Session 3: there the effect per user is recovered from the effect per encouraged applicant.</p></aside>
+</section>
+
+<section class="slide lab" id="lab-1-4" data-auto="lab" data-lab="1.4">
+  <aside class="notes"><p>Watch for offices measured against controls that include themselves, and for the training week left in the base. If a participant's measured savings come out larger than reported, check the sign convention: the lab's measured change is negative when faster.</p></aside>
+</section>
+
+<section class="slide" id="wrap-up" data-lo="LO1" data-label="Wrap-up">
+  <div class="kicker">Day 1 in three lines</div>
+  <h2>What would show it worked</h2>
+  <div class="cols cols-3">
+    <div class="card c-teal"><h4>Claims to estimands</h4><p class="small mb0">One estimand per claim, written before any method.</p></div>
+    <div class="card c-coral"><h4>Four kinds of measure</h4><p class="small mb0">Activity, speed, quality, value. Speed always travels with quality.</p></div>
+    <div class="card c-purple"><h4>Measured over felt</h4><p class="small mb0">Blind ratings and logs decide; surveys describe experience.</p></div>
+  </div>
+  <aside class="notes"><p>Ask each table for the one measure they would add to Sayigh's table. Collect two answers.</p></aside>
+</section>
+
+<section class="slide dark" id="next" data-label="Next">
+  <div class="kicker">Tomorrow</div>
+  <h2>Design before the rollout: Manhal has not started yet</h2>
+  <ul class="bullets">
+    <li>Read the Manhal paragraph in <code>labs/data/programme_briefs.md</code>.</li>
+    <li>Refresh power by simulation (DS-302): Day 2 simulates a stepped-wedge trial.</li>
+    <li>Bring one question: what would you want fixed before a rollout starts?</li>
+  </ul>
+  <aside class="notes"><p>The guided self-study for tonight is the Manhal paragraph and a re-run of a power simulation from DS-302 if anyone needs it.</p></aside>
+</section>

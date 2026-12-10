@@ -1,0 +1,432 @@
+<section class="slide title" id="title" data-auto="title">
+  <aside class="notes"><p>Open with yesterday's gap: officers felt 18 minutes saved, the logs showed 7.5. Today the question moves before the rollout. Manhal has not started. What would have to be decided now so that, a year from now, nobody argues about what it did?</p></aside>
+</section>
+
+<section class="slide" id="agenda" data-auto="agenda">
+  <aside class="notes"><p>Today serves LO2: design an evaluation before rollout, choosing among randomised, stepped-wedge and encouragement designs and setting unit, duration and power. The evidence is the measurement plan with a power simulation, fingerprinted in Lab 2.4.</p></aside>
+</section>
+
+<section class="slide" id="review-day1" data-lo="LO1" data-label="Review">
+  <div class="kicker">Review of Day 1</div>
+  <h2>Which measure belongs next to minutes per decision?</h2>
+  <div class="quiz" data-type="single" data-lo="LO1">
+    <p class="lead">Manhal's owner proposes one success measure: days to decision. You want a second measure beside it, as you did for Sayigh. Which one?</p>
+    <div class="opts">
+      <div class="opt" data-why="Counts use of the platform, which rises with installation whatever happens to decisions">Records pulled through Manhal each week</div>
+      <div class="opt" data-why="Measures what officers feel, which runs well above what the logs show">Officers' rating of Manhal in a survey</div>
+      <div class="opt" data-ok>Returns for correction within 30 days, by applicant group</div>
+      <div class="opt" data-why="Repeats a speed measure and leaves quality out">Officer handling minutes per decision</div>
+    </div>
+    <div class="callout tip why"><b>Why.</b> Speed always travels with a quality measure, split by group, so faster decisions cannot hide more errors.</div>
+  </div>
+  <aside class="notes"><p>Answer: C. Two minutes. If the room picks D, remind them that both are speed.</p></aside>
+</section>
+
+<!-- Session 1 -->
+
+<section class="slide section" id="s1" data-auto="section" data-session="1"></section>
+
+<section class="slide" id="manhal-brief" data-lo="LO2" data-label="Manhal">
+  <div class="kicker">The programme still to come</div>
+  <h2>Manhal is installed office by office, and every office must have it within a year</h2>
+  <div class="cols cols-2">
+    <ul class="bullets">
+      <li>Officers pull land registry and civil defence records directly.</li>
+      <li>Applicants no longer bring those records themselves.</li>
+      <li>Claim: decisions on these files arrive sooner.</li>
+    </ul>
+    <div class="card c-purple"><h4>The constraint</h4><p class="small mb0">No office may wait more than a year. A design that keeps half the offices without Manhal all year is ruled out before it is drawn.</p></div>
+  </div>
+  <aside class="notes"><p>This is LO2's "given": the constraint that every office receives the tool within a year. Read the Manhal paragraph of programme_briefs.md aloud. The rest of the day designs the trial within that constraint.</p></aside>
+</section>
+
+<section class="slide" id="three-units" data-lo="LO2" data-label="The unit">
+  <div class="kicker">Lab 2.1, step 1</div>
+  <h2>Randomise the unit the tool is installed in, and that contains its spillover</h2>
+  <table class="t small">
+    <tr><th>Unit</th><th>What leaks between treated and untreated</th><th>Possible?</th></tr>
+    <tr><td>Application</td><td>the same officer learns to fetch records for every file</td><td>no: installed per office</td></tr>
+    <tr><td>Officer</td><td>colleagues share the records clerk and the queue</td><td>barely</td></tr>
+    <tr class="hl"><td>Office</td><td>little: own queue, own clerk</td><td>yes</td></tr>
+  </table>
+  <div class="callout warn mt"><b>What goes wrong.</b> A smaller unit gives more units and a contaminated comparison: the estimate shrinks towards zero.</div>
+  <aside class="notes"><p>The general rule: randomise at the level where the treatment is delivered and where interference stops. DS-302 covered interference in marketplaces; here it is a shared queue. Day 3 shows spillover between offices of the same region for Sayigh, which is why even the office is not perfectly clean.</p></aside>
+</section>
+
+<section class="slide" id="icc-idea" data-lo="LO2" data-label="ICC">
+  <div class="kicker">The intraclass correlation</div>
+  <h2>Applications in one office resemble each other: that share of variance is the ICC</h2>
+  <div class="cols cols-2">
+    <pre class="code" data-file="Lab 2.1"><code class="language-python">msb, msw = ssb / (k - 1), ssw / (N - k)
+m0 = (N - (n**2).sum() / N) / (k - 1)
+icc = (msb - msw) / (msb + (m0 - 1) * msw)</code></pre>
+    <ul class="bullets small">
+      <li>Between-office variance over total variance.</li>
+      <li>Estimated from data before the rollout, when no office is treated.</li>
+      <li>The one-way analysis-of-variance estimator handles offices of different sizes.</li>
+    </ul>
+  </div>
+  <aside class="notes"><p>Participants write this in Lab 2.1, step 2. The stretch fits a mixed model and compares; the two agree closely here.</p></aside>
+</section>
+
+<section class="slide" id="icc-result" data-lo="LO2" data-label="One tenth">
+  <div class="kicker">Lab 2.1, full mode</div>
+  <h2>About a tenth of the variance lies between offices</h2>
+  <div class="cols cols-3">
+    <div class="stat"><div class="big">0.11</div><div class="lbl">ICC of days to decision, eight weeks before Manhal</div></div>
+    <div class="stat"><div class="big">0.06 to 0.14</div><div class="lbl">95% interval, resampling offices</div></div>
+    <div class="stat"><div class="big">0.12</div><div class="lbl">the generator's truth</div></div>
+  </div>
+  <aside class="notes"><p>The interval is wide because there are only 24 offices: plan with the upper end when power matters. A tenth sounds small; the next slide shows what it costs.</p></aside>
+</section>
+
+<section class="slide" id="design-effect" data-lo="LO2" data-label="Design effect">
+  <div class="kicker">Lab 2.1, step 3</div>
+  <h2>23,000 applications in 24 offices are worth about 220 independent ones</h2>
+  <div class="cols cols-2">
+    <div class="stack">
+      <div class="stat"><div class="big">105</div><div class="lbl">design effect: 1 + (956 - 1) x 0.11</div></div>
+      <div class="stat"><div class="big">219</div><div class="lbl">effective applications out of 22,932</div></div>
+    </div>
+    <div class="card c-teal"><h4>Why more files do not help</h4><p class="small mb0">With many applications per office, the effective sample is close to the number of offices over the ICC: 24 / 0.11. More offices help; more files per office barely do.</p></div>
+  </div>
+  <aside class="notes"><p>m is 19.9 applications per office per week times 48 weeks. Ask: what would doubling the applications do? Almost nothing. What would doubling the offices do? Roughly double the effective sample. The Authority has 24 offices; that is the budget.</p></aside>
+</section>
+
+<section class="slide" id="mde-means" data-lo="LO2" data-label="What 24 offices detect">
+  <div class="kicker">Lab 2.1, step 4</div>
+  <h2>Compared on means alone, 12 offices against 12 detect only an effect above two days</h2>
+  <div class="bars">
+    <div class="row"><span>Ignoring clustering</span><div class="bar c-coral" style="--w:10%"></div><span class="val">0.23 days</span></div>
+    <div class="row"><span>With the design effect</span><div class="bar c-teal" style="--w:100%"></div><span class="val">2.38 days</span></div>
+  </div>
+  <p class="small mt">Minimum detectable effect at 80% power and a two-sided 5% test, sigma 6.3 days.</p>
+  <aside class="notes"><p>A power calculation that ignores clustering promises a trial ten times more sensitive than it is. This is the most common error in programme evaluations that randomise sites. The remedy is not more applications: it is comparing each office with itself, which the stepped wedge does.</p></aside>
+</section>
+
+<section class="slide" id="check-units" data-lo="LO2">
+  <div class="kicker">Checkpoint</div>
+  <h2>How do you make this trial more sensitive?</h2>
+  <div class="quiz" data-type="single" data-lo="LO2">
+    <p class="lead">Your power simulation for a site-randomised trial of 24 offices falls short. The ICC is 0.11 and each office handles about 950 relevant files a year. Which change helps most?</p>
+    <div class="opts">
+      <div class="opt" data-why="Assumes more files per office add information, when the design effect grows with them">Run it for two years to double the files</div>
+      <div class="opt" data-why="Gains units by randomising inside offices, where the shared queue contaminates the comparison">Randomise applications instead of offices</div>
+      <div class="opt" data-why="Changes the test, not the information: a one-sided test borrows power from honesty">Use a one-sided test at 5%</div>
+      <div class="opt" data-ok>Compare each office with its own weeks before the tool</div>
+    </div>
+    <div class="callout tip why"><b>Why.</b> Most of the variance between offices is stable, so each office's own baseline removes it; more files per office add almost nothing.</div>
+  </div>
+  <aside class="notes"><p>Answer: D. That is the bridge to Session 2: the stepped wedge compares offices with themselves and meets the one-year rule.</p></aside>
+</section>
+
+<section class="slide lab" id="lab-2-1" data-auto="lab" data-lab="2.1">
+  <aside class="notes"><p>The bootstrap resamples offices, renaming duplicates so that a resampled office counts as a separate cluster; check participants do the same. Common error: m taken as all applications in the data, 3,800 over eight weeks, instead of per office over the year.</p></aside>
+</section>
+
+<!-- Session 2 -->
+
+<section class="slide section" id="s2" data-auto="section" data-session="2"></section>
+
+<section class="slide" id="wedge-idea" data-lo="LO2" data-label="The wedge">
+  <div class="kicker">Stepped wedge</div>
+  <h2>Randomise the order, not whether: every office crosses over</h2>
+  <div class="cols cols-2">
+    <ul class="bullets">
+      <li>Four baseline weeks: no office has Manhal.</li>
+      <li>Every eight weeks, four more offices switch on.</li>
+      <li>By week 45 all 24 have it; the order is drawn at random.</li>
+    </ul>
+    <div class="card c-teal"><h4>Why it fits</h4><p class="small mb0">It meets the one-year rule, matches how installation teams work anyway, and gives each office its own before and after.</p></div>
+  </div>
+  <aside class="notes"><p>Hussey and Hughes (2007) set out the design and its analysis; Hemming and colleagues (2015, BMJ) give the rationale and reporting guidance. Sources: both in the course sources. The randomised order is what makes it a trial: if the keenest offices chose to go first, Day 3's selection problem would be back.</p></aside>
+</section>
+
+<section class="slide" id="wedge-schedule" data-lo="LO2" data-label="The schedule">
+  <div class="kicker">Lab 2.2, step 1</div>
+  <h2>Six steps of four offices, after four baseline weeks</h2>
+  <table class="t small">
+    <tr><th>Step</th><th class="num">Starts in week</th><th class="num">Offices on Manhal</th><th class="num">Weeks on Manhal by week 52</th></tr>
+    <tr><td>Baseline</td><td class="num">1</td><td class="num">0</td><td class="num">-</td></tr>
+    <tr><td>1</td><td class="num">5</td><td class="num">4</td><td class="num">48</td></tr>
+    <tr><td>2</td><td class="num">13</td><td class="num">8</td><td class="num">40</td></tr>
+    <tr><td>3</td><td class="num">21</td><td class="num">12</td><td class="num">32</td></tr>
+    <tr><td>4</td><td class="num">29</td><td class="num">16</td><td class="num">24</td></tr>
+    <tr><td>5</td><td class="num">37</td><td class="num">20</td><td class="num">16</td></tr>
+    <tr><td>6</td><td class="num">45</td><td class="num">24</td><td class="num">8</td></tr>
+  </table>
+  <aside class="notes"><p>The schedule participants build with rng.permutation. The last step has only eight weeks of exposure; if Manhal's effect needs time to build, the last step contributes little. Ask: what would you change if the installation team could only do three offices at a time?</p></aside>
+</section>
+
+<section class="slide" id="time-entangled" data-lo="LO2" data-label="Time">
+  <div class="kicker">Lab 2.2, step 2</div>
+  <h2>Treated weeks are later weeks, so week effects are not optional</h2>
+  <div class="cols cols-2">
+    <div class="stat"><div class="big">-0.66</div><div class="lbl">days, with office and week effects (true -0.7, standard error 0.19)</div></div>
+    <div class="stat"><div class="big">-0.46</div><div class="lbl">days, treated weeks minus untreated weeks</div></div>
+  </div>
+  <p class="small mt">One simulated trial. The summer season falls in the middle of the rollout and inflates waits in treated and untreated weeks unevenly.</p>
+  <aside class="notes"><p>In a stepped wedge, the share of treated offices rises with time. Anything that changes with time is mixed into the treatment unless the model has week effects. The estimate here demeans by office and by week, then takes one slope; standard errors are clustered by office.</p></aside>
+</section>
+
+<section class="slide" id="wedge-code" data-lo="LO2" data-label="The estimate">
+  <div class="kicker">The estimator, in a balanced panel</div>
+  <h2>Demean by office and by week, take one slope, cluster by office</h2>
+  <pre class="code" data-file="Lab 2.2"><code class="language-python">yd, xd = demean2(y), demean2(X)          # office and week effects
+b = (xd * yd).sum() / (xd ** 2).sum()
+score = (xd * (yd - b * xd)).sum(axis=1)  # one score per office
+se = sqrt(k / (k - 1) * (score ** 2).sum()) / (xd ** 2).sum()</code></pre>
+  <div class="callout note mt"><b>Few clusters.</b> Use the t distribution with 23 degrees of freedom, not the normal.</div>
+  <aside class="notes"><p>With a balanced panel, two-way demeaning is exactly the regression with office and week dummies. With 24 clusters the normal critical value makes intervals too narrow; the lab checks the false positive rate under no effect.</p></aside>
+</section>
+
+<section class="slide" id="wedge-power" data-lo="LO2" data-label="Power">
+  <div class="kicker">Lab 2.2, full mode, 1,000 simulated trials each</div>
+  <h2>The wedge has 90% power for 0.7 days; the parallel trial has 32%</h2>
+  <div class="bars">
+    <div class="row"><span>Stepped wedge, six steps</span><div class="bar c-teal" style="--w:90%"></div><span class="val">0.90</span></div>
+    <div class="row"><span>Parallel, 12 against 12</span><div class="bar c-coral" style="--w:32%"></div><span class="val">0.32</span></div>
+    <div class="row"><span>Wedge, no effect: false positives</span><div class="bar c-navy" style="--w:6%"></div><span class="val">0.056</span></div>
+  </div>
+  <aside class="notes"><p>Same offices, same noise, same 0.7-day effect, agreed with the owner as the smallest worth acting on. The wedge wins here because most of the variance is between offices and the wedge compares each office with itself many times. It is not a general law: with little between-office variance and strong time trends, a parallel design can win.</p></aside>
+</section>
+
+<section class="slide" id="wedge-risk" data-lo="LO2" data-label="The price">
+  <div class="kicker">The price of the wedge</div>
+  <h2>The effect is identified partly through time: an unplanned trend can bias it</h2>
+  <ul class="bullets">
+    <li>A trend that differs by step (the first offices also got a new manager) looks like the treatment.</li>
+    <li>An effect that grows with time on Manhal is averaged with short exposures.</li>
+    <li>Late steps carry little information; dropping out of the order breaks the randomisation.</li>
+  </ul>
+  <aside class="notes"><p>The lab's stretch adds a trend of 0.05 days a week. If it is the same in every office, week effects absorb it; if it differs by step, the false positive rate rises. The protection is in the plan: the order is drawn and published before week 1, and offices do not choose their step.</p></aside>
+</section>
+
+<section class="slide" id="check-wedge" data-lo="LO2">
+  <div class="kicker">Checkpoint</div>
+  <h2>What must the analysis of a stepped wedge include?</h2>
+  <div class="quiz" data-type="single" data-lo="LO2">
+    <p class="lead">Halfway through Manhal's wedge, an analyst compares all office-weeks with Manhal against all without and finds a large reduction. What is wrong with that comparison?</p>
+    <div class="opts">
+      <div class="opt" data-ok>Treated weeks are later weeks, so anything that changed over time is mixed in</div>
+      <div class="opt" data-why="Thinks the problem is sample size, when the bias does not shrink with more weeks">It uses too few office-weeks to be precise</div>
+      <div class="opt" data-why="Assumes randomising the order makes any comparison fair, when time is not randomised">Nothing: the order was randomised, so the comparison is fair</div>
+      <div class="opt" data-why="Confuses the unit of analysis with the unit of randomisation">It should compare applications, not office-weeks</div>
+    </div>
+    <div class="callout tip why"><b>Why.</b> In a stepped wedge the share of treated offices rises with time; week effects separate the season and trends from the treatment.</div>
+  </div>
+  <aside class="notes"><p>Answer: A. Option C is the most tempting: the order is random, but the calendar is not.</p></aside>
+</section>
+
+<section class="slide lab" id="lab-2-2" data-auto="lab" data-lab="2.2">
+  <aside class="notes"><p>Full mode simulates 1,000 trials per design in about ten seconds; quick mode 200. Watch for schedules where an office's start is drawn per office instead of permuting the six steps (unequal steps), and for standard errors that ignore clustering, which push the false positive rate well above 5%.</p></aside>
+</section>
+
+<!-- Session 3 -->
+
+<section class="slide section" id="s3" data-auto="section" data-session="3"></section>
+
+<section class="slide" id="cannot-force" data-lo="LO2" data-label="Mujib">
+  <div class="kicker">When use cannot be forced</div>
+  <h2>Applicants cannot be made to use Mujib, so randomise the invitation</h2>
+  <div class="flow">
+    <div class="step c-navy"><b>Randomised</b>a text message with a link, to half of 20,000 applicants</div>
+    <div class="arrow">→</div>
+    <div class="step c-teal"><b>Chosen</b>using Mujib</div>
+    <div class="arrow">→</div>
+    <div class="step c-coral"><b>Outcome</b>application returned as incomplete</div>
+  </div>
+  <div class="callout note mt"><b>Two numbers come out.</b> The effect of the invitation, and the effect of using Mujib on those the invitation moved.</div>
+  <aside class="notes"><p>This is the encouragement design. The invitation is the instrument. The citizen channels manager's question is the second number; the committee's is often the first, because sending the message is what they can actually decide to do.</p></aside>
+</section>
+
+<section class="slide" id="users-nonusers" data-lo="LO2" data-label="Users and non-users">
+  <div class="kicker">Lab 2.3, step 1</div>
+  <h2>Users look 15.5 points better than non-users; most of that is who they are</h2>
+  <div class="cols cols-2">
+    <div class="stat"><div class="big">-15.5</div><div class="lbl">points, incomplete rate of users minus non-users</div></div>
+    <ul class="bullets small">
+      <li>Applicants who open a chatbot before applying also read the requirements.</li>
+      <li>That difference exists without Mujib.</li>
+      <li>The comparison is the one Day 3 calls selection into adoption.</li>
+    </ul>
+  </div>
+  <aside class="notes"><p>The planted always-takers have a much lower incomplete rate whatever happens. Keep this number on the board: the complier effect will be well under half of it.</p></aside>
+</section>
+
+<section class="slide" id="itt-first-stage" data-lo="LO2" data-label="ITT and take-up">
+  <div class="kicker">Lab 2.3, steps 2 and 3</div>
+  <h2>The message cut incomplete applications by 1.4 points by moving 22% to use Mujib</h2>
+  <table class="t">
+    <tr><th></th><th class="num">Not texted</th><th class="num">Texted</th><th class="num">Difference</th></tr>
+    <tr><td>Used Mujib</td><td class="num">8.1%</td><td class="num">30.3%</td><td class="num">+22.2 points</td></tr>
+    <tr><td>Returned as incomplete</td><td class="num">-</td><td class="num">-</td><td class="num">-1.39 points (se 0.62)</td></tr>
+  </table>
+  <aside class="notes"><p>Intention to treat: the effect of sending the message to everyone, including the 70% who never use Mujib. First stage: the take-up the message caused. Both are unbiased because the message was randomised.</p></aside>
+</section>
+
+<section class="slide" id="wald" data-lo="LO2" data-label="Compliers">
+  <div class="kicker">Lab 2.3, step 4</div>
+  <h2>Divide the effect of the invitation by the take-up it caused</h2>
+  <div class="cols cols-2">
+    <pre class="code" data-file="Lab 2.3"><code class="language-python">cace = itt / first_stage        # -0.0139 / 0.222
+IV2SLS.from_formula(
+  "incomplete ~ 1 + [used_mujib ~ encouraged]", T
+).fit(cov_type="robust")</code></pre>
+    <div class="stack">
+      <div class="stat"><div class="big">-6.3</div><div class="lbl">points among compliers, 95% interval -11.7 to -0.8</div></div>
+      <div class="stat"><div class="big">-8.0</div><div class="lbl">the generator's truth</div></div>
+    </div>
+  </div>
+  <aside class="notes"><p>Two assumptions: the message acts only through using Mujib (exclusion), and nobody refuses Mujib because they were texted (monotonicity). Angrist, Imbens and Rubin (1996) set out the conditions. Sources: course sources. The interval is wide because only 22% complied: dividing by 0.22 multiplies the standard error by about 4.5, so the trial is worth roughly 0.22 squared, about a twentieth, of a trial in which everyone texted used Mujib.</p></aside>
+</section>
+
+<section class="slide" id="who-compliers" data-lo="LO2" data-label="About whom">
+  <div class="kicker">Lab 2.3, step 5</div>
+  <h2>The estimate is about the 22% the message moved, not about everyone</h2>
+  <div class="bars">
+    <div class="row"><span>Always-takers</span><div class="bar c-teal" style="--w:8%"></div><span class="val">8%</span></div>
+    <div class="row"><span>Compliers</span><div class="bar c-coral" style="--w:22%"></div><span class="val">22%</span></div>
+    <div class="row"><span>Never-takers</span><div class="bar c-navy" style="--w:70%"></div><span class="val">70%</span></div>
+  </div>
+  <div class="callout warn mt"><b>Do not extrapolate.</b> Making Mujib the default channel would reach never-takers, about whom this trial says nothing.</div>
+  <aside class="notes"><p>Shares estimated from the take-up in each arm. Ask the citizen channels manager's question: should the message be sent to every applicant? The intention-to-treat effect answers that, not the complier effect.</p></aside>
+</section>
+
+<section class="slide" id="check-encourage" data-lo="LO2">
+  <div class="kicker">Checkpoint</div>
+  <h2>Which number answers the committee?</h2>
+  <div class="quiz" data-type="single" data-lo="LO2">
+    <p class="lead">The deputy chief executive asks: "If we text every applicant the Mujib link from next month, how much will incomplete applications fall?" Which estimate answers him?</p>
+    <div class="opts">
+      <div class="opt" data-why="Answers a different population: the applicants the message moves, not all applicants texted">The complier effect, -6.3 points</div>
+      <div class="opt" data-ok>The intention-to-treat effect, -1.4 points</div>
+      <div class="opt" data-why="Keeps the selection bias of comparing applicants who chose to use the chatbot">Users against non-users, -15.5 points</div>
+      <div class="opt" data-why="Treats take-up as the outcome, when the question is about incomplete applications">The first stage, +22 points of take-up</div>
+    </div>
+    <div class="callout tip why"><b>Why.</b> His decision is to send the message to everyone, so the effect averaged over everyone texted, including those who ignore it, is the answer.</div>
+  </div>
+  <aside class="notes"><p>Answer: B. The complier effect answers the citizen channels manager's product question: how much does using Mujib help those who use it when prompted?</p></aside>
+</section>
+
+<section class="slide lab" id="lab-2-3" data-auto="lab" data-lab="2.3">
+  <aside class="notes"><p>Watch for the IV formula syntax of linearmodels (brackets around the endogenous part) and for participants dividing by the share of encouraged applicants who used Mujib (30%) instead of the difference in take-up (22%).</p></aside>
+</section>
+
+<!-- Session 4 -->
+
+<section class="slide section" id="s4" data-auto="section" data-session="4"></section>
+
+<section class="slide" id="why-fix-plan" data-lo="LO2" data-label="Why fix it">
+  <div class="kicker">The measurement plan</div>
+  <h2>Decide what counts as success before anyone sees a result</h2>
+  <div class="cols cols-3">
+    <div class="card c-teal"><h4>One primary outcome</h4><p class="small mb0">Otherwise the team reports whichever moved.</p></div>
+    <div class="card c-coral"><h4>The analysis</h4><p class="small mb0">Otherwise the model is chosen for its answer.</p></div>
+    <div class="card c-purple"><h4>The decision rule</h4><p class="small mb0">Otherwise the result is argued into a decision.</p></div>
+  </div>
+  <aside class="notes"><p>The same discipline as pre-registration in DS-302, applied to a programme with a committee at the end. The vendor's report on Day 4 shows what happens without it: the window, the outcome and the comparison were all chosen after the data.</p></aside>
+</section>
+
+<section class="slide" id="plan-design" data-lo="LO2" data-label="Outcome and analysis">
+  <div class="kicker">Lab 2.4, step 1</div>
+  <h2>The primary outcome is defined so two analysts compute the same number</h2>
+  <table class="t small">
+    <tr><th>Part</th><th>Manhal</th></tr>
+    <tr><td>Primary outcome</td><td>days from complete application to signed decision, averaged per office-week; withdrawals counted separately</td></tr>
+    <tr><td>Secondary</td><td>handling minutes; returns by group; share of applicants asked for a record</td></tr>
+    <tr><td>Design</td><td>stepped wedge, order drawn with a published seed before week 1</td></tr>
+    <tr><td>Analysis</td><td>office and week effects, clustered by office, t on 23 degrees of freedom</td></tr>
+    <tr><td>Power</td><td>0.90 for 0.7 days, 1,000 simulated trials</td></tr>
+  </table>
+  <aside class="notes"><p>"Complete application" and "withdrawals" are the two words most often left undefined; each can move the number by itself. Secondary outcomes are listed and labelled, never promoted later.</p></aside>
+</section>
+
+<section class="slide" id="plan-decision" data-lo="LO2" data-label="Decision rule">
+  <div class="kicker">Lab 2.4, step 2</div>
+  <h2>Write the result that would change the decision, in terms of the interval</h2>
+  <table class="t small">
+    <tr><th>Decision</th><th>If the 95% interval of the effect on days</th></tr>
+    <tr><td>Stop</td><td>lies wholly above -0.7: even the best case is too small to act on</td></tr>
+    <tr><td>Continue</td><td>any other result: fix the record feeds, measure another quarter</td></tr>
+    <tr class="hl"><td>Scale</td><td>lies below 0 with the estimate at or below -0.7: add record sources</td></tr>
+  </table>
+  <div class="callout note mt"><b>Stopping rule.</b> No stop for benefit. Stop for harm if returns rise by 3 points or more for any applicant group.</div>
+  <aside class="notes"><p>Check the rule is complete: every possible interval must lead to exactly one decision, so "continue" takes everything that is neither a clear stop nor a clear scale. Stop, continue, scale: the three answers of Day 4. Writing them now means the briefing on Day 4 reads the result against a rule, not against hopes. The harm rule protects applicant groups, the lesson Sayigh teaches on Day 3.</p></aside>
+</section>
+
+<section class="slide" id="plan-data" data-lo="LO2" data-label="Data terms">
+  <div class="kicker">Lab 2.4, step 3: responsible use</div>
+  <h2>Measuring officers and applicants is processing personal data: write the terms</h2>
+  <div class="cols cols-2">
+    <ul class="bullets small">
+      <li><b>Purpose:</b> evaluate Manhal; never to rank or assess officers.</li>
+      <li><b>Minimisation:</b> office, week, group, timestamps; officer codes, no names; no free text.</li>
+      <li><b>Retention:</b> the extract is deleted 12 months after the decision.</li>
+      <li><b>Reporting:</b> aggregates only; no cell under 10 decisions.</li>
+    </ul>
+    <div class="card c-purple"><h4>Checked by the data protection officer</h4><p class="small mb0">She signs the plan against the Personal Data Protection Law and its implementing regulation.</p></div>
+  </div>
+  <aside class="notes"><p>The terms are the participants' own words; the course does not restate the law's articles. Point participants to the official text in the course sources and tell them to read the parts on purpose limitation and retention themselves before the capstone.</p></aside>
+</section>
+
+<section class="slide" id="plan-notice" data-lo="LO2" data-label="Notice">
+  <div class="kicker">Lab 2.4, step 4</div>
+  <h2>Tell officers what is measured, why, and what it will not be used for</h2>
+  <div class="card c-teal"><p class="small mb0">"From the week Manhal starts in your office, the evaluation unit will measure how long permit files that need land registry or civil defence records take. The purpose is to learn whether Manhal helps. It will not be used to assess, rank or discipline anyone. Results are reported for offices, never for individuals, and the data are deleted 12 months after the committee decides."</p></div>
+  <p class="small mt">From the solution's notice, 102 words in full, with the contact for questions.</p>
+  <aside class="notes"><p>The entry asks for the notice to staff whose work is measured. Officers who learn about measurement afterwards stop trusting the next evaluation. Ask: what would make you trust this notice if you were an officer?</p></aside>
+</section>
+
+<section class="slide" id="plan-fingerprint" data-lo="LO2" data-label="Fingerprint">
+  <div class="kicker">Lab 2.4, step 5</div>
+  <h2>Fingerprint the plan, and record the fingerprint where nobody can edit it</h2>
+  <pre class="code" data-file="Lab 2.4"><code class="language-python">text = json.dumps(PLAN, sort_keys=True, ensure_ascii=False)
+U.fingerprint(text)     # SHA-256
+# d2e4f29c171cc92724de0e65c7a7d117d0be5c3348dd28707e51cc3a551534ac
+# one changed word: fe8708975675af330f3486c870e2a529f3b42bcad3bc8deed6907d38a96f4701</code></pre>
+  <div class="callout warn mt"><b>The capstone rule.</b> Your plan is fingerprinted and dated before the starter releases your data.</div>
+  <aside class="notes"><p>The fingerprint proves the plan has not changed since it was recorded; the date proves when. A commit in a public repository, a signed email to the committee, or the minutes do both. In the capstone, the starter refuses to release data without a plan file and prints the fingerprint it saw.</p></aside>
+</section>
+
+<section class="slide" id="check-plan" data-lo="LO2">
+  <div class="kicker">Checkpoint</div>
+  <h2>What should the plan have said?</h2>
+  <div class="quiz" data-type="single" data-lo="LO2">
+    <p class="lead">Six months into Manhal, days to decision show nothing, but officer minutes fell. The owner wants to report minutes as the main result. What protects you?</p>
+    <div class="opts">
+      <div class="opt" data-why="Treats a fingerprint as a decision, when it only proves the text is unchanged">The fingerprint, which shows the plan is genuine</div>
+      <div class="opt" data-why="Lets the data choose the outcome, which is the forking path the plan exists to close">Reporting whichever outcome moved, with an honest note</div>
+      <div class="opt" data-ok>The plan's single primary outcome, fixed before the rollout</div>
+      <div class="opt" data-why="Adds a correction for many outcomes but still lets the team choose what to headline">A correction for multiple outcomes</div>
+    </div>
+    <div class="callout tip why"><b>Why.</b> A primary outcome named before the data decides what the headline is; minutes are reported, as a secondary outcome.</div>
+  </div>
+  <aside class="notes"><p>Answer: C. The fingerprint (A) matters only because the plan names a primary outcome; on its own it decides nothing.</p></aside>
+</section>
+
+<section class="slide lab" id="lab-2-4" data-auto="lab" data-lab="2.4">
+  <aside class="notes"><p>This lab is mostly writing. Push for decision rules in terms of the interval, not "if it works". The solution saves artifacts/manhal_plan.json and its fingerprint. The power comes from Lab 2.2's supplied reference, so nobody depends on finishing Lab 2.2.</p></aside>
+</section>
+
+<section class="slide" id="wrap-up" data-lo="LO2" data-label="Wrap-up">
+  <div class="kicker">Day 2 in three lines</div>
+  <h2>Design before the rollout</h2>
+  <div class="cols cols-3">
+    <div class="card c-teal"><h4>Unit and clusters</h4><p class="small mb0">Randomise offices; power comes from the number of offices and their own baselines.</p></div>
+    <div class="card c-coral"><h4>Wedge or encouragement</h4><p class="small mb0">Randomise the order when all must get it; the invitation when use cannot be forced.</p></div>
+    <div class="card c-purple"><h4>Fixed in advance</h4><p class="small mb0">Outcome, analysis, decision rule, data terms and notice, fingerprinted.</p></div>
+  </div>
+  <aside class="notes"><p>Ask: which of Sayigh's mistakes would a plan like this have prevented? Hold the answers for Day 3.</p></aside>
+</section>
+
+<section class="slide dark" id="next" data-label="Next">
+  <div class="kicker">Tomorrow</div>
+  <h2>After the rollout: Sayigh happened without a plan</h2>
+  <ul class="bullets">
+    <li>Refresh the staggered difference-in-differences estimator and the event study (DS-303, Day 3).</li>
+    <li>Look at <code>labs/data/offices.csv</code>: who volunteered, and when each office adopted.</li>
+    <li>Guess: did the keenest offices gain more or less than the others?</li>
+  </ul>
+  <aside class="notes"><p>Self-study: DS-303's staggered adoption session. Day 3 assumes it and applies it.</p></aside>
+</section>

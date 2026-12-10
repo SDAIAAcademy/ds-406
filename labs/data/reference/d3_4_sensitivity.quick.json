@@ -1,0 +1,63 @@
+{
+ "__frame__": {
+  "columns": [
+   "specification",
+   "estimate",
+   "lo",
+   "hi"
+  ],
+  "index": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "data": [
+   [
+    "main: not-yet controls, training week excluded, 4-week base",
+    -5.9194091154,
+    -6.3063738302,
+    -5.338201857
+   ],
+   [
+    "never-treated offices only as controls",
+    -5.7934902639,
+    -6.2120022641,
+    -5.2379528174
+   ],
+   [
+    "training week left in the base",
+    -6.3682481262,
+    -6.8369590344,
+    -5.8241626138
+   ],
+   [
+    "2-week base window",
+    -6.0403323362,
+    -6.5816339165,
+    -5.5587080103
+   ],
+   [
+    "without the five volunteer offices",
+    -6.2479565813,
+    -6.7018870337,
+    -5.6162926611
+   ],
+   [
+    "spillover-corrected controls",
+    -7.1530906061,
+    -7.5993786839,
+    -6.5092015959
+   ],
+   [
+    "two-way fixed effects (for contrast)",
+    -7.7924777224,
+    -8.6370159936,
+    -6.9479394512
+   ]
+  ]
+ }
+}

@@ -1,0 +1,749 @@
+{
+  "format": "academy-bank",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q-d1-estimand-horizon",
+      "type": "single",
+      "prompt": "The director of permit offices wants Sayigh's claim C1 written as an estimand. Her draft reads: officer minutes per decision, with Sayigh against without, mean difference. Which part is still missing and matters most for Sayigh?",
+      "options": [
+        "The statistical test to be used",
+        "The horizon: which weeks after adoption the difference covers",
+        "The name of the vendor that supplies the tool",
+        "The number of drafts generated per office"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "An effect that fades after the first weeks gives different answers over different horizons, so the estimand must say which weeks it covers.",
+      "misconceptions": [
+        "Puts the method before the question: the test is chosen after the estimand",
+        "",
+        "Confuses who supplies the tool with what is being estimated",
+        "Treats an output count as part of the effect being estimated"
+      ],
+      "lo": [
+        "LO1"
+      ],
+      "day": "day1",
+      "session": 1,
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "q-d1-output-outcome",
+      "type": "single",
+      "prompt": "Mujib's dashboard shows 48,000 chatbot conversations in a quarter. The citizen channels manager wants to report it as the programme's main result. In a logic model, what is it?",
+      "options": [
+        "An outcome: applicants were helped",
+        "Impact: the Authority serves citizens better",
+        "An output: what the programme produced",
+        "An input: the resources the chatbot used"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "A count of conversations is produced by the programme and visible only in its logs; it says nothing about incomplete applications or calls.",
+      "misconceptions": [
+        "Takes use as proof that something changed for applicants",
+        "Jumps from a count of use to the Authority's purpose",
+        "",
+        "Mixes up what was spent with what was done"
+      ],
+      "lo": [
+        "LO1"
+      ],
+      "day": "day1",
+      "session": 1,
+      "level": "understand",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "q-d1-speed-quality",
+      "type": "single",
+      "prompt": "After a quarter, officer minutes per decision fell by 9 in one office and the return rate for individual applicants rose from 10% to 14%. Which conclusion does the measure table support?",
+      "options": [
+        "The office improved: speed is the claim that matters",
+        "Report both: part of the speed may have been bought with errors for one group",
+        "Ignore the returns: they are a small share of decisions",
+        "Drop the speed measure until quality is measured blind"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Speed and quality are reported together; a rise in returns for one group can cancel part of the time saved and is a harm in itself.",
+      "misconceptions": [
+        "Reads one kind of measure alone and rewards fast wrong decisions",
+        "",
+        "Treats a share as negligible without pricing it: each return costs money and a citizen's time",
+        "Throws away a valid measure instead of adding the missing one"
+      ],
+      "lo": [
+        "LO1"
+      ],
+      "day": "day1",
+      "session": 2,
+      "level": "analyze",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "q-d1-kappa-chance",
+      "type": "single",
+      "prompt": "Two raters both pass 90% of the letters they rate and agree on 84% of them. What does a kappa near zero tell you?",
+      "options": [
+        "The raters agree no more than two raters passing 90% at random would",
+        "The raters are well calibrated because they agree on most letters",
+        "The rubric has too many levels to be useful",
+        "The letters are all of the same quality"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "With pass rates of 90%, chance alone gives 82% agreement, so 84% is barely above it; kappa measures agreement beyond chance.",
+      "misconceptions": [
+        "",
+        "Trusts percent agreement, which ignores the agreement chance alone gives",
+        "Blames the rubric for a pass-or-fail result that has only two levels",
+        "Reads low agreement as proof that there is nothing to tell apart"
+      ],
+      "lo": [
+        "LO1"
+      ],
+      "day": "day1",
+      "session": 3,
+      "level": "analyze",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "q-d1-unblinded",
+      "type": "single",
+      "prompt": "A manager rates 40 letters and finds Sayigh's letters 0.8 points better; she knew which letters Sayigh drafted. Two blind raters find 0.5 points on the same letters. What should the report say about quality?",
+      "options": [
+        "Sayigh improves quality by 0.8 points",
+        "Sayigh improves quality by the average, 0.65 points",
+        "Quality cannot be judged from ratings at all",
+        "Use the blind ratings; the manager's ratings may carry her expectation"
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "A rater who knows how a letter was drafted rates her expectation along with the letter; only the blind ratings can support the claim.",
+      "misconceptions": [
+        "Takes the most favourable number without asking how it was produced",
+        "Averages a biased measurement with an unbiased one, keeping half the bias",
+        "Discards a sound method because one rater was not blind",
+        ""
+      ],
+      "lo": [
+        "LO1"
+      ],
+      "day": "day1",
+      "session": 3,
+      "level": "evaluate",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "q-d1-survey-vs-logs",
+      "type": "single",
+      "prompt": "Officers in the volunteer offices report saving 20 minutes per decision; the logs, compared with offices not yet using Sayigh, show about 8. Which statement is right?",
+      "options": [
+        "The survey is right: officers know their own work best",
+        "The logs measure time; the survey measures how officers experience the tool",
+        "The true saving is about 14 minutes, between the two",
+        "Neither can be used until a third source agrees"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Self-reports run above measured time, most of all among keen adopters; they describe experience, while the logs against a comparison group measure the change.",
+      "misconceptions": [
+        "Assumes people can judge their own time saved, which published trials contradict",
+        "",
+        "Averages a belief with a measurement",
+        "Waits for agreement instead of judging how each number was produced"
+      ],
+      "lo": [
+        "LO1"
+      ],
+      "day": "day1",
+      "session": 4,
+      "level": "evaluate",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "q-d2-design-effect",
+      "type": "single",
+      "prompt": "A trial of a new records tool randomises 30 offices. Each office handles 400 relevant files during the trial and the intraclass correlation is 0.05. About how many independent files is the trial worth?",
+      "options": [
+        "12,000: every file counts",
+        "About 570",
+        "30: only offices count",
+        "About 6,000: half the files"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "The design effect is 1 + 399 x 0.05, about 21, so 12,000 files are worth about 12,000 / 21, roughly 570 independent files.",
+      "misconceptions": [
+        "Ignores clustering, which promises a far more sensitive trial than the design gives",
+        "",
+        "Overcorrects: files within an office still add some information when the ICC is below 1",
+        "Guesses a fixed discount instead of computing the design effect from the ICC"
+      ],
+      "lo": [
+        "LO2"
+      ],
+      "day": "day2",
+      "session": 1,
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "q-d2-wedge-when",
+      "type": "single",
+      "prompt": "A ministry must give a new case tool to all 18 of its branches within nine months and wants a credible estimate of its effect. Which design fits best?",
+      "options": [
+        "Nine branches get it now, nine never",
+        "Branches volunteer, and volunteers go first",
+        "A stepped wedge: the order of branches drawn at random, all treated by month nine",
+        "Give it to all branches at once and compare before with after"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "A stepped wedge randomises the order, meets the deadline and gives each branch its own before and after with branches not yet treated as comparison.",
+      "misconceptions": [
+        "Breaks the rule that every branch must have the tool within nine months",
+        "Lets the keenest branches go first, which brings back selection into adoption",
+        "",
+        "Leaves no comparison group, so anything that changed in those months looks like the tool"
+      ],
+      "lo": [
+        "LO2"
+      ],
+      "day": "day2",
+      "session": 2,
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "q-d2-wedge-time",
+      "type": "tf",
+      "prompt": "In a stepped-wedge trial, week effects can be left out of the analysis because the order of offices was randomised.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "The share of treated offices rises with time, so anything that changes over time is mixed into the treatment unless the model includes week effects.",
+      "misconceptions": [
+        "Assumes randomising the order also randomises the calendar",
+        ""
+      ],
+      "lo": [
+        "LO2"
+      ],
+      "day": "day2",
+      "session": 2,
+      "level": "understand",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "q-d2-complier",
+      "type": "single",
+      "prompt": "A text message invites a random half of applicants to use a chatbot. Use is 10% without the message and 40% with it; incomplete applications fall by 1.5 points among those texted. What is the effect of using the chatbot among compliers?",
+      "options": [
+        "-1.5 points",
+        "-3.75 points",
+        "-15 points",
+        "-5 points"
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "The complier effect is the intention-to-treat effect divided by the take-up the message caused: -1.5 / 0.30 = -5 points.",
+      "misconceptions": [
+        "Reports the effect of the invitation as the effect of use",
+        "Divides by the take-up among those texted (40%) instead of the difference the message caused",
+        "Divides by the take-up without the message (10%)",
+        ""
+      ],
+      "lo": [
+        "LO2"
+      ],
+      "day": "day2",
+      "session": 3,
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "q-d2-decision-rule",
+      "type": "single",
+      "prompt": "Which decision rule belongs in a measurement plan written before a rollout?",
+      "options": [
+        "Scale if the result is positive and the owner is satisfied",
+        "Scale if the 95% interval lies below zero and the estimate is at or beyond the smallest effect worth acting on",
+        "Decide after seeing which outcomes improved",
+        "Scale if the p-value of any outcome is below 0.05"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "A useful rule is stated in terms of the interval and a pre-agreed threshold, so the result cannot be argued into a decision afterwards.",
+      "misconceptions": [
+        "Leaves the decision to judgement after the data, which the plan exists to prevent",
+        "",
+        "Lets the data choose the outcome: the forking path the plan closes",
+        "Allows any of many outcomes to decide, which makes a chance success likely"
+      ],
+      "lo": [
+        "LO2"
+      ],
+      "day": "day2",
+      "session": 4,
+      "level": "evaluate",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "q-d3-selection",
+      "type": "single",
+      "prompt": "A records tool reached volunteer branches first. Six months later, branches with the tool close files 20% faster than branches without it. Before the rollout, the volunteer branches were already 15% faster. What does the 20% mainly measure?",
+      "options": [
+        "The effect of the tool",
+        "Mostly the gap that existed before the tool, plus some effect",
+        "Nothing: the comparison is meaningless",
+        "The effect of the tool on the slowest branches"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Branches that chose the tool were faster beforehand, so the comparison mixes that earlier gap with whatever the tool did.",
+      "misconceptions": [
+        "Ignores selection into adoption",
+        "",
+        "Overcorrects: the comparison still contains the effect, mixed with the earlier gap",
+        "Assigns the result to branches that did not adopt"
+      ],
+      "lo": [
+        "LO3"
+      ],
+      "day": "day3",
+      "session": 1,
+      "level": "analyze",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "q-d3-controls",
+      "type": "single",
+      "prompt": "A tool went live in three waves: weeks 10, 20 and 30. To estimate the week-20 wave's effect in week 24, which branches are valid controls?",
+      "options": [
+        "The week-10 wave",
+        "Both other waves",
+        "The week-30 wave, untreated and not yet training in week 24",
+        "None: each wave can only be compared with itself"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "A control must be untreated at both ends of the comparison; the week-10 wave is treated and its own effect is changing.",
+      "misconceptions": [
+        "Uses already-treated branches as controls, the forbidden comparison inside two-way fixed effects",
+        "Includes the already-treated wave alongside the valid one",
+        "",
+        "Confuses before-after with a difference in differences"
+      ],
+      "lo": [
+        "LO3"
+      ],
+      "day": "day3",
+      "session": 2,
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "q-d3-training-week",
+      "type": "tf",
+      "prompt": "If branches spend the week before go-live in training and work more slowly that week, using that week as the base of the comparison makes the tool's effect look larger than it is.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "A slow base week makes every later week look faster by comparison, which is credited to the tool.",
+      "misconceptions": [
+        "",
+        "Thinks a base week cannot bias the estimate because it lies before go-live"
+      ],
+      "lo": [
+        "LO3"
+      ],
+      "day": "day3",
+      "session": 2,
+      "level": "understand",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "q-d3-subgroup",
+      "type": "single",
+      "prompt": "An evaluation planned in advance to report effects by applicant group. It finds no change in returns on average, but 2.6 more points of returns for individual applicants (95% interval 0.1 to 5.2). How should the report treat it?",
+      "options": [
+        "Leave it out: the average shows no harm",
+        "Report it only after correcting for every subgroup looked at",
+        "Report it as noise, since the interval nearly touches zero",
+        "Report it as a likely harm to one group, and plan a check of it"
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "A planned subgroup with a material effect, especially a harm, is a finding; the honest wording reflects its interval.",
+      "misconceptions": [
+        "Lets an average hide harm to one group",
+        "Applies a correction meant for unplanned searches to a planned comparison",
+        "Treats an interval that excludes zero as no evidence",
+        ""
+      ],
+      "lo": [
+        "LO3"
+      ],
+      "day": "day3",
+      "session": 3,
+      "level": "evaluate",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "q-d3-spillover",
+      "type": "single",
+      "prompt": "Branches still waiting for a tool copy its templates from neighbouring branches that have it. What does this do to a staggered estimate that uses the waiting branches as controls?",
+      "options": [
+        "Makes the effect look smaller than it is",
+        "Makes the effect look larger than it is",
+        "Nothing, because the estimator compares changes",
+        "Only widens the interval"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "The controls improve because of the tool, so the difference between treated branches and controls understates the effect.",
+      "misconceptions": [
+        "",
+        "Gets the direction wrong: the controls' improvement is subtracted",
+        "Assumes comparing changes removes anything that happens to the controls",
+        "Confuses a bias with noise"
+      ],
+      "lo": [
+        "LO3"
+      ],
+      "day": "day3",
+      "session": 4,
+      "level": "analyze",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "q-d3-novelty",
+      "type": "single",
+      "prompt": "A tool's effect is 8 minutes in its first eight weeks and 6 minutes afterwards. Which figure belongs in a value case for its first full year?",
+      "options": [
+        "8 minutes: the best weeks show what it can do",
+        "7 minutes: the midpoint",
+        "Mostly the later 6 minutes, weighted by how many weeks each period covers",
+        "Neither: effects that change cannot be valued"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "A year is mostly later weeks; valuing it at the novelty-period effect overstates the year.",
+      "misconceptions": [
+        "Values the year at the novelty peak",
+        "Averages the two periods as if they were equally long",
+        "",
+        "Gives up on valuation instead of weighting the periods"
+      ],
+      "lo": [
+        "LO3"
+      ],
+      "day": "day3",
+      "session": 4,
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "q-d4-sunk-cost",
+      "type": "single",
+      "prompt": "A committee must decide whether to keep a records tool next year. It cost SAR 400,000 to install last year and SAR 600,000 a year to run. Which costs belong in next year's value case?",
+      "options": [
+        "SAR 1,000,000: everything the tool has cost",
+        "SAR 600,000: the running cost of next year",
+        "SAR 400,000: the installation, to recover it",
+        "SAR 800,000: the running cost plus half the installation"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "The installation is spent whatever the committee decides; only costs that depend on next year's decision count.",
+      "misconceptions": [
+        "Counts a sunk cost, which no decision now can recover",
+        "",
+        "Treats recovering past spending as a reason to continue",
+        "Spreads a sunk cost over years as if it were still to be paid"
+      ],
+      "lo": [
+        "LO4"
+      ],
+      "day": "day4",
+      "session": 1,
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "q-d4-distribution",
+      "type": "single",
+      "prompt": "A value case gives a median net value of SAR 0.4 million a year, and 35% of simulated years below zero. How should it be reported?",
+      "options": [
+        "The programme earns SAR 0.4 million a year",
+        "The programme may lose money, so it fails",
+        "About two years in three pay back, at a typical SAR 0.4 million",
+        "The result is inconclusive until no simulated year loses money"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "The chance of breaking even, with the typical value, carries the uncertainty a single number hides.",
+      "misconceptions": [
+        "Reports the median as certain",
+        "Treats any chance of loss as failure",
+        "",
+        "Demands certainty no value case can give"
+      ],
+      "lo": [
+        "LO4"
+      ],
+      "day": "day4",
+      "session": 1,
+      "level": "evaluate",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "q-d4-effect-input",
+      "type": "tf",
+      "prompt": "In a value case simulated many times, drawing the effect from the bootstrap draws of its estimate carries the effect's uncertainty into the value.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Each simulated year uses a plausible effect, so the spread of the value reflects how uncertain the effect is.",
+      "misconceptions": [
+        "",
+        "Thinks a value case should use the point estimate and add uncertainty only for costs"
+      ],
+      "lo": [
+        "LO4"
+      ],
+      "day": "day4",
+      "session": 1,
+      "level": "understand",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "q-d4-before-after-claim",
+      "type": "single",
+      "prompt": "A report says a scheduling tool cut waiting times by 20%: from 15 days in the six months before it to 12 days in the six months after, in the four branches that asked for it. Which two flaws apply?",
+      "options": [
+        "Self-report and activity as outcome",
+        "Before and after with no comparison, and a self-selected group",
+        "Unblinded rating and extrapolation",
+        "None: waiting times come from the system"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Waiting times may have fallen everywhere, and branches that asked for the tool may differ from the others.",
+      "misconceptions": [
+        "Names survey flaws for a measure taken from the system",
+        "",
+        "Names flaws of ratings and scaling the claim does not involve",
+        "Thinks a system measure guarantees a sound comparison"
+      ],
+      "lo": [
+        "LO5"
+      ],
+      "day": "day4",
+      "session": 3,
+      "level": "analyze",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "q-d4-partly",
+      "type": "single",
+      "prompt": "A vendor claims a 0.8-point gain in quality from managers' ratings. Blind raters find 0.5 points on 40 cases. How should the claim be graded?",
+      "options": [
+        "Supported: both show a gain",
+        "Unsupported: the managers knew which cases used the tool",
+        "Partly supported: the direction holds, the size does not",
+        "Cannot be graded without a larger sample"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "The blind ratings agree on the direction but give a smaller gain, at the edge of chance on 40 cases.",
+      "misconceptions": [
+        "Accepts the size because the direction agrees",
+        "Discards the claim entirely, ignoring that blind raters also see a gain",
+        "",
+        "Refuses a grade the evidence already allows"
+      ],
+      "lo": [
+        "LO5"
+      ],
+      "day": "day4",
+      "session": 3,
+      "level": "evaluate",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "q-d4-memo-order",
+      "type": "single",
+      "prompt": "Your memo on a vendor report goes to the deputy chief executive. What should its first sentence say?",
+      "options": [
+        "How the review was done",
+        "Whether the report supports the decision it recommends",
+        "A summary of the vendor's seven claims",
+        "Thanks to the vendor for the report"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "An executive reads from the top until they stop; the answer to the question asked comes first.",
+      "misconceptions": [
+        "Leads with method, which the reader may never reach the end of",
+        "",
+        "Repeats the report instead of answering about it",
+        "Spends the first line on courtesy instead of the answer"
+      ],
+      "lo": [
+        "LO5"
+      ],
+      "day": "day4",
+      "session": 3,
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "q-d4-one-rec",
+      "type": "single",
+      "prompt": "Which closing best serves an executive committee deciding on a programme?",
+      "options": [
+        "Three options with their pros and cons, for the committee to choose",
+        "Continue, with two conditions checked at the next quarterly review",
+        "More research is needed before any decision",
+        "Scale, since the effect is positive"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "One recommendation with dated conditions gives a decision now and the terms on which it is revisited.",
+      "misconceptions": [
+        "Hands the analyst's judgement to the committee",
+        "",
+        "Avoids a decision the evidence already supports",
+        "Ignores the size, harm and value findings behind the sign of the effect"
+      ],
+      "lo": [
+        "LO6"
+      ],
+      "day": "day4",
+      "session": 4,
+      "level": "evaluate",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "q-d4-words",
+      "type": "single",
+      "prompt": "On the course's scale, how should a brief describe an 85% chance that a programme pays back?",
+      "options": [
+        "Almost certain",
+        "Very likely",
+        "Likely",
+        "Significant"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Very likely covers 80% to just below 95% on the scale; the number goes beside the words.",
+      "misconceptions": [
+        "Rounds up to the top of the scale, which starts at 95%",
+        "",
+        "Uses the band below, which ends at 80%",
+        "Uses a statistical term the committee cannot act on"
+      ],
+      "lo": [
+        "LO6"
+      ],
+      "day": "day4",
+      "session": 4,
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1
+    },
+    {
+      "id": "q-d4-counterfactual-line",
+      "type": "single",
+      "prompt": "A programme view shows handling time across all offices falling from 59 to 47 minutes over the year. What should be added so the committee does not credit the whole fall to the programme?",
+      "options": [
+        "The number of drafts generated each week",
+        "A line of the estimated minutes without the programme",
+        "The target as a horizontal line",
+        "A larger font for the 47"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "The counterfactual line separates the programme's part from the drift every office shared.",
+      "misconceptions": [
+        "Adds activity, which says nothing about what caused the fall",
+        "",
+        "Adds the target, which does not show how much of the fall is the programme's",
+        "Changes emphasis without adding evidence"
+      ],
+      "lo": [
+        "LO6",
+        "LO4"
+      ],
+      "day": "day4",
+      "session": 2,
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1
+    }
+  ]
+}

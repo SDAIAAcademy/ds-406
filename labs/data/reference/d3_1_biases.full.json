@@ -1,0 +1,39 @@
+{
+ "__frame__": {
+  "columns": [
+   "comparison",
+   "estimate",
+   "truth",
+   "bias",
+   "source"
+  ],
+  "index": [
+   0,
+   1,
+   2
+  ],
+  "data": [
+   [
+    "adopters vs non-adopters, weeks 27-30",
+    -13.339835673,
+    -7.776,
+    -5.563835673,
+    "selection: faster offices adopted first"
+   ],
+   [
+    "pilot before-after, weeks 12-17",
+    -9.5400859654,
+    -8.96,
+    -0.5800859654,
+    "drift and season shared by every office"
+   ],
+   [
+    "pilot before-after minus untreated drift",
+    -8.2921894512,
+    -8.96,
+    0.6678105488,
+    "removes the drift: a first difference in differences"
+   ]
+  ]
+ }
+}
