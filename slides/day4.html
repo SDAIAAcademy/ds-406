@@ -30,10 +30,11 @@
   <div class="kicker">What Sayigh is worth</div>
   <h2>Three numbers for Sayigh's yearly value, and only one has a range</h2>
   <div class="cols cols-3">
-    <div class="stat"><div class="big">SAR 6.0 m</div><div class="lbl">the charter's promise, C5</div></div>
-    <div class="stat"><div class="big">SAR 3.4 m</div><div class="lbl">the vendor's report, R7: 18% of officer time at 24 offices</div></div>
+    <div class="stat"><div class="big">SAR 6.0 m</div><div class="lbl">the charter's promise, claim C5</div></div>
+    <div class="stat"><div class="big">SAR 3.4 m</div><div class="lbl">the vendor's report, claim R7: 18% of officer time at 24 offices</div></div>
     <div class="stat"><div class="big">SAR 0.0 m</div><div class="lbl">net, typical year; -0.4 to +0.5 m in 90% of simulated years, Lab 4.1</div></div>
   </div>
+  <div class="callout note mt"><b>In plain words.</b> SAR m means millions of Saudi riyals. The first two count benefits only, with no costs and no range. Net value subtracts the costs.</div>
   <aside class="notes"><p>The first two are gross benefits from a point estimate, with no costs and no range. A committee that sees one number assumes it is certain. Today's value case is a distribution of next year's net value.</p></aside>
 </section>
 
@@ -50,6 +51,7 @@
     <tr><td>Officer minute; a return</td><td>SAR 2.6; SAR 180</td><td>charter</td></tr>
     <tr><td>Licence, integration, blind review</td><td>SAR 1.63 m a year</td><td>charter</td></tr>
   </table>
+  <div class="callout tip mt"><b>Why it matters.</b> A saved minute is worth SAR 2.6 only if it goes to other work.</div>
   <aside class="notes"><p>Training (SAR 900 per officer) is spent already for 21 offices: a decision about next year counts next year's costs only. The redeployment range is a judgement: say whose, in the brief. A saved minute is worth SAR 2.6 only if it is spent on other work.</p><p>Scope: the case values a year of Sayigh in all 24 offices, as the licence covers. If a participant asks about the three offices not yet on it, their one-off training is small next to the SAR 1.63 m and is left out; the recommendation still decides on those three separately.</p></aside>
 </section>
 
@@ -62,6 +64,7 @@ use = rng.normal(0.77, 0.04, n).clip(0, 1)     # share drafted with Sayigh
 benefit = decisions * -eff * (use / 0.77) * red * 2.6
 returns = sum(d_g * rng.normal(est_g, sd_g, n) * 180 for each group g)
 net = benefit - returns - 1_630_000</code></pre>
+  <div class="callout note mt"><b>In plain words.</b> Each run draws one value for every uncertain input and computes one possible year. Together, the runs form a distribution: the values a year can take, and how often each occurs.</div>
   <aside class="notes"><p>Monte Carlo propagation: the effect's uncertainty comes straight from the bootstrap draws rather than a normal approximation. The use ratio scales the effect, which was measured at 77% use. Ask: which of these inputs could the committee change? Use, and the returns for individual applicants.</p></aside>
 </section>
 
@@ -72,6 +75,7 @@ net = benefit - returns - 1_630_000</code></pre>
     <img src="../assets/sayigh_value_case.png" alt="Two histograms of one year's net value in SAR million: as is, centred near zero from about -1.0 to +1.2; with the individual applicants' templates fixed, shifted right by about 0.3 million, with most of its mass above zero" width="700">
     <figcaption>20,000 simulated years. As is: median SAR +0.02 m, P(break even) 53%. Templates fixed: 91%.</figcaption>
   </figure>
+  <p class="small mt-s"><b>P(break even)</b>, the probability of breaking even: the share of simulated years whose net value is zero or more.</p>
   <aside class="notes"><p>Fixing the templates removes about SAR 0.3 million of extra returns for individual applicants (63,196 decisions times 2.6 points times SAR 180). The harm found on Day 3 is also the biggest lever in the value case.</p></aside>
 </section>
 
@@ -91,9 +95,10 @@ net = benefit - returns - 1_630_000</code></pre>
   <div class="kicker">National references</div>
   <h2>National standards ask for payback and return on investment; give them as distributions</h2>
   <div class="cols cols-2">
-    <div class="card c-teal"><h4>NDMO Data Value Realization</h4><p class="small mb0">Each data use case documented with its projected payback period and return on investment.</p></div>
-    <div class="card c-cyan"><h4>SDAIA AI Adoption Framework</h4><p class="small mb0">Link each initiative to measurable outputs such as work hours saved, and evaluate its return on investment.</p></div>
+    <div class="card c-teal"><h4>NDMO Data Value Realization</h4><p class="small mb0">By the National Data Management Office (NDMO). Each data use case documented with its projected payback period and return on investment.</p></div>
+    <div class="card c-cyan"><h4>SDAIA AI Adoption Framework</h4><p class="small mb0">By the Saudi Data and Artificial Intelligence Authority (SDAIA). Link each initiative to measurable outputs such as work hours saved, and evaluate its return on investment.</p></div>
   </div>
+  <div class="callout note mt"><b>Two terms.</b> The payback period is the time until benefits cover the costs. Return on investment is net value divided by costs.</div>
   <aside class="notes"><p>Both documents are in the course sources. Neither prescribes a point estimate; a distribution with the chance of paying back answers what they ask, and is harder to inflate.</p></aside>
 </section>
 
@@ -128,10 +133,11 @@ net = benefit - returns - 1_630_000</code></pre>
     <ul class="bullets">
       <li>Drafts generated: rises whatever happens to decisions.</li>
       <li>Logins and satisfaction: from volunteers.</li>
-      <li>Minutes saved, self-reported: more than twice what the logs show.</li>
+      <li>Minutes saved, as officers reported them: more than twice what the logs show.</li>
     </ul>
     <div class="card c-coral"><h4>The committee's question</h4><p class="small mb0">Keep Sayigh as it is, keep it with conditions, or stop it?</p></div>
   </div>
+  <div class="callout warn mt"><b>In plain words.</b> Activity counts how much the tool is used. It can rise while decisions get no faster and no better.</div>
   <aside class="notes"><p>Day 1 separated activity, speed, quality and value. A view for leadership shows the measures that bear on its decision, and says how sure we are about each.</p></aside>
 </section>
 
@@ -144,6 +150,7 @@ net = benefit - returns - 1_630_000</code></pre>
     <div class="stat"><div class="big">53%</div><div class="lbl">chance a year pays back</div></div>
     <div class="stat"><div class="big">77%</div><div class="lbl">decisions drafted with Sayigh; promised 90%</div></div>
   </div>
+  <div class="callout note mt"><b>One number each</b> for speed, quality, value and use. A point is one percentage point of the return rate.</div>
   <aside class="notes"><p>Speed, quality for the harmed group, value and use: one each. Use is the only activity measure on the screen, because the value case depends on it and the committee can act on it.</p></aside>
 </section>
 
@@ -153,6 +160,7 @@ net = benefit - returns - 1_630_000</code></pre>
   <figure class="figure">
     <img src="../assets/sayigh_programme_view.png" alt="Dashboard of four panels under four headline numbers: observed minutes per decision falling below a dashed line of estimated minutes without Sayigh from week 10 on; the effect at -10% with a short interval far from the -40% target and the -18% vendor claim; returns by group with individual applicants above zero in red; a histogram of net value centred on zero" width="820">
   </figure>
+  <p class="small mt-s"><b>Counterfactual:</b> what would have happened without Sayigh. The dashed line estimates it.</p>
   <aside class="notes"><p>Walk it top-left to bottom-right. The dashed line is the estimated minutes without Sayigh: observed minus the event-time effect for each office-week. Vertical dotted lines mark the four waves. Ask: what would the deputy chief executive look at first? Usually the target panel.</p></aside>
 </section>
 
@@ -167,6 +175,7 @@ net = benefit - returns - 1_630_000</code></pre>
     </ul>
     <div class="card c-purple"><h4>A line, not a sentence</h4><p class="small mb0">A trend chart without the counterfactual line invites the before-after reading the committee will make anyway.</p></div>
   </div>
+  <p class="small mt"><b>Drift</b> is the change that every office shared, with or without Sayigh.</p>
   <aside class="notes"><p>The gap at the end of the year is smaller than the effect per treated office because three offices never had Sayigh and four only from week 40. Most of the year's fall is drift that every office shared.</p></aside>
 </section>
 
@@ -219,6 +228,7 @@ net = benefit - returns - 1_630_000</code></pre>
     <tr><td>Unblinded rating</td><td>expectation enters the score</td><td>Day 1</td></tr>
     <tr><td>Extrapolation</td><td>scales a biased point, no costs</td><td>Day 4</td></tr>
   </table>
+  <p class="small mt">Use it to read a report: tag each claim with one or two flaws from this list.</p>
   <aside class="notes"><p>The catalogue is a reading tool: each claim of a report gets one or two codes. It is not exhaustive; contamination between groups and outcome switching are two more to watch for.</p></aside>
 </section>
 
@@ -235,6 +245,7 @@ net = benefit - returns - 1_630_000</code></pre>
     <tr><td>R6 · 43.5 against 58.7 minutes</td><td>selection</td><td>unsupported</td></tr>
     <tr><td>R7 · SAR 3.4 million a year</td><td>extrapolation</td><td>unsupported</td></tr>
   </table>
+  <p class="small mt"><b>Partly:</b> the direction holds, but not the size or scope. <b>Unsupported:</b> the evidence cannot show the claim.</p>
   <aside class="notes"><p>"Partly" means the direction holds and the size or scope does not. Grading a claim is not grading the vendor: R1 and R4 point the right way.</p></aside>
 </section>
 
@@ -243,8 +254,9 @@ net = benefit - returns - 1_630_000</code></pre>
   <h2>Re-run from the data, both partly supported claims shrink</h2>
   <div class="cols cols-2">
     <div class="card c-teal"><h4>R1 · speed</h4><p class="small mb0">Before-after in the pilot: -18%. Minus the change in offices without Sayigh: <b>-16%</b>, still in the pilot's first weeks. All offices over the year: about -10%.</p></div>
-    <div class="card c-coral"><h4>R4 · quality</h4><p class="small mb0">Manager, who knew: +0.8 points. Blind raters: <b>+0.5</b>, on 40 decisions, at the edge of chance.</p></div>
+    <div class="card c-coral"><h4>R4 · quality</h4><p class="small mb0">Manager, who knew: +0.8 points. Blind raters, who did not know: <b>+0.5</b>, on 40 decisions, at the edge of chance.</p></div>
   </div>
+  <div class="callout tip mt"><b>Why it matters.</b> A re-run replaces an argument with a number.</div>
   <aside class="notes"><p>Re-running a claim is the strongest review: it replaces an argument with a number. Choose claims that the decision depends on and that the data can reproduce.</p></aside>
 </section>
 
@@ -296,6 +308,7 @@ net = benefit - returns - 1_630_000</code></pre>
     </ol>
     <div class="stat"><div class="big">Continue</div><div class="lbl">in the 21 offices, with three conditions</div></div>
   </div>
+  <div class="callout note mt"><b>In plain words.</b> One decision now, plus the dates and targets on which it is checked again.</div>
   <aside class="notes"><p>"Continue with conditions" is one recommendation: one decision now, and the dates and targets on which it is revisited. Options without a recommendation hand the analyst's job to the committee.</p></aside>
 </section>
 
@@ -324,6 +337,7 @@ net = benefit - returns - 1_630_000</code></pre>
     <tr><td>Sayigh saves 40% of officer time</td><td class="num">0%</td><td>almost certainly not</td></tr>
   </table>
   <p class="small mt">Scale: almost certain 95%+, very likely 80%+, likely 60%+, about as likely as not 40%+, unlikely 20%+, very unlikely 5%+.</p>
+  <div class="callout tip mt"><b>Why it matters.</b> A fixed scale stops "likely" from meaning 55% in one paragraph and 90% in the next.</div>
   <aside class="notes"><p>A fixed scale stops "likely" from meaning 55% in one paragraph and 90% in the next. Put the scale in the brief's appendix so the committee can check it.</p></aside>
 </section>
 
@@ -353,7 +367,7 @@ net = benefit - returns - 1_630_000</code></pre>
     <div class="card c-cyan"><h4>Mujib</h4><p class="small mb0">A new encouragement trial: complier effect and its value.</p></div>
     <div class="card c-coral"><h4>Manhal</h4><p class="small mb0">Design the rollout, then analyse its first year.</p></div>
   </div>
-  <p class="small mt">The starter releases the data only after it finds your plan file, and prints its fingerprint. An anonymised programme from your employer is possible with the trainer's approval.</p>
+  <p class="small mt">The starter releases the data only after it finds your plan file, and prints its fingerprint. The fingerprint changes if the plan changes. An anonymised programme from your employer is possible with the trainer's approval.</p>
   <aside class="notes"><p>Show labs/capstone/README.md. The plan comes first, as on Day 2: the fingerprint and date prove it was fixed before the data. The briefing is ten minutes with questions; the panel picks one estimate to re-run live.</p></aside>
 </section>
 
