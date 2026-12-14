@@ -137,7 +137,7 @@ Lab 1.1 · 25 min
 
 Turn the programme charter into a logic model with one estimand per claim, then mark which claims the available data can test.
 
-[D1_1_logic_model.ipynb](https://sdaiaacademy.github.io/ds-406/labs/D1_1_logic_model.ipynb)
+[D1_1_logic_model.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D1_1_logic_model.ipynb)
 
 - [ ] Read the charter and list the claims (4 min)
 - [ ] The logic model, five levels (7 min)
@@ -251,7 +251,7 @@ Lab 1.2 · 25 min
 
 Replace five activity counts with outcome measures, including rework and error cost, and write the measure table with source and owner.
 
-[D1_2_outcome_measures.ipynb](https://sdaiaacademy.github.io/ds-406/labs/D1_2_outcome_measures.ipynb)
+[D1_2_outcome_measures.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D1_2_outcome_measures.ipynb)
 
 - [ ] The five activity counts on the vendor dashboard (4 min)
 - [ ] Speed: minutes per decision and days to decision (6 min)
@@ -354,7 +354,7 @@ Lab 1.3 · 25 min
 
 Design a blind-rating plan for permit decisions and compute rater agreement on 40 rated cases, then compare the blind ratings with a manager's unblinded ones.
 
-[D1_3_blind_review.ipynb](https://sdaiaacademy.github.io/ds-406/labs/D1_3_blind_review.ipynb)
+[D1_3_blind_review.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D1_3_blind_review.ipynb)
 
 - [ ] The plan: sample, rubric, blinding (6 min)
 - [ ] Percent agreement and kappa on 40 cases (7 min)
@@ -438,7 +438,7 @@ Lab 1.4 · 25 min
 
 Compare self-reported time savings with logged handling times for the same offices, and find where the gap is largest.
 
-[D1_4_perceived_measured.ipynb](https://sdaiaacademy.github.io/ds-406/labs/D1_4_perceived_measured.ipynb)
+[D1_4_perceived_measured.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D1_4_perceived_measured.ipynb)
 
 - [ ] The survey: minutes saved as reported (4 min)
 - [ ] Measured: each office against not-yet offices (9 min)

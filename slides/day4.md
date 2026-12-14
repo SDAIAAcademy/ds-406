@@ -127,7 +127,7 @@ Lab 4.1 · 25 min
 
 Propagate the effect interval through costs and benefits, find the probability of breaking even and the break-even adoption rate.
 
-[D4_1_value_case.ipynb](https://sdaiaacademy.github.io/ds-406/labs/D4_1_value_case.ipynb)
+[D4_1_value_case.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D4_1_value_case.ipynb)
 
 - [ ] Inputs and their uncertainty (5 min)
 - [ ] One year's net value, simulated (8 min)
@@ -206,7 +206,7 @@ Lab 4.2 · 25 min
 
 Design a one-screen view with targets, intervals and a counterfactual line for the executive committee.
 
-[D4_2_programme_view.ipynb](https://sdaiaacademy.github.io/ds-406/labs/D4_2_programme_view.ipynb)
+[D4_2_programme_view.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D4_2_programme_view.ipynb)
 
 - [ ] What the committee decides, and the four numbers (5 min)
 - [ ] Observed against the counterfactual line (8 min)
@@ -287,7 +287,7 @@ Lab 4.3 · 25 min
 
 Mark the seeded flaws in a vendor impact report, grade each claim, re-run two claims from the data and write the scaling decision memo.
 
-[D4_3_report_review.ipynb](https://sdaiaacademy.github.io/ds-406/labs/D4_3_report_review.ipynb)
+[D4_3_report_review.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D4_3_report_review.ipynb)
 
 - [ ] Read the report and mark the flaws (7 min)
 - [ ] Grade each claim (6 min)
@@ -378,7 +378,7 @@ Lab 4.4 · 25 min
 
 Draft the two-page brief and rehearse a three-minute version with a partner.
 
-[D4_4_brief.ipynb](https://sdaiaacademy.github.io/ds-406/labs/D4_4_brief.ipynb)
+[D4_4_brief.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D4_4_brief.ipynb)
 
 - [ ] The recommendation and its conditions (5 min)
 - [ ] What we know, in numbers with intervals (7 min)

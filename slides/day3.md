@@ -130,7 +130,7 @@ Lab 3.1 · 25 min
 
 Show how comparing adopters with non-adopters, and pilot offices before and after, overstates Sayigh's effect against the known truth.
 
-[D3_1_selection.ipynb](https://sdaiaacademy.github.io/ds-406/labs/D3_1_selection.ipynb)
+[D3_1_selection.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_1_selection.ipynb)
 
 - [ ] Who adopted first (5 min)
 - [ ] Adopters against non-adopters (6 min)
@@ -222,7 +222,7 @@ Lab 3.2 · 25 min
 
 Estimate the effect with a staggered-adoption estimator, using offices not yet treated as controls, plot the event study and contrast it with two-way fixed effects.
 
-[D3_2_staggered_rollout.ipynb](https://sdaiaacademy.github.io/ds-406/labs/D3_2_staggered_rollout.ipynb)
+[D3_2_staggered_rollout.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_2_staggered_rollout.ipynb)
 
 - [ ] The training week and the base window (4 min)
 - [ ] One cohort by hand (6 min)
@@ -315,7 +315,7 @@ Lab 3.3 · 25 min
 
 Estimate effects by office size, region and citizen group (individual, business and developer applicants) and check whether the average hides harm to one group.
 
-[D3_3_who_gains.ipynb](https://sdaiaacademy.github.io/ds-406/labs/D3_3_who_gains.ipynb)
+[D3_3_who_gains.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_3_who_gains.ipynb)
 
 - [ ] Minutes by office size and region (6 min)
 - [ ] Minutes and returns by applicant group (7 min)
@@ -403,7 +403,7 @@ Lab 3.4 · 25 min
 
 Test whether the effect decays after eight weeks or spills to neighbouring offices, correct the controls, and build the sensitivity table.
 
-[D3_4_fade_spill.ipynb](https://sdaiaacademy.github.io/ds-406/labs/D3_4_fade_spill.ipynb)
+[D3_4_fade_spill.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_4_fade_spill.ipynb)
 
 - [ ] Early against late weeks (6 min)
 - [ ] Spillover to untreated offices in the same region (7 min)

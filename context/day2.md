@@ -133,7 +133,7 @@ Lab 2.1 · 25 min
 
 Choose the randomisation unit for Manhal and estimate the design effect from the intraclass correlation of eight weeks of applications.
 
-[D2_1_design_effect.ipynb](https://sdaiaacademy.github.io/ds-406/labs/D2_1_design_effect.ipynb)
+[D2_1_design_effect.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_1_design_effect.ipynb)
 
 - [ ] Three candidate units, and what leaks between them (5 min)
 - [ ] The intraclass correlation from eight weeks (8 min)
@@ -233,7 +233,7 @@ Lab 2.2 · 25 min
 
 Simulate the power of a six-step stepped-wedge plan across 24 offices for Manhal, and compare it with a parallel trial of 12 offices against 12.
 
-[D2_2_stepped_wedge.ipynb](https://sdaiaacademy.github.io/ds-406/labs/D2_2_stepped_wedge.ipynb)
+[D2_2_stepped_wedge.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_2_stepped_wedge.ipynb)
 
 - [ ] The schedule: 24 offices, six steps (5 min)
 - [ ] Simulate one trial and estimate the effect (7 min)
@@ -324,7 +324,7 @@ Lab 2.3 · 25 min
 
 Estimate the chatbot's effect among compliers from a randomised encouragement of 20,000 applicants, and compare it with users against non-users.
 
-[D2_3_encouragement.ipynb](https://sdaiaacademy.github.io/ds-406/labs/D2_3_encouragement.ipynb)
+[D2_3_encouragement.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_3_encouragement.ipynb)
 
 - [ ] Users against non-users (4 min)
 - [ ] Intention to treat (5 min)
@@ -425,7 +425,7 @@ Lab 2.4 · 25 min
 
 Write the primary outcome, analysis, stopping rule, the result that would change the decision and the notice to measured staff, then fingerprint the plan.
 
-[D2_4_measurement_plan.ipynb](https://sdaiaacademy.github.io/ds-406/labs/D2_4_measurement_plan.ipynb)
+[D2_4_measurement_plan.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_4_measurement_plan.ipynb)
 
 - [ ] Primary outcome and analysis (6 min)
 - [ ] Stopping rule and the result that changes the decision (6 min)
