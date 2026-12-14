@@ -127,7 +127,7 @@
 <section class="slide section" id="s2" data-auto="section" data-session="2"></section>
 
 <section class="slide" id="group-time" data-lo="LO3" data-label="Group-time effects">
-  <div class="kicker">Recap from DS-303, applied</div>
+  <div class="kicker">Recall from DS-303</div>
   <h2>Compare each wave with the offices not yet treated, week by week</h2>
   <div class="flow">
     <div class="step c-teal"><b>Wave g, week t</b>change from its base window to week t</div>
@@ -137,6 +137,7 @@
     <div class="step c-coral"><b>Effect (g, t)</b>one group-time effect</div>
   </div>
   <p class="small mt">Average the post-adoption effects, weighting waves by size, for one number; by weeks since go-live for the event study.</p>
+  <p class="small">DS-303 taught the estimator. Today makes the choices a real rollout forces, and reports them.</p>
   <aside class="notes"><p>This is the group-time approach of Callaway and Sant'Anna (2021), unconditional, with not-yet-treated offices as controls. DS-303 Day 3 taught it on yearly regions; here the panel is weekly and the base is a window of four weeks, which steadies a noisy single week. Sources: course sources.</p></aside>
 </section>
 
@@ -152,7 +153,7 @@
 </section>
 
 <section class="slide" id="one-cohort" data-lo="LO3" data-label="By hand">
-  <div class="kicker">Lab 3.2, step 2</div>
+  <div class="kicker">Lab 3.2, step 2: audit the tool</div>
   <h2>One wave by hand matches the helper to the third decimal</h2>
   <pre class="code" data-file="Lab 3.2"><code class="language-python">base = range(g - 5, g - 1)                    # 4 weeks before training
 coh  = adopt == g
@@ -160,7 +161,7 @@ ctrl = (adopt > max(t, g - 1) + 1) & (adopt != g)
 d_t = (m.loc[coh, t] - m.loc[coh, base].mean(axis=1)).mean()
 d_c = (m.loc[ctrl, t] - m.loc[ctrl, base].mean(axis=1)).mean()
 effect_gt = d_t - d_c       # wave 18, weeks 18-25: -8.28 minutes</code></pre>
-  <aside class="notes"><p>Writing one cohort by hand is what makes the helper's output trustworthy. The control set changes with the week: an office stops being a control the week before its own training.</p></aside>
+  <aside class="notes"><p>This is an audit, not a lesson on the estimator: before a committee hears a number from a package, one wave is recomputed by hand. The control set changes with the week: an office stops being a control the week before its own training.</p></aside>
 </section>
 
 <section class="slide" id="att-result" data-lo="LO3" data-label="The estimate">
@@ -171,6 +172,7 @@ effect_gt = d_t - d_c       # wave 18, weeks 18-25: -8.28 minutes</code></pre>
     <div class="stat"><div class="big">-6.7 to -5.4</div><div class="lbl">95% interval, 400 resamples of offices</div></div>
     <div class="stat"><div class="big">-7.1</div><div class="lbl">the truth: just outside the interval</div></div>
   </div>
+  <p class="small mt">The interval comes from resampling whole offices, the unit that adopted. The truth lies just outside it, because some comparison offices were already touched by their neighbours: Session 4 measures that.</p>
   <aside class="notes"><p>The interval resamples offices, the cluster, and recomputes everything. The truth lying just outside the interval is the cue for Session 4: the comparison offices are not quite clean. Do not hide this from the room; it is the most useful moment of the day.</p></aside>
 </section>
 
@@ -185,7 +187,7 @@ effect_gt = d_t - d_c       # wave 18, weeks 18-25: -8.28 minutes</code></pre>
 </section>
 
 <section class="slide" id="twfe-contrast" data-lo="LO3" data-label="Fixed effects">
-  <div class="kicker">Lab 3.2, step 5</div>
+  <div class="kicker">Recall from DS-303 · Lab 3.2, step 5</div>
   <h2>Two-way fixed effects gives another number for reasons you did not choose</h2>
   <div class="cols cols-2">
     <div class="stat"><div class="big">-7.8</div><div class="lbl">minutes, two-way fixed effects (standard error 0.43)</div></div>
@@ -195,7 +197,30 @@ effect_gt = d_t - d_c       # wave 18, weeks 18-25: -8.28 minutes</code></pre>
       <li>Closer to the truth here by luck: two biases offset.</li>
     </ul>
   </div>
+  <div class="callout note mt"><b>For the report.</b> Give the staggered estimate as the result; put this number in an appendix, with one line on why it is not used.</div>
   <aside class="notes"><p>Goodman-Bacon (2021) decomposes the fixed-effects estimate into all two-by-two comparisons, including the forbidden ones. Report the staggered estimate; give the fixed-effects number only for contrast, and say why. Sources: course sources.</p></aside>
+</section>
+
+<section class="slide" id="rollout-choices" data-lo="LO3" data-label="Four choices">
+  <div class="kicker">What the rollout forces you to decide</div>
+  <h2>Four choices sit behind the one number the committee hears</h2>
+  <table class="t small">
+    <tr><th>Choice</th><th>Sayigh's answer</th><th>Why</th></tr>
+    <tr><td>Controls</td><td>offices not yet treated, nor training</td><td>more offices than never-treated alone</td></tr>
+    <tr><td>Base window</td><td>four weeks before the training week</td><td>training slowed officers down</td></tr>
+    <tr><td>Horizon</td><td>only weeks with untreated controls left</td><td>after the last wave, nothing is left to compare</td></tr>
+    <tr><td>Weights</td><td>waves by their size</td><td>the committee decides for all offices</td></tr>
+  </table>
+  <div class="callout tip mt"><b>Write them down before you run it.</b> Each one changes the number.</div>
+  <aside class="notes"><p>The sensitivity table of Session 4 varies the first two. The horizon matters because effects late in the year rest on very few control offices; the event study's band widens there. Weighting by wave size answers "what did the programme do per decision"; weighting waves equally answers a question nobody asked.</p></aside>
+</section>
+
+<section class="slide" id="committee-sentence" data-lo="LO3" data-label="For the committee">
+  <div class="kicker">The result, in three sentences</div>
+  <h2>A number, its interval and its limits, and the fixed-effects figure left out</h2>
+  <div class="card c-navy flat"><p class="small mb0">"Sayigh saves about 6 minutes per decision, between 5.4 and 6.7, a tenth of the time, not the 40% claimed. The saving peaks in the first weeks after go-live and then fades. Comparison offices were partly exposed to their neighbours, so the saving may be somewhat larger."</p></div>
+  <div class="callout warn mt"><b>What goes wrong.</b> Quoting -7.8 because it is closer to the claim. It is closer by luck.</div>
+  <aside class="notes"><p>The three sentences carry the estimate and interval, the shape over time from the event study, and the known bias, with its direction, from Session 4. The fixed-effects number goes in an appendix with one line on why it is not used.</p></aside>
 </section>
 
 <section class="slide" id="check-staggered" data-lo="LO3">

@@ -3,7 +3,7 @@
   "engine": "1",
   "id": "ds-406",
   "code": "DS-406",
-  "version": "2027.1.0",
+  "version": "2027.2.0",
   "lang": "en",
   "title": {
     "en": "Measuring the Impact of Data and AI Programmes",
@@ -252,21 +252,21 @@
       "deck": "slides/day2.html",
       "sessions": [
         {
-          "title": "Units, clusters and design effects",
-          "summary": "Which unit to randomise, and what clustering costs in sample size",
+          "title": "Choosing a design the rollout can run",
+          "summary": "Which unit to randomise, which designs the one-year rollout rule allows, and what a waitlist can detect",
           "outcomes": [
             "Choose a randomisation unit that contains spillover and matches the rollout",
-            "Estimate the intraclass correlation from data before the rollout",
-            "Turn a design effect into an effective sample size"
+            "Match the rollout's rules to the designs they allow",
+            "Compute what a waitlist design can detect, given the design effect"
           ],
           "lo": [
             "LO2"
           ],
           "lab": {
             "id": "2.1",
-            "title": "The unit and the design effect for Manhal",
+            "title": "A design the Manhal rollout can run",
             "minutes": 25,
-            "summary": "Choose the randomisation unit for Manhal and estimate the design effect from the intraclass correlation of eight weeks of applications.",
+            "summary": "Choose the randomisation unit for Manhal, apply the design effect to eight weeks of applications, and compare what a year-long parallel trial and a half-year waitlist can detect.",
             "href": "D2_1_design_effect.ipynb",
             "steps": [
               {
@@ -274,16 +274,16 @@
                 "minutes": 5
               },
               {
-                "text": "The intraclass correlation from eight weeks",
+                "text": "The intraclass correlation from eight weeks, with the estimator given",
+                "minutes": 5
+              },
+              {
+                "text": "Recall: the design effect and what 12 offices against 12 detect",
+                "minutes": 7
+              },
+              {
+                "text": "Which designs the rollout rule allows, and what a waitlist detects",
                 "minutes": 8
-              },
-              {
-                "text": "Design effect and effective sample size",
-                "minutes": 6
-              },
-              {
-                "text": "What 24 offices can detect",
-                "minutes": 6
               }
             ],
             "stretch": "The intraclass correlation from a mixed model"
@@ -458,21 +458,21 @@
           }
         },
         {
-          "title": "The phased rollout as evidence",
-          "summary": "Group-time effects with not-yet-treated offices as controls, and the event study",
+          "title": "Reading a phased rollout for the committee",
+          "summary": "DS-303's staggered estimator applied to a rollout: controls, base window, horizon and weights, and the result in three sentences",
           "outcomes": [
-            "Estimate group-time effects with not-yet-treated offices as controls",
-            "Read an event study for anticipation and pre-trends",
-            "Contrast the result with two-way fixed effects"
+            "Choose the controls, base window, horizon and weights for a phased rollout with a training week",
+            "Read an event study of a rollout for anticipation, peak and fade",
+            "Report the staggered estimate with its interval and limits, and the fixed-effects number only as contrast"
           ],
           "lo": [
             "LO3"
           ],
           "lab": {
             "id": "3.2",
-            "title": "Staggered estimate and event study",
+            "title": "Sayigh's phased rollout, read for the committee",
             "minutes": 25,
-            "summary": "Estimate the effect with a staggered-adoption estimator, using offices not yet treated as controls, plot the event study and contrast it with two-way fixed effects.",
+            "summary": "Apply DS-303's staggered estimator to Sayigh's four waves: audit one wave by hand, aggregate by wave size with a bootstrap interval, read the event study, and write the result in three sentences.",
             "href": "D3_2_staggered_rollout.ipynb",
             "steps": [
               {
@@ -480,19 +480,19 @@
                 "minutes": 4
               },
               {
-                "text": "One cohort by hand",
+                "text": "One wave by hand, to audit the helper",
                 "minutes": 6
               },
               {
-                "text": "All cohorts, aggregated, with a bootstrap interval",
+                "text": "All waves, weighted by size, with a bootstrap interval",
                 "minutes": 6
               },
               {
-                "text": "The event-study plot",
+                "text": "The event study: anticipation, peak and fade",
                 "minutes": 6
               },
               {
-                "text": "Two-way fixed effects for contrast",
+                "text": "Fixed effects for contrast, and the result in three sentences",
                 "minutes": 3
               }
             ],

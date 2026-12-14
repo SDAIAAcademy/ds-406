@@ -3,26 +3,26 @@
 # dependencies = ["numpy>=2.0", "pandas>=2.2", "scipy>=1.14", "statsmodels>=0.14.4"]
 # ///
 # %% [markdown]
-# # Lab 2.1 · The unit and the design effect for Manhal
+# # Lab 2.1 · A design the Manhal rollout can run
 #
-# Day 2 · Session 1 (Units, clusters and design effects) · 25 min.
+# Day 2 · Session 1 (Choosing a design the rollout can run) · 25 min.
 #
-# Manhal, the data-sharing platform, is installed office by office. Before choosing a design you
-# choose the unit that is randomised, then measure what clustering costs: applications in the same
-# office resemble each other, so 3,000 applications in 24 offices carry far less information than
-# 3,000 independent ones. You estimate the intraclass correlation from eight weeks of data before the
-# rollout and turn it into a design effect and a minimum detectable effect.
+# Manhal, the data-sharing platform, is installed office by office, and every office must have it
+# within a year. That rule decides which designs are possible before any power is computed. You choose
+# the unit that is randomised, read the intraclass correlation from eight weeks before the rollout,
+# apply DS-205's design effect to it, and compare what a year-long parallel trial and a half-year
+# waitlist can detect.
 #
-# **AI policy: AI-tutor.** It may explain the formulas; the choice of unit is yours.
+# **AI policy: AI-tutor.** It may explain the formulas; the choice of unit and design is yours.
 #
 # **Reference state.** `data/manhal_pre.csv`: days to decision for each application that needs
 # records from other agencies, eight weeks before Manhal. Nothing from another lab.
 #
 # **Tasks**
 # - [ ] 1 · Three candidate units, and what leaks between them (5')
-# - [ ] 2 · The intraclass correlation from eight weeks (8')
-# - [ ] 3 · Design effect and effective sample size (6')
-# - [ ] 4 · What 24 offices can detect (6')
+# - [ ] 2 · The intraclass correlation from eight weeks, with the estimator given (5')
+# - [ ] 3 · Recall: the design effect and what 12 offices against 12 detect (7')
+# - [ ] 4 · Which designs the rollout rule allows, and what a waitlist detects (8')
 # - [ ] ✱ Stretch · The intraclass correlation from a mixed model
 
 # %%
@@ -83,19 +83,16 @@ for k, v in UNITS.items():
 U.check(CHOICE == "office", "the office: the unit Manhal is installed in, and the one that contains spillover")
 
 # %% [markdown]
-# ## 2 · The intraclass correlation (8')
+# ## 2 · The intraclass correlation (5')
 #
-# The intraclass correlation (ICC) is the share of the variance that lies between offices. The
-# one-way analysis-of-variance estimator:
-#
-# ICC = (MSB - MSW) / (MSB + (m0 - 1) MSW), with MSB and MSW the mean squares between and within
-# offices and m0 the adjusted mean office size, (N - sum(n_j squared) / N) / (k - 1).
-#
-# ✏️ **Exercise** · Write `icc(df, group, y)`.
+# The intraclass correlation (ICC) is the share of the variance that lies between offices. It is an
+# input to the design, read from the weeks before the rollout, when no office is treated. The function
+# below is given: the one-way analysis-of-variance estimator, which handles offices of different sizes.
+# Run it, and read the bootstrap interval over offices.
 
 # %%
 def icc(df: pd.DataFrame, group: str, y: str) -> float:
-    # BEGIN SOLUTION
+    """One-way ANOVA estimator: (MSB - MSW) / (MSB + (m0 - 1) MSW)."""
     g = df.groupby(group)[y]
     n, means = g.size(), g.mean()
     N, k, grand = len(df), len(n), df[y].mean()
@@ -104,7 +101,6 @@ def icc(df: pd.DataFrame, group: str, y: str) -> float:
     msb, msw = ssb / (k - 1), ssw / (N - k)
     m0 = (N - (n ** 2).sum() / N) / (k - 1)
     return float((msb - msw) / (msb + (m0 - 1) * msw))
-    # END SOLUTION
 
 
 # %%
@@ -131,20 +127,15 @@ U.check(0.05 < ICC < 0.25, "about a tenth of the variance lies between offices")
 # %% [markdown]
 # A tenth sounds small. The next step shows why it is not.
 #
-# ## 3 · Design effect and effective sample size (6')
+# ## 3 · Recall: the design effect, and what 12 offices against 12 detect (7')
 #
-# With m applications per office, the variance of a mean is multiplied by the design effect
-# DE = 1 + (m - 1) ICC. The effective sample size is N / DE.
-#
-# ✏️ **Exercise** · Write `design_effect(m, icc)` and compute, for one year of Manhal-relevant
-# applications (`m` = the mean per office per week in the data, times 48 weeks), the design effect and
-# the effective number of applications out of the year's total.
+# DS-205 gave the design effect, DE = 1 + (m - 1) ICC, for m units per cluster: the variance of a mean
+# is multiplied by DE, so N units are worth N / DE independent ones. It is given below. Apply it to one
+# year of Manhal-relevant applications: `m` is the mean per office per week in the data, times 48 weeks.
 
 # %%
 def design_effect(m: float, icc: float) -> float:
-    # BEGIN SOLUTION
     return 1 + (m - 1) * icc
-    # END SOLUTION
 
 
 # %%
@@ -163,8 +154,6 @@ U.check(DE > 20, "clustering costs most of the sample")
 # %% [markdown]
 # 🔍 **Look at** the effective sample: once m is large, it is close to k / ICC, about 24 / 0.12 = 200
 # whatever m is. More applications per office barely help; more offices do.
-#
-# ## 4 · What 24 offices can detect (6')
 #
 # For a parallel trial with 12 offices on Manhal and 12 without, the minimum detectable effect at 80%
 # power and a two-sided 5% test is about (z_0.975 + z_0.8) times the standard error of the difference,
@@ -193,10 +182,46 @@ print(f"sigma {sigma:.1f} days; minimum detectable effect {MDE:.2f} days (ignori
 U.check(MDE > 4 * MDE_naive, "ignoring clustering would promise a trial four times more sensitive than it is")
 
 # %% [markdown]
-# Compared on the year's means alone, 12 offices against 12 can detect only an effect of more than
-# two days, and the design would leave 12 offices without Manhal for a year, which the rollout rule
-# forbids. Lab 2.2 tries the stepped wedge: every office crosses over and is compared with its own
-# weeks before Manhal, which removes most of the difference between offices.
+# ## 4 · Which designs the rollout rule allows (8')
+#
+# The year-long parallel trial leaves 12 offices without Manhal for 48 weeks: the rollout rule forbids
+# it. A **waitlist** design installs Manhal in 12 offices chosen at random now and in the other 12 after
+# 24 weeks, and compares the two groups during those first 24 weeks. Every office has Manhal within a
+# year.
+#
+# ✏️ **Exercise** · Write `mde_parallel(weeks)`: the minimum detectable effect of a 12-against-12
+# comparison of means over `weeks` weeks, using `per_week`, `ICC`, `sigma`, `design_effect` and `mde`.
+
+# %%
+def mde_parallel(weeks: float) -> float:
+    # BEGIN SOLUTION
+    m = per_week * weeks
+    return mde(sigma, m * 24, design_effect(m, ICC))
+    # END SOLUTION
+
+
+# %%
+try:
+    DESIGNS = {w: mde_parallel(w) for w in (48, 24, 12)}
+except NotImplementedError:
+    DESIGNS = {int(k): v for k, v in U.reference("d2_1_designs").items()}
+U.keep("d2_1_designs", {str(k): v for k, v in DESIGNS.items()})
+table = pd.DataFrame([
+    ["parallel trial, 48 weeks", "12 offices for 48 weeks", "no", f"{DESIGNS[48]:.2f} days"],
+    ["waitlist, 24 weeks", "12 offices for 24 weeks", "yes", f"{DESIGNS[24]:.2f} days"],
+    ["waitlist, 12 weeks", "12 offices for 12 weeks", "yes", f"{DESIGNS[12]:.2f} days"],
+    ["stepped wedge (Lab 2.2)", "offices in turn, until their step", "yes", "each office against itself"],
+    ["encouragement (Lab 2.3)", "nobody: use is invited, not forced", "yes", "among compliers"],
+], columns=["design", "who waits", "meets the one-year rule", "minimum detectable effect"])
+print(table.to_string(index=False))
+U.check(DESIGNS[24] < 1.02 * DESIGNS[48], "half a year of waiting costs almost no power when clustering dominates")
+
+# %% [markdown]
+# 🔍 **Look at** the waitlist rows. With hundreds of applications per office, the effective sample is
+# close to the number of offices over the ICC whatever the period, so 24 weeks detect almost what 48
+# weeks would. The waitlist meets the rule; but a comparison of means still needs more than two days.
+# Lab 2.2 tries the stepped wedge: every office crosses over and is compared with its own weeks before
+# Manhal, which removes most of the difference between offices.
 #
 # ## ✱ Stretch · A mixed model
 #
@@ -209,8 +234,9 @@ U.check(MDE > 4 * MDE_naive, "ignoring clustering would promise a trial four tim
 # 1. Why randomise offices when applications would give far more units? <details><summary>Answer
 #    </summary>Manhal is installed per office, and officers in an office share the queue: treated and
 #    untreated files would not be independent.</details>
-# 2. ICC 0.12 and 600 applications per office: what is the design effect? <details><summary>Answer
-#    </summary>1 + 599 x 0.12, about 73.</details>
+# 2. Why does a 24-week waitlist detect almost what a 48-week parallel trial would? <details><summary>
+#    Answer</summary>With many applications per office the effective sample is close to the number of
+#    offices over the ICC; halving the period halves m but barely changes N / DE.</details>
 # 3. Which helps power more: twice the applications per office or twice the offices? <details>
 #    <summary>Answer</summary>Twice the offices; with a large m the effective sample is close to the
 #    number of offices over the ICC.</details>

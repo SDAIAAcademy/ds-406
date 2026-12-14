@@ -31,8 +31,8 @@ Participants evaluate three programmes of the fictional Al-Rawdah Municipal Serv
 | Unit | Title | Sessions | Slides |
 |---|---|---|---|
 | Day 1 | What would show it worked | Claims, logic models and estimands; Outcomes that matter; Measuring quality by blind review; Perceived versus measured gains | [`slides/day1.html`](slides/day1.html) |
-| Day 2 | Design before the rollout | Units, clusters and design effects; Stepped-wedge rollouts; When use cannot be forced; The measurement plan | [`slides/day2.html`](slides/day2.html) |
-| Day 3 | After the rollout | Selection into adoption; The phased rollout as evidence; Who gains and who loses; Effects that spill or fade | [`slides/day3.html`](slides/day3.html) |
+| Day 2 | Design before the rollout | Choosing a design the rollout can run; Stepped-wedge rollouts; When use cannot be forced; The measurement plan | [`slides/day2.html`](slides/day2.html) |
+| Day 3 | After the rollout | Selection into adoption; Reading a phased rollout for the committee; Who gains and who loses; Effects that spill or fade | [`slides/day3.html`](slides/day3.html) |
 | Day 4 | From estimate to decision | Value with uncertainty; A programme view for leadership; Reviewing an impact report; Stop, continue or scale | [`slides/day4.html`](slides/day4.html) |
 | Capstone | Capstone: the impact briefing |  | [`slides/capstone.html`](slides/capstone.html) |
 <!-- /academy:units -->
@@ -73,12 +73,12 @@ Every lab is a notebook in `labs/`. Open it in Google Colab from the course page
 | 1.2 | Day 1 · Session 2 | From activity counts to outcome measures | [`D1_2_outcome_measures.ipynb`](labs/D1_2_outcome_measures.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D1_2_outcome_measures.ipynb) |
 | 1.3 | Day 1 · Session 3 | A blind-rating plan and rater agreement | [`D1_3_blind_review.ipynb`](labs/D1_3_blind_review.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D1_3_blind_review.ipynb) |
 | 1.4 | Day 1 · Session 4 | Self-reports against the logs | [`D1_4_perceived_measured.ipynb`](labs/D1_4_perceived_measured.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D1_4_perceived_measured.ipynb) |
-| 2.1 | Day 2 · Session 1 | The unit and the design effect for Manhal | [`D2_1_design_effect.ipynb`](labs/D2_1_design_effect.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_1_design_effect.ipynb) |
+| 2.1 | Day 2 · Session 1 | A design the Manhal rollout can run | [`D2_1_design_effect.ipynb`](labs/D2_1_design_effect.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_1_design_effect.ipynb) |
 | 2.2 | Day 2 · Session 2 | Power of a six-step stepped wedge | [`D2_2_stepped_wedge.ipynb`](labs/D2_2_stepped_wedge.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_2_stepped_wedge.ipynb) |
 | 2.3 | Day 2 · Session 3 | Mujib's effect among compliers | [`D2_3_encouragement.ipynb`](labs/D2_3_encouragement.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_3_encouragement.ipynb) |
 | 2.4 | Day 2 · Session 4 | The measurement plan for Manhal | [`D2_4_measurement_plan.ipynb`](labs/D2_4_measurement_plan.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_4_measurement_plan.ipynb) |
 | 3.1 | Day 3 · Session 1 | How the naive comparison overstates | [`D3_1_selection.ipynb`](labs/D3_1_selection.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_1_selection.ipynb) |
-| 3.2 | Day 3 · Session 2 | Staggered estimate and event study | [`D3_2_staggered_rollout.ipynb`](labs/D3_2_staggered_rollout.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_2_staggered_rollout.ipynb) |
+| 3.2 | Day 3 · Session 2 | Sayigh's phased rollout, read for the committee | [`D3_2_staggered_rollout.ipynb`](labs/D3_2_staggered_rollout.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_2_staggered_rollout.ipynb) |
 | 3.3 | Day 3 · Session 3 | Effects by office and citizen group | [`D3_3_who_gains.ipynb`](labs/D3_3_who_gains.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_3_who_gains.ipynb) |
 | 3.4 | Day 3 · Session 4 | Fading, spillover and the sensitivity table | [`D3_4_fade_spill.ipynb`](labs/D3_4_fade_spill.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_4_fade_spill.ipynb) |
 | 4.1 | Day 4 · Session 1 | A value case as a distribution | [`D4_1_value_case.ipynb`](labs/D4_1_value_case.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D4_1_value_case.ipynb) |

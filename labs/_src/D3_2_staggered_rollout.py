@@ -3,15 +3,16 @@
 # dependencies = ["numpy>=2.0", "pandas>=2.2", "linearmodels>=6.0", "matplotlib>=3.9"]
 # ///
 # %% [markdown]
-# # Lab 3.2 · Staggered estimate and event study
+# # Lab 3.2 · Sayigh's phased rollout, read for the committee
 #
-# Day 3 · Session 2 (The phased rollout as evidence) · 25 min.
+# Day 3 · Session 2 (Reading a phased rollout for the committee) · 25 min.
 #
 # Sayigh reached offices in four waves. Each wave can be compared with the offices that had not
 # adopted yet, before and after its go-live: a difference in differences per cohort and week (a
-# group-time effect, in the manner of Callaway and Sant'Anna). You compute one cohort by hand, then
-# all cohorts with `U.att_gt`, put a bootstrap interval on the average, plot the event study and
-# contrast it with two-way fixed effects. DS-303 taught the estimator; here you apply it to a rollout.
+# group-time effect, in the manner of Callaway and Sant'Anna). DS-303 taught the estimator; here you
+# apply it to a rollout and make the choices it forces: the controls, the base window around the
+# training week, the horizon and the weights. You audit the helper on one wave by hand, aggregate all
+# waves by size with a bootstrap interval, read the event study, and write the result for the committee.
 #
 # **AI policy: AI-tutor.** It explains estimators; it does not choose the specification.
 #
@@ -20,10 +21,10 @@
 #
 # **Tasks**
 # - [ ] 1 · The training week and the base window (4')
-# - [ ] 2 · One cohort by hand (6')
-# - [ ] 3 · All cohorts, aggregated, with a bootstrap interval (6')
-# - [ ] 4 · The event-study plot (6')
-# - [ ] 5 · Two-way fixed effects for contrast (3')
+# - [ ] 2 · One wave by hand, to audit the helper (6')
+# - [ ] 3 · All waves, weighted by size, with a bootstrap interval (6')
+# - [ ] 4 · The event study: anticipation, peak and fade (6')
+# - [ ] 5 · Fixed effects for contrast, and the result in three sentences (3')
 # - [ ] ✱ Stretch · Offices never treated in the window as the only controls
 
 # %%
@@ -85,7 +86,7 @@ U.check(TW[0] > 1 and abs(TW[1]) < 1, "the training week is slower; the leads ar
 # From here on the base window is the four weeks before the training week (`anticipation=1`, the
 # default of `U.att_gt`).
 #
-# ## 2 · One cohort by hand (6')
+# ## 2 · One wave by hand, to audit the helper (6')
 #
 # ✏️ **Exercise** · For the cohort that adopted in week 18, compute its effect in weeks 18 to 25: the
 # mean over those weeks of [cohort mean in week t minus its mean in weeks 13 to 16] minus [the same
@@ -195,7 +196,7 @@ U.check(EV.loc[-10:-6, "att"].abs().max() < 1.5 and EV.loc[2:7, "att"].mean() < 
 # week -1 (the training week, slower); the first weeks (the largest effect); later weeks (smaller:
 # the effect fades, which Lab 3.4 tests).
 #
-# ## 5 · Two-way fixed effects (3')
+# ## 5 · Fixed effects for contrast, and the result in three sentences (3')
 #
 # ✏️ **Exercise** · Compute `U.twfe(ow)` and compare it with the staggered estimate.
 
@@ -220,6 +221,9 @@ U.check(abs(TWFE[0] - ATT["att"]) > 1, "the two differ by more than a minute")
 # changes over time, as Sayigh's fades, those comparisons distort the average; its weights are not
 # the ones you would choose. That it lands closer to the truth here is luck: two biases offsetting.
 # Report the staggered estimate, and the fixed-effects number only for contrast.
+#
+# ✏️ **Write** the result for the committee in three sentences: the estimate with its interval; its
+# shape over time from the event study; and the known limit, with its direction (Session 4 measures it).
 #
 # ## ✱ Stretch · Never-treated controls only
 #

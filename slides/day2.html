@@ -53,20 +53,18 @@
   <aside class="notes"><p>The general rule: randomise at the level where the treatment is delivered and where interference stops. DS-302 covered interference in marketplaces; here it is a shared queue. Day 3 shows spillover between offices of the same region for Sayigh, which is why even the office is not perfectly clean.</p></aside>
 </section>
 
-<section class="slide" id="icc-idea" data-lo="LO2" data-label="ICC">
-  <div class="kicker">The intraclass correlation</div>
-  <h2>Applications in one office resemble each other: that share of variance is the ICC</h2>
-  <div class="cols cols-2">
-    <pre class="code" data-file="Lab 2.1"><code class="language-python">msb, msw = ssb / (k - 1), ssw / (N - k)
-m0 = (N - (n**2).sum() / N) / (k - 1)
-icc = (msb - msw) / (msb + (m0 - 1) * msw)</code></pre>
-    <ul class="bullets small">
-      <li>Between-office variance over total variance.</li>
-      <li>Estimated from data before the rollout, when no office is treated.</li>
-      <li>The one-way analysis-of-variance estimator handles offices of different sizes.</li>
-    </ul>
-  </div>
-  <aside class="notes"><p>Participants write this in Lab 2.1, step 2. The stretch fits a mixed model and compares; the two agree closely here.</p></aside>
+<section class="slide" id="rollout-rules" data-lo="LO2" data-label="The rule">
+  <div class="kicker">The rollout decides first</div>
+  <h2>The one-year rule leaves four designs, and rules out the classic trial</h2>
+  <table class="t small">
+    <tr><th>Design</th><th>Who waits, and how long</th><th>Meets the rule?</th></tr>
+    <tr><td>Parallel trial for a year</td><td>12 offices, 48 weeks</td><td>no</td></tr>
+    <tr class="hl"><td>Waitlist: half now, half after 24 weeks</td><td>12 offices, 24 weeks</td><td>yes: this session</td></tr>
+    <tr><td>Stepped wedge</td><td>offices in turn, until their step</td><td>yes: session 2</td></tr>
+    <tr><td>Encouragement</td><td>nobody: use is invited, not forced</td><td>yes: session 3</td></tr>
+  </table>
+  <div class="callout tip mt"><b>In plain words.</b> Ask what the rollout allows before you ask what is most powerful.</div>
+  <aside class="notes"><p>A waitlist is a randomised order of installation: a coin picks which 12 offices go first. The comparison runs only while the second group waits. Other rollout rules matter as much: how many offices the installation team can do at once, and whether officers can be required to use the tool. The second sets the encouragement design of session 3.</p></aside>
 </section>
 
 <section class="slide" id="icc-result" data-lo="LO2" data-label="One tenth">
@@ -81,7 +79,7 @@ icc = (msb - msw) / (msb + (m0 - 1) * msw)</code></pre>
 </section>
 
 <section class="slide" id="design-effect" data-lo="LO2" data-label="Design effect">
-  <div class="kicker">Lab 2.1, step 3</div>
+  <div class="kicker">Recall from DS-205 · Lab 2.1, step 3</div>
   <h2>23,000 applications in 24 offices are worth about 220 independent ones</h2>
   <div class="cols cols-2">
     <div class="stack">
@@ -90,7 +88,7 @@ icc = (msb - msw) / (msb + (m0 - 1) * msw)</code></pre>
     </div>
     <div class="card c-teal"><h4>Why more files do not help</h4><p class="small mb0">With many applications per office, the effective sample is close to the number of offices over the ICC: 24 / 0.11. More offices help; more files per office barely do.</p></div>
   </div>
-  <aside class="notes"><p>m is 19.9 applications per office per week times 48 weeks. Ask: what would doubling the applications do? Almost nothing. What would doubling the offices do? Roughly double the effective sample. The Authority has 24 offices; that is the budget.</p></aside>
+  <aside class="notes"><p>The design effect is DS-205's; recall it, do not re-derive it. The ICC comes from the eight weeks before Manhal, with the estimator given in the lab. m is 19.9 applications per office per week times 48 weeks. Ask: what would doubling the applications do? Almost nothing. What would doubling the offices do? Roughly double the effective sample. The Authority has 24 offices; that is the budget.</p></aside>
 </section>
 
 <section class="slide" id="mde-means" data-lo="LO2" data-label="What 24 offices detect">
@@ -102,6 +100,19 @@ icc = (msb - msw) / (msb + (m0 - 1) * msw)</code></pre>
   </div>
   <p class="small mt">Minimum detectable effect at 80% power and a two-sided 5% test, sigma 6.3 days.</p>
   <aside class="notes"><p>A power calculation that ignores clustering promises a trial ten times more sensitive than it is. This is the most common error in programme evaluations that randomise sites. The remedy is not more applications: it is comparing each office with itself, which the stepped wedge does.</p></aside>
+</section>
+
+<section class="slide" id="waitlist-half-year" data-lo="LO2" data-label="Waitlist">
+  <div class="kicker">Lab 2.1, step 4</div>
+  <h2>Half a year of waiting detects almost what a full year would</h2>
+  <div class="bars">
+    <div class="row"><span>Parallel, 48 weeks</span><div class="bar c-coral" style="--w:99%"></div><span class="val">2.38 days</span></div>
+    <div class="row"><span>Waitlist, 24 weeks</span><div class="bar c-teal" style="--w:99%"></div><span class="val">2.39 days</span></div>
+    <div class="row"><span>Waitlist, 12 weeks</span><div class="bar c-teal" style="--w:100%"></div><span class="val">2.41 days</span></div>
+  </div>
+  <p class="small mt">Minimum detectable effect, 12 offices against 12, comparing means.</p>
+  <div class="callout tip mt-s"><b>Why.</b> The effective sample is close to offices over the ICC, whatever the period. The waitlist meets the rule at no real cost, but two days is still too coarse.</div>
+  <aside class="notes"><p>Effective samples: 219 independent applications over 48 weeks, 217 over 24. Halving the period halves m, and the design effect halves with it. The lesson for programme rollouts: time buys little when the unit is the site; sites buy power. Session 2's stepped wedge compares each office with itself and does better.</p></aside>
 </section>
 
 <section class="slide" id="check-units" data-lo="LO2">
@@ -255,13 +266,14 @@ se = sqrt(k / (k - 1) * (score ** 2).sum()) / (xd ** 2).sum()</code></pre>
 </section>
 
 <section class="slide" id="itt-first-stage" data-lo="LO2" data-label="ITT and take-up">
-  <div class="kicker">Lab 2.3, steps 2 and 3</div>
+  <div class="kicker">Recall from DS-205 · Lab 2.3, steps 2 and 3</div>
   <h2>The message cut incomplete applications by 1.4 points by moving 22% to use Mujib</h2>
   <table class="t">
     <tr><th></th><th class="num">Not texted</th><th class="num">Texted</th><th class="num">Difference</th></tr>
     <tr><td>Used Mujib</td><td class="num">8.1%</td><td class="num">30.3%</td><td class="num">+22.2 points</td></tr>
     <tr><td>Returned as incomplete</td><td class="num">-</td><td class="num">-</td><td class="num">-1.39 points (se 0.62)</td></tr>
   </table>
+  <p class="small mt">DS-205 analysed as assigned and divided by take-up. Here take-up is far from complete, so the next slides ask about whom that ratio speaks.</p>
   <aside class="notes"><p>Intention to treat: the effect of sending the message to everyone, including the 70% who never use Mujib. First stage: the take-up the message caused. Both are unbiased because the message was randomised.</p></aside>
 </section>
 
@@ -325,7 +337,8 @@ IV2SLS.from_formula(
     <div class="card c-coral"><h4>The analysis</h4><p class="small mb0">Otherwise the model is chosen for its answer.</p></div>
     <div class="card c-purple"><h4>The decision rule</h4><p class="small mb0">Otherwise the result is argued into a decision.</p></div>
   </div>
-  <aside class="notes"><p>The same discipline as pre-registration in DS-302, applied to a programme with a committee at the end. The vendor's report on Day 4 shows what happens without it: the window, the outcome and the comparison were all chosen after the data.</p></aside>
+  <p class="small mt">Recall from DS-205: this is a pre-registration, written for a programme and its committee.</p>
+  <aside class="notes"><p>The same discipline as pre-registration in DS-205 (and its use in DS-302), applied to a programme with a committee at the end. The vendor's report on Day 4 shows what happens without it: the window, the outcome and the comparison were all chosen after the data.</p></aside>
 </section>
 
 <section class="slide" id="plan-design" data-lo="LO2" data-label="Outcome and analysis">

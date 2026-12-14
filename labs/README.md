@@ -31,12 +31,12 @@ Run `00_setup_check.ipynb` once before Day 1. It imports every dependency and re
 | 1 | From activity counts to outcome measures | [`D1_2_outcome_measures.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D1_2_outcome_measures.ipynb) |
 | 1 | A blind-rating plan and rater agreement | [`D1_3_blind_review.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D1_3_blind_review.ipynb) |
 | 1 | Self-reports against the logs | [`D1_4_perceived_measured.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D1_4_perceived_measured.ipynb) |
-| 2 | The unit and the design effect for Manhal | [`D2_1_design_effect.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_1_design_effect.ipynb) |
+| 2 | A design the Manhal rollout can run | [`D2_1_design_effect.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_1_design_effect.ipynb) |
 | 2 | Power of a six-step stepped wedge | [`D2_2_stepped_wedge.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_2_stepped_wedge.ipynb) |
 | 2 | Mujib's effect among compliers | [`D2_3_encouragement.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_3_encouragement.ipynb) |
 | 2 | The measurement plan for Manhal | [`D2_4_measurement_plan.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_4_measurement_plan.ipynb) |
 | 3 | How the naive comparison overstates | [`D3_1_selection.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_1_selection.ipynb) |
-| 3 | Staggered estimate and event study | [`D3_2_staggered_rollout.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_2_staggered_rollout.ipynb) |
+| 3 | Sayigh's phased rollout, read for the committee | [`D3_2_staggered_rollout.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_2_staggered_rollout.ipynb) |
 | 3 | Effects by office and citizen group | [`D3_3_who_gains.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_3_who_gains.ipynb) |
 | 3 | Fading, spillover and the sensitivity table | [`D3_4_fade_spill.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_4_fade_spill.ipynb) |
 | 4 | A value case as a distribution | [`D4_1_value_case.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D4_1_value_case.ipynb) |
