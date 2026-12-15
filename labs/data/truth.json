@@ -58,11 +58,11 @@
   "PO-18",
   "PO-10"
  ],
- "mujib_complier_share": 0.22,
- "mujib_effect_compliers": -0.08,
- "manhal_office_sd": 2.3,
- "manhal_residual_sd": 6.2,
- "manhal_icc": 0.121,
+ "chatbot_complier_share": 0.22,
+ "chatbot_effect_compliers": -0.08,
+ "platform_office_sd": 2.3,
+ "platform_residual_sd": 6.2,
+ "platform_icc": 0.121,
  "vendor_numbers": {
   "r1_pre": 53.057,
   "r1_post": 43.517,

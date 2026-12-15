@@ -37,14 +37,14 @@ if IN_COLAB:
     os.chdir("/content/ds-406/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("rawdah.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("municipal.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import numpy as np
 import pandas as pd
 import statsmodels.formula.api as smf
-import rawdah as U
+import municipal as U
 
 ow = U.office_week()
 ow["share"] = U.region_share(ow)
@@ -81,17 +81,17 @@ print(f"truth: weeks 0-7 {TRUTH['att_minutes_weeks_0_7']:.2f}, weeks 8 and later
 U.check(FADE_CI[0] > 0, "the effect fades after eight weeks, beyond what chance explains")
 
 # %% [markdown]
-# Novelty: officers who just got Sayigh use it on every file; later they keep it for the files where
+# Novelty: officers who just got the permit-decision drafting assistant use it on every file; later they keep it for the files where
 # it helps. Any evaluation of the first weeks alone, like the vendor's, overstates the year.
 #
 # ## 2 · Spillover (7')
 #
-# Offices of one region share templates and a regional coordinator. When a neighbour adopts Sayigh,
+# Offices of one region share templates and a regional coordinator. When a neighbour adopts the drafting assistant,
 # its templates travel. If untreated offices improve because their neighbours adopted, they are no
 # longer a clean comparison: the estimate shrinks.
 #
-# ✏️ **Exercise** · On office-weeks **without** Sayigh only, regress `handling_min` on `share` (the
-# share of the other offices in the region that have Sayigh that week) with office and week effects,
+# ✏️ **Exercise** · On office-weeks **without** the drafting assistant only, regress `handling_min` on `share` (the
+# share of the other offices in the region that have the drafting assistant that week) with office and week effects,
 # standard errors clustered by office. Return the coefficient and its standard error.
 
 # %%
@@ -110,7 +110,7 @@ try:
 except NotImplementedError:
     SPILL = tuple(U.reference("d3_4_spill"))
 U.keep("d3_4_spill", list(SPILL))
-print(f"untreated offices: {SPILL[0]:.2f} minutes when all their neighbours have Sayigh (standard error {SPILL[1]:.2f}); truth {TRUTH['spillover_minutes_per_share_treated']}")
+print(f"untreated offices: {SPILL[0]:.2f} minutes when all their neighbours have the drafting assistant (standard error {SPILL[1]:.2f}); truth {TRUTH['spillover_minutes_per_share_treated']}")
 U.check(SPILL[0] + 1.96 * SPILL[1] < 0, "untreated offices get faster as their neighbours adopt")
 
 # %% [markdown]
@@ -194,7 +194,7 @@ staggered = SENS.iloc[:6]
 U.check((staggered.hi < 0).all(), "every staggered specification finds a reduction")
 
 # %% [markdown]
-# Read the table for the decision, not for the decimals: in every specification Sayigh saves between
+# Read the table for the decision, not for the decimals: in every specification the drafting assistant saves between
 # about 5 and 8 minutes a decision, nowhere near 40%. The range of the rows is the honest uncertainty
 # the brief carries, wider than any single interval.
 #

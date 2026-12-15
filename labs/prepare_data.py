@@ -2,7 +2,7 @@
 # requires-python = ">=3.11"
 # dependencies = ["numpy>=2.0", "pandas>=2.2"]
 # ///
-"""Write the synthetic data of Al-Rawdah Municipal Services Authority into labs/data/.
+"""Write the synthetic data of the case organisation, a municipal services authority, into labs/data/.
 
     uv run prepare_data.py            # from labs/: rewrites every file, the same bytes each time
 
@@ -11,7 +11,7 @@ officer or citizen. The generator knows every office's outcome with and without 
 assistant, so data/truth.json holds the true effects the labs' estimates are checked against.
 
 Planted, for the trainer (labs/solutions/answer_key.md has the numbers):
-- selection: the keenest offices handle decisions faster and adopted Sayigh first (Labs 1.4, 3.1);
+- selection: the keenest offices handle decisions faster and adopted the drafting assistant first (Labs 1.4, 3.1);
 - a seasonal workload bump and a slow drift down in handling time for every office (Lab 3.1);
 - a novelty effect that fades after eight weeks (Lab 3.4);
 - spillover: untreated offices improve a little when offices in their region adopt (Lab 3.4);
@@ -55,7 +55,7 @@ def season(t: np.ndarray) -> np.ndarray:
 
 
 def tau_minutes(e: np.ndarray) -> np.ndarray:
-    """The base effect of Sayigh on officer minutes per decision, by weeks since adoption (e)."""
+    """The base effect of the drafting assistant on officer minutes per decision, by weeks since adoption (e)."""
     e = np.asarray(e, float)
     out = np.zeros_like(e)
     out = np.where(e == -1, 1.5, out)                       # training week: a little slower
@@ -98,7 +98,7 @@ def offices(rng: np.random.Generator) -> pd.DataFrame:
 
 
 def spill_share(off: pd.DataFrame, t: int) -> np.ndarray:
-    """For each office, the share of the other offices in its region that use Sayigh in week t."""
+    """For each office, the share of the other offices in its region that use the drafting assistant in week t."""
     treated = (off.adopt_week.fillna(999).to_numpy() <= t).astype(float)
     out = np.zeros(len(off))
     for r, idx in off.groupby("region").indices.items():
@@ -167,23 +167,23 @@ def survey(off: pd.DataFrame, tr: pd.DataFrame, rng: np.random.Generator) -> pd.
 
 
 def ratings(rng: np.random.Generator) -> pd.DataFrame:
-    """40 permit decisions rated on a 1 to 4 rubric by two blind raters, and earlier by a manager who knew which were drafted with Sayigh."""
-    sayigh = np.array([1] * 20 + [0] * 20)
-    rng.shuffle(sayigh)
+    """40 permit decisions rated on a 1 to 4 rubric by two blind raters, and earlier by a manager who knew which were drafted with the drafting assistant."""
+    drafted = np.array([1] * 20 + [0] * 20)
+    rng.shuffle(drafted)
     q = np.clip(np.round(rng.normal(2.7, 0.85, 40)), 1, 4)
     a = np.clip(np.round(q + rng.normal(0, 0.45, 40)), 1, 4)
     b = np.clip(np.round(q + 0.45 + rng.normal(0, 0.5, 40)), 1, 4)
-    m = np.clip(np.round(q + 0.65 * sayigh + rng.normal(0, 0.4, 40)), 1, 4)
+    m = np.clip(np.round(q + 0.65 * drafted + rng.normal(0, 0.4, 40)), 1, 4)
     return pd.DataFrame({
         "case": [f"D-{1001 + i}" for i in range(40)],
-        "drafted_with_sayigh": sayigh,
+        "drafted_with_assistant": drafted,
         "rater_a": a.astype(int), "rater_b": b.astype(int), "manager_unblinded": m.astype(int),
         "_true_quality": q.astype(int),
     })
 
 
-def manhal_pre(off: pd.DataFrame, rng: np.random.Generator) -> pd.DataFrame:
-    """Applications that need records from other agencies, eight weeks before Manhal: days to decision."""
+def platform_pre(off: pd.DataFrame, rng: np.random.Generator) -> pd.DataFrame:
+    """Applications that need records from other agencies, eight weeks before the data-sharing platform: days to decision."""
     rows = []
     for _, o in off.iterrows():
         u = rng.normal(0, 2.3)
@@ -193,8 +193,8 @@ def manhal_pre(off: pd.DataFrame, rng: np.random.Generator) -> pd.DataFrame:
     return pd.DataFrame(rows, columns=["office", "week", "days_to_decision"])
 
 
-def mujib(rng: np.random.Generator, n: int = 20_000) -> pd.DataFrame:
-    """The Mujib encouragement trial: half the applicants got an SMS with a link to the chatbot."""
+def chatbot_trial(rng: np.random.Generator, n: int = 20_000) -> pd.DataFrame:
+    """The chatbot encouragement trial: half the applicants got an SMS with a link to the chatbot."""
     z = rng.permutation(np.repeat([0, 1], n // 2))
     kind = rng.choice(["always", "complier", "never"], n, p=[0.08, 0.22, 0.70])
     d = np.where(kind == "always", 1, np.where(kind == "complier", z, 0))
@@ -204,12 +204,12 @@ def mujib(rng: np.random.Generator, n: int = 20_000) -> pd.DataFrame:
     calls = rng.poisson(np.select([kind == "always"], [0.5], 1.1) - 0.35 * d)
     grp = rng.choice(GROUPS, n, p=[0.55, 0.30, 0.15])
     return pd.DataFrame({"applicant": np.arange(500001, 500001 + n), "group": grp, "encouraged": z,
-                         "used_mujib": d, "incomplete": y.astype(int), "calls": calls, "_kind": kind})
+                         "used_chatbot": d, "incomplete": y.astype(int), "calls": calls, "_kind": kind})
 
 
-CHARTER = """# Programme charter: Sayigh, the permit-decision drafting assistant
+CHARTER = """# Programme charter: the permit-decision drafting assistant
 
-Al-Rawdah Municipal Services Authority. Owner: director of permit offices.
+A municipal services authority (the case organisation). Owner: director of permit offices.
 Sponsor: deputy chief executive. Status: rolled out to 21 of 24 offices.
 
 ## The problem
@@ -218,18 +218,18 @@ Permit officers write each decision letter by hand from the application, the zon
 inspection notes. Officers say drafting takes most of their time on a file, letters vary from
 office to office, and citizens wait.
 
-## What Sayigh does
+## What the drafting assistant does
 
-Sayigh drafts the decision letter from the application and the inspection notes. The officer
+The drafting assistant drafts the decision letter from the application and the inspection notes. The officer
 reviews, edits and signs it. Nothing is sent without an officer's signature.
 
 ## Claims
 
-- C1 · Sayigh will cut officer time per decision by 40%.
+- C1 · The drafting assistant will cut officer time per decision by 40%.
 - C2 · Citizens will receive decisions sooner.
 - C3 · Decisions will be more consistent and of higher quality, with fewer returned for correction.
-- C4 · At least 90% of officers will use Sayigh every week within three months.
-- C5 · Sayigh will save the Authority SAR 6 million a year.
+- C4 · At least 90% of officers will use the drafting assistant every week within three months.
+- C5 · The drafting assistant will save the authority SAR 6 million a year.
 
 ## Inputs and costs
 
@@ -237,7 +237,7 @@ reviews, edits and signs it. Nothing is sent without an officer's signature.
 - Integration and hosting: SAR 300,000 per year.
 - Training: one day per officer at go-live (SAR 900 per officer, once).
 - Quality review: a blind review of sampled decisions, SAR 250,000 per year.
-- An officer minute costs the Authority SAR 2.6, fully loaded.
+- An officer minute costs the authority SAR 2.6, fully loaded.
 - A decision returned for correction costs about SAR 180 to put right (officer time and a second visit by the applicant).
 
 ## Rollout
@@ -248,28 +248,28 @@ weeks 18, 26 and 40; three offices start next year.
 ## Data available
 
 Case management system: decisions, officer handling minutes, returns for correction within 30
-days, days from application to decision, by office, week and applicant group. Sayigh logs:
+days, days from application to decision, by office, week and applicant group. Drafting-assistant logs:
 drafts, logins, templates, prompts. Officer survey six weeks after go-live. Training records.
 """
 
 BRIEFS = """# Two more programmes
 
-## Mujib, the citizen service chatbot
+## The citizen service chatbot
 
-Owner: citizen channels manager. Mujib answers applicants' questions about
+Owner: citizen channels manager. The chatbot answers applicants' questions about
 which documents a permit needs and checks an application for missing items before it is
 submitted. Applicants cannot be made to use it. Claim: fewer applications returned as
 incomplete, and fewer calls to the contact centre. A trial sent a text message with a link to
-Mujib to a random half of 20,000 applicants.
+the chatbot to a random half of 20,000 applicants.
 
 Costs and prices for a value case (from the citizen channels budget): licence and hosting
 SAR 380,000 a year; a text message SAR 0.08; about 140,000 applicants a year. An application
 returned as incomplete costs about SAR 180 (officer time and the applicant's second visit, as in
-the Sayigh charter); a call to the contact centre costs about SAR 15.
+the drafting assistant's charter); a call to the contact centre costs about SAR 15.
 
-## Manhal, the data-sharing platform
+## The data-sharing platform
 
-Owner: the Authority's chief data office. Manhal lets a permit officer pull land registry and
+Owner: the authority's chief data office. The data-sharing platform lets a permit officer pull land registry and
 civil defence records directly, instead of asking the applicant to bring them. It is installed
 office by office, and every office must have it within a year. Claim: decisions on applications
 that need records from other agencies arrive sooner. Officers' handling of these files will be
@@ -277,19 +277,19 @@ measured during the rollout.
 
 Costs and prices for a value case (from the chief data office): licence, hosting and record
 feeds SAR 900,000 a year; installation SAR 25,000 an office, once. About 23,000 applications a
-year need records from other agencies. The Authority values a day sooner on such an application
+year need records from other agencies. The authority values a day sooner on such an application
 at SAR 40 (the applicant's cost of waiting); this price is a judgement, so state it as one.
 """
 
 
 def vendor_report(n: dict) -> str:
-    return f"""# Sayigh impact report
+    return f"""# Impact report on the drafting assistant
 
-Prepared by Nasaq Analytics for Al-Rawdah Municipal Services Authority, week 30.
+Prepared by an analytics vendor for the municipal services authority, week 30.
 
 ## Summary
 
-Sayigh is a proven success and should be scaled to every office immediately.
+The drafting assistant is a proven success and should be scaled to every office immediately.
 
 ## Findings
 
@@ -300,12 +300,12 @@ Sayigh is a proven success and should be scaled to every office immediately.
   offices reported saving {n['r2']:.0f} minutes per decision on average.
 - R3 · **Strong adoption.** Officers in the pilot offices generated {n['r3']:,} drafts in their
   first 20 weeks.
-- R4 · **Higher quality.** Office managers rated Sayigh decisions {n['r4']:.1f} points higher on
+- R4 · **Higher quality.** Office managers rated assistant-drafted decisions {n['r4']:.1f} points higher on
   the four-point quality rubric than decisions written by hand.
-- R5 · **Happier staff.** Satisfaction with Sayigh averaged {n['r5']:.1f} out of 5 in the pilot
+- R5 · **Happier staff.** Satisfaction with the drafting assistant averaged {n['r5']:.1f} out of 5 in the pilot
   offices.
 - R6 · **Pilot offices outperform.** In weeks 12 to 17, pilot offices handled a decision in
-  {n['r1_post']:.1f} minutes against {n['r6']:.1f} in offices without Sayigh.
+  {n['r1_post']:.1f} minutes against {n['r6']:.1f} in offices without the drafting assistant.
 - R7 · **SAR {n['r7']:.1f} million a year** if scaled: {n['r1_pct']:.0f}% of officer time across
   all 24 offices.
 
@@ -323,8 +323,8 @@ def main() -> None:
     act = activity(off, pan, rng)
     sur = survey(off, tr, rng)
     rat = ratings(rng)
-    man = manhal_pre(off, rng)
-    muj = mujib(rng)
+    man = platform_pre(off, rng)
+    muj = chatbot_trial(rng)
 
     def write(df: pd.DataFrame, name: str):
         df.loc[:, [c for c in df.columns if not c.startswith("_")]].to_csv(DATA / name, index=False, lineterminator="\n")
@@ -334,9 +334,9 @@ def main() -> None:
     write(act, "activity.csv")
     write(sur, "survey.csv")
     write(rat, "ratings.csv")
-    write(man, "manhal_pre.csv")
-    write(muj, "mujib_trial.csv")
-    (DATA / "sayigh_charter.md").write_text(CHARTER, encoding="utf-8", newline="\n")
+    write(man, "platform_pre.csv")
+    write(muj, "chatbot_trial.csv")
+    (DATA / "drafting_charter.md").write_text(CHARTER, encoding="utf-8", newline="\n")
     (DATA / "programme_briefs.md").write_text(BRIEFS, encoding="utf-8", newline="\n")
 
     # The vendor's numbers, computed from the same data the participants have
@@ -351,12 +351,12 @@ def main() -> None:
     nums["r1_pct"] = 100 * (1 - nums["r1_post"] / nums["r1_pre"])
     nums["r2"] = float(sur[sur.office.isin(pilot_ids)].self_reported_min_saved.mean())
     nums["r3"] = int(act[act.office.isin(pilot_ids) & act.week.between(10, 29)].drafts_generated.sum())
-    nums["r4"] = float(rat[rat.drafted_with_sayigh == 1].manager_unblinded.mean() - rat[rat.drafted_with_sayigh == 0].manager_unblinded.mean())
+    nums["r4"] = float(rat[rat.drafted_with_assistant == 1].manager_unblinded.mean() - rat[rat.drafted_with_assistant == 0].manager_unblinded.mean())
     nums["r5"] = float(sur[sur.office.isin(pilot_ids)].satisfaction_1to5.mean())
     nums["r6"] = wmean(p2[(p2.adopt_week.astype(float).fillna(999) > 17) & p2.week.between(12, 17)])
     year_minutes = float((pan.handling_min * pan.decisions).sum())
     nums["r7"] = nums["r1_pct"] / 100 * year_minutes * 2.6 / 1e6
-    (DATA / "nasaq_report.md").write_text(vendor_report(nums), encoding="utf-8", newline="\n")
+    (DATA / "vendor_report.md").write_text(vendor_report(nums), encoding="utf-8", newline="\n")
 
     # The truth, for checking estimates
     trw = tr.merge(off[["office", "adopt_week", "size", "region"]], on="office")
@@ -381,9 +381,9 @@ def main() -> None:
         "wait_days_effect_medium_office": -1.2,
         "spillover_minutes_per_share_treated": SPILL,
         "keenest_offices": off.sort_values("_keen", ascending=False).office.head(5).tolist(),
-        "mujib_complier_share": 0.22, "mujib_effect_compliers": -0.08,
-        "manhal_office_sd": 2.3, "manhal_residual_sd": 6.2,
-        "manhal_icc": round(2.3 ** 2 / (2.3 ** 2 + 6.2 ** 2), 4),
+        "chatbot_complier_share": 0.22, "chatbot_effect_compliers": -0.08,
+        "platform_office_sd": 2.3, "platform_residual_sd": 6.2,
+        "platform_icc": round(2.3 ** 2 / (2.3 ** 2 + 6.2 ** 2), 4),
         "vendor_numbers": {k: round(v, 3) for k, v in nums.items()},
     }
     (DATA / "truth.json").write_text(json.dumps(truth, indent=1) + "\n", encoding="utf-8", newline="\n")

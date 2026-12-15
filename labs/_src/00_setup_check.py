@@ -5,8 +5,8 @@
 # %% [markdown]
 # # Setup check
 #
-# Run this once before Day 1. It imports every library the labs use, reads the data of Al-Rawdah
-# Municipal Services Authority and runs one small estimate. No model is called and nothing is
+# Run this once before Day 1. It imports every library the labs use, reads the data of a
+# municipal services authority (the case organisation) and runs one small estimate. No model is called and nothing is
 # downloaded besides the Python libraries.
 
 # %%
@@ -21,7 +21,7 @@ if IN_COLAB:
     os.chdir("/content/ds-406/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("rawdah.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("municipal.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
@@ -39,11 +39,11 @@ for name in ["numpy", "pandas", "scipy", "statsmodels", "linearmodels", "matplot
 print("Python", sys.version.split()[0])
 
 # %%
-import rawdah as U
+import municipal as U
 
 pan, off = U.panel(), U.offices()
 print(f"{len(off)} offices, {pan.week.nunique()} weeks, {len(pan):,} panel rows")
 ow = U.office_week()
 est = U.aggregate(U.att_gt(ow))
-print(f"Sayigh's effect on officer minutes per decision, staggered estimate: {est:.2f}")
+print(f"The drafting assistant's effect on officer minutes per decision, staggered estimate: {est:.2f}")
 U.check(not missing and len(off) == 24 and -12 < est < -2, "ready for Day 1")

@@ -7,9 +7,9 @@
 #
 # Day 1 · Session 4 (Perceived versus measured gains) · 25 min.
 #
-# Six weeks after each office adopted Sayigh, officers were asked how many minutes it saves them
+# Six weeks after each office adopted the permit-decision drafting assistant, officers were asked how many minutes it saves them
 # per decision. The case management system logged how long each decision took. You compare the two
-# for the same offices, using offices not yet on Sayigh to remove what changed for everyone, and find
+# for the same offices, using offices not yet on the drafting assistant to remove what changed for everyone, and find
 # where the gap is largest.
 #
 # **AI policy: AI-tutor.**
@@ -36,13 +36,13 @@ if IN_COLAB:
     os.chdir("/content/ds-406/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("rawdah.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("municipal.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import numpy as np
 import pandas as pd
-import rawdah as U
+import municipal as U
 
 S = U.survey()
 ow = U.office_week()
@@ -77,7 +77,7 @@ U.check(REPORTED["volunteers"] > REPORTED["all"], "volunteers report more")
 #
 # For one office adopting in week g, the measured change is its mean handling minutes in weeks g to
 # g + 5 minus its mean in weeks g - 5 to g - 2 (week g - 1 is the training week), **minus** the same
-# change over the same weeks in the offices not yet on Sayigh at week g + 5. Everyone got a little
+# change over the same weeks in the offices not yet on the drafting assistant at week g + 5. Everyone got a little
 # faster and the season moved everyone; the second difference removes that.
 #
 # ✏️ **Exercise** · Write `measured(ow, office)`: that difference in differences, in minutes
@@ -164,7 +164,7 @@ for r in WHY["reasons"]:
 U.check(WHY["gap_volunteers"] > WHY["gap_others"], "volunteer offices over-report most")
 
 # %% [markdown]
-# Report both numbers. The survey tells you how officers experience Sayigh, which matters for
+# Report both numbers. The survey tells you how officers experience the drafting assistant, which matters for
 # adoption; the logs decide C1.
 #
 # ## ✱ Stretch · Who answered?
@@ -175,7 +175,7 @@ U.check(WHY["gap_volunteers"] > WHY["gap_others"], "volunteer offices over-repor
 # ## Checkpoint
 #
 # 1. Why subtract the change in not-yet offices? <details><summary>Answer</summary>Handling time
-#    fell a little for everyone, and the season moved everyone; that change is not Sayigh's.</details>
+#    fell a little for everyone, and the season moved everyone; that change is not the drafting assistant's.</details>
 # 2. The survey says 18 minutes; the logs say 8. Which goes in the value case? <details><summary>
 #    Answer</summary>The logs; the survey is evidence about experience, not time.</details>
 # 3. Why are early adopters' self-reports the least reliable? <details><summary>Answer</summary>

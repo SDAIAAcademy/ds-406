@@ -7,15 +7,15 @@
 #
 # Day 4 · Session 1 (Value with uncertainty) · 25 min.
 #
-# The charter promised SAR 6 million a year; the vendor says SAR 3.4 million. You build Sayigh's value
+# The charter promised SAR 6 million a year; the vendor says SAR 3.4 million. You build the permit-decision drafting assistant's value
 # case for one year at all 24 offices as a distribution: the effect from Lab 3.2's bootstrap, the
-# share of saved minutes that turns into other work, the share of decisions drafted with Sayigh, the
+# share of saved minutes that turns into other work, the share of decisions drafted with the drafting assistant, the
 # returns it adds or removes by applicant group, and the costs in the charter. Then you find the
-# probability of breaking even and the adoption rate at which Sayigh pays for itself.
+# probability of breaking even and the adoption rate at which the drafting assistant pays for itself.
 #
 # **AI policy: AI-tutor.** It may explain simulation; the inputs and their ranges are yours.
 #
-# **Reference state.** `data/panel.csv`, `data/activity.csv`, `data/sayigh_charter.md`; the effect
+# **Reference state.** `data/panel.csv`, `data/activity.csv`, `data/drafting_charter.md`; the effect
 # draws of Lab 3.2 (`artifacts/d3_2_att_draws.json` if you ran it, otherwise the reference copy) and
 # the returns by group of Lab 3.3 (reference copy).
 #
@@ -38,14 +38,14 @@ if IN_COLAB:
     os.chdir("/content/ds-406/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("rawdah.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("municipal.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import json
 import numpy as np
 import pandas as pd
-import rawdah as U
+import municipal as U
 
 plt = U.style()
 pan = U.panel()
@@ -69,7 +69,7 @@ print(f"{len(EFFECT_DRAWS)} draws of the effect, mean {EFFECT_DRAWS.mean():.2f} 
 # |---|---|---|
 # | Decisions a year, 24 offices | from the panel | case system |
 # | Effect, minutes per decision | Lab 3.2 draws | your estimate |
-# | Share of decisions drafted with Sayigh when the effect was measured | weeks 8 and later after go-live | Sayigh logs |
+# | Share of decisions drafted with the drafting assistant when the effect was measured | weeks 8 and later after go-live | Drafting-assistant logs |
 # | Share of saved minutes that go to other work | 60% to 100%, most likely 80% | the director of permit offices' estimate, a judgement |
 # | Returns by applicant group, points | Lab 3.3, with its interval | your estimate |
 # | Cost of a return; of an officer minute | SAR 180; SAR 2.6 | the charter |
@@ -102,7 +102,7 @@ except NotImplementedError:
     IN = U.reference("d4_1_inputs")
 U.keep("d4_1_inputs", IN)
 print(f"decisions a year: {IN['decisions']:,}; by group {IN['decisions_by_group']}")
-print(f"decisions drafted with Sayigh, weeks 8+ after go-live: {IN['use_measured']:.0%} (the charter promised 90% of officers weekly)")
+print(f"decisions drafted with the drafting assistant, weeks 8+ after go-live: {IN['use_measured']:.0%} (the charter promised 90% of officers weekly)")
 print(f"fixed cost a year: SAR {IN['fixed_cost']:,}")
 U.check(IN["fixed_cost"] == 1_630_000 and 0.6 < IN["use_measured"] < 0.9, "costs from the charter; use measured from the logs")
 
@@ -164,12 +164,12 @@ ax.hist(SIM.net / 1e6, bins=60, alpha=0.7, label="as is")
 ax.hist(SIM_FIX.net / 1e6, bins=60, alpha=0.5, label="individual templates fixed")
 ax.axvline(0, color="black", lw=1)
 ax.set_xlabel("net value in one year, SAR million"); ax.set_ylabel("simulated years"); ax.legend(fontsize=8)
-ax.set_title("Sayigh at 24 offices: one year's net value")
+ax.set_title("The drafting assistant at 24 offices: one year's net value")
 U.show(fig, "d4_1_value_case.png")
 U.check(summary["lo90"] < 0 < summary["hi90"], "the 90% range of net value spans zero")
 
 # %% [markdown]
-# Nowhere near SAR 6 million, nor 3.4. Whether Sayigh pays for itself depends mostly on how much of
+# Nowhere near SAR 6 million, nor 3.4. Whether the drafting assistant pays for itself depends mostly on how much of
 # the saved time goes to other work, and on use.
 #
 # ## 3 · The probability of breaking even (5')
@@ -197,7 +197,7 @@ U.check(P_BE[1] > P_BE[0], "fixing the harm to individual applicants raises the 
 # ## 4 · The break-even adoption rate (7')
 #
 # The committee can act on use: training, templates for individual applicants, a weekly report.
-# What share of decisions must be drafted with Sayigh for it to pay for itself half the time?
+# What share of decisions must be drafted with the drafting assistant for it to pay for itself half the time?
 #
 # ✏️ **Exercise** · Write `break_even_use()`: for use rates from 0.5 to 1.0 in steps of 0.01, run
 # `simulate(use=u, n=...)` and record P(net ≥ 0). Return the curve as a Series and the lowest rate at
@@ -225,7 +225,7 @@ U.keep("d4_1_break_even", [CURVE, USE_50, USE_80])
 fig, ax = plt.subplots()
 ax.plot(CURVE.index * 100, CURVE.values * 100)
 ax.axhline(50, ls=":", color="grey"); ax.axvline(IN["use_measured"] * 100, ls="--", color="grey", label="use measured")
-ax.set_xlabel("decisions drafted with Sayigh, %"); ax.set_ylabel("chance of breaking even, %"); ax.legend(fontsize=8)
+ax.set_xlabel("decisions drafted with the drafting assistant, %"); ax.set_ylabel("chance of breaking even, %"); ax.legend(fontsize=8)
 ax.set_title("How use buys the chance of paying back")
 U.show(fig, "d4_1_break_even.png")
 print(f"use measured {IN['use_measured']:.0%}; break even half the time at {USE_50:.0%}; four times in five at {USE_80:.0%}")

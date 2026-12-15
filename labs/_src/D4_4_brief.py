@@ -37,7 +37,7 @@ if IN_COLAB:
     os.chdir("/content/ds-406/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("rawdah.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("municipal.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
@@ -45,7 +45,7 @@ import re
 import numpy as np
 import pandas as pd
 from scipy import stats
-import rawdah as U
+import municipal as U
 
 ATT = U.reference("d3_2_att")
 SENS = U.reference("d3_4_sensitivity")
@@ -73,9 +73,9 @@ def recommendation() -> dict:
     return {
         "decision": "continue",
         "conditions": [
-            "Rewrite Sayigh's templates for individual applicants within 8 weeks, and confirm in the next "
-            "quarterly blind review that their returns are back to the rate before Sayigh (10.2%).",
-            f"Raise the share of decisions drafted with Sayigh from {IN['use_measured']:.0%} to "
+            "Rewrite the drafting assistant's templates for individual applicants within 8 weeks, and confirm in the next "
+            "quarterly blind review that their returns are back to the rate before the drafting assistant (10.2%).",
+            f"Raise the share of decisions drafted with the drafting assistant from {IN['use_measured']:.0%} to "
             f"{USE[2]:.0%} by the end of next quarter, measured from the logs.",
             "Decide on the last three offices at the quarterly review in week 13 of next year, against "
             "these two targets, not before.",
@@ -110,7 +110,7 @@ def facts() -> list[str]:
     stag = s.iloc[:6]
     ind = G_REW.loc["individual"] * 100
     return [
-        f"Sayigh saves {abs(ATT['att']):.1f} minutes of officer time per decision (95% interval "
+        f"The drafting assistant saves {abs(ATT['att']):.1f} minutes of officer time per decision (95% interval "
         f"{abs(ATT['hi']):.1f} to {abs(ATT['lo']):.1f}), about {abs(FOUR['effect']['pct']):.0f}% of the time a decision took; the charter promised 40%.",
         f"Across six reasonable ways of estimating it, the saving lies between {abs(stag.estimate.max()):.1f} and "
         f"{abs(stag.estimate.min()):.1f} minutes.",
@@ -143,7 +143,7 @@ U.check(len(FACTS) == 5 and all("interval" in f or "between" in f or "range" in 
 # not (≥ 40%), unlikely (≥ 20%), very unlikely (≥ 5%), almost certainly not.
 #
 # ✏️ **Exercise** · Write `in_words()`: a dict from each statement to its probability, then print
-# each with its words. Statements: Sayigh saves officer time (share of effect draws below zero); it
+# each with its words. Statements: the drafting assistant saves officer time (share of effect draws below zero); it
 # saves 40% (share of draws at or beyond 40% of `BASE_MIN`); individual applicants get more returns
 # (normal approximation from the interval); a year pays back as is; a year pays back with the
 # templates fixed.
@@ -155,8 +155,8 @@ def in_words() -> dict:
     ind = G_REW.loc["individual"]
     sd = (ind.hi - ind.lo) / 3.92
     return {
-        "Sayigh saves officer time": float((d < 0).mean()),
-        "Sayigh saves 40% of officer time": float((d <= -0.4 * BASE_MIN).mean()),
+        "The drafting assistant saves officer time": float((d < 0).mean()),
+        "The drafting assistant saves 40% of officer time": float((d <= -0.4 * BASE_MIN).mean()),
         "individual applicants get more returns": float(1 - stats.norm.cdf(0, ind.estimate, sd)),
         "a year pays back as it is": float(P_BE[0]),
         "a year pays back once the templates are fixed": float(P_BE[1]),
@@ -172,8 +172,8 @@ except NotImplementedError:
 U.keep("d4_4_words", WORDS)
 for k, p in WORDS.items():
     print(f"{k[0].upper() + k[1:]}: {U.words_for(p)} ({p:.0%})")
-U.check(U.words_for(WORDS["Sayigh saves officer time"]) == "almost certain"
-        and U.words_for(WORDS["Sayigh saves 40% of officer time"]) == "almost certainly not", "the two ends of the scale")
+U.check(U.words_for(WORDS["The drafting assistant saves officer time"]) == "almost certain"
+        and U.words_for(WORDS["The drafting assistant saves 40% of officer time"]) == "almost certainly not", "the two ends of the scale")
 
 # %% [markdown]
 # ## 4 · The three-minute version (5')
@@ -190,24 +190,24 @@ def three_minutes() -> str:
     # BEGIN SOLUTION
     w = {k: U.words_for(p) for k, p in WORDS.items()}
     return (
-        "We recommend that Sayigh continues in the 21 offices that have it, with two conditions, and that "
+        "We recommend that the drafting assistant continues in the 21 offices that have it, with two conditions, and that "
         "the last three offices wait for the next quarterly review.\n\n"
-        f"Three numbers. First, Sayigh saves about {abs(ATT['att']):.0f} minutes of officer time on each decision: about "
-        f"a tenth, not the 40% the charter promised. We are {w['Sayigh saves officer time']} "
+        f"Three numbers. First, the drafting assistant saves about {abs(ATT['att']):.0f} minutes of officer time on each decision: about "
+        f"a tenth, not the 40% the charter promised. We are {w['The drafting assistant saves officer time']} "
         "it saves time, and it is almost certainly not 40%. The saving is largest in the first weeks and settles "
         "after two months, which is why the vendor's numbers look better than ours.\n\n"
         f"Second, individual applicants, almost half of all decisions, are returned for correction more often: about "
         f"{G_REW.loc['individual', 'estimate'] * 100:.1f} points, one more return in every forty decisions. It is "
         f"{w['individual applicants get more returns']} that this harm is real. The templates were written from business "
         "files; individual files are different.\n\n"
-        f"Third, money. Next year Sayigh costs SAR {IN['fixed_cost'] / 1e6:.2f} million to run. The time it saves, less the "
+        f"Third, money. Next year the drafting assistant costs SAR {IN['fixed_cost'] / 1e6:.2f} million to run. The time it saves, less the "
         f"extra returns, is worth about the same. It is {w['a year pays back as it is']} that a year pays back as things "
         f"stand. Once the templates are fixed, it is {w['a year pays back once the templates are fixed']}.\n\n"
         "So the conditions are these. One: rewrite the templates for individual applicants within eight weeks, and "
-        "check their returns in the next blind review. Two: raise the share of decisions drafted with Sayigh from "
+        "check their returns in the next blind review. Two: raise the share of decisions drafted with the drafting assistant from "
         f"{IN['use_measured']:.0%} to {USE[2]:.0%} by the end of next quarter; at that level a year pays back four times "
         "in five.\n\n"
-        "What we are not saying: we are not saying the vendor's report is wrong about the direction. Sayigh helps. "
+        "What we are not saying: we are not saying the vendor's report is wrong about the direction. The drafting assistant helps. "
         "It helps less than claimed, and it costs one group of citizens something we can fix.\n\n"
         "Today we ask the committee to approve continuing with these two conditions, and to put the decision on the "
         "last three offices on the agenda of the quarterly review."
@@ -227,7 +227,7 @@ U.check(n <= 390 and REC["decision"] in TALK.split(".")[0].lower(), "under three
 
 # %%
 brief = "\n\n".join([
-    "# Sayigh after one year: brief to the executive committee",
+    "# The drafting assistant after one year: brief to the executive committee",
     f"## Recommendation: {REC['decision']}",
     "\n".join(f"{i}. {c}" for i, c in enumerate(REC["conditions"], 1)),
     "## What we know",
@@ -235,7 +235,7 @@ brief = "\n\n".join([
     "## How sure we are",
     "\n".join(f"- {k[0].upper() + k[1:]}: {U.words_for(p)} ({p:.0%})." for k, p in WORDS.items()),
     "## How we know",
-    "A phased rollout to 24 offices, compared week by week with offices not yet using Sayigh; officer "
+    "A phased rollout to 24 offices, compared week by week with offices not yet using the drafting assistant; officer "
     "minutes and returns from the case system; quality from blind review; costs from the charter. The "
     "vendor's report was reviewed and does not support immediate scaling (see the decision memo).",
     "![The programme view](programme_view.png)",

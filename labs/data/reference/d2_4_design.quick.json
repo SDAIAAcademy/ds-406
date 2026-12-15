@@ -1,5 +1,5 @@
 {
- "estimand": "Mean difference in days from complete application to decision, with Manhal against without, for applications that need land registry or civil defence records, over the 48 weeks of the rollout, all 24 offices",
+ "estimand": "Mean difference in days from complete application to decision, with the data-sharing platform against without, for applications that need land registry or civil defence records, over the 48 weeks of the rollout, all 24 offices",
  "primary_outcome": "days from complete application to signed decision, per application, averaged per office-week; applications withdrawn are excluded and counted separately",
  "secondary_outcomes": [
   "officer handling minutes per decision",
@@ -7,6 +7,6 @@
   "share of applications where the applicant was asked for a record"
  ],
  "design": "stepped wedge: 4 baseline weeks, then 4 offices switch on in weeks 5, 13, 21, 29, 37 and 45; order drawn at random with seed 406 by the evaluation unit, published before week 1",
- "analysis": "office-week means regressed on the Manhal flag with office and week effects; standard errors clustered by office; 95% interval with the t distribution on 23 degrees of freedom",
+ "analysis": "office-week means regressed on the data-sharing platform flag with office and week effects; standard errors clustered by office; 95% interval with the t distribution on 23 degrees of freedom",
  "power": "0.85 for a reduction of 0.7 days, by simulation with 1,000 trials (Lab 2.2)"
 }

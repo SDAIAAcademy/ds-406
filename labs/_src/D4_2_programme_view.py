@@ -7,10 +7,10 @@
 #
 # Day 4 · Session 2 (A programme view for leadership) · 25 min.
 #
-# The deputy chief executive's committee will look at one screen for two minutes before deciding whether to keep Sayigh,
+# The deputy chief executive's committee will look at one screen for two minutes before deciding whether to keep the permit-decision drafting assistant,
 # change it or stop it. The vendor's dashboard showed drafts generated and satisfaction. You build the
 # screen that answers the committee's question instead: four numbers, what would have happened without
-# Sayigh, the effect against the charter's target, and who pays for it.
+# the drafting assistant, the effect against the charter's target, and who pays for it.
 #
 # **AI policy: AI-tutor.** It may help with matplotlib; which numbers go on the screen is yours.
 #
@@ -36,13 +36,13 @@ if IN_COLAB:
     os.chdir("/content/ds-406/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("rawdah.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("municipal.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import numpy as np
 import pandas as pd
-import rawdah as U
+import municipal as U
 
 plt = U.style()
 ow = U.office_week()
@@ -56,10 +56,10 @@ BASE_MIN = float(ow[ow.treated == 0].handling_min.mean())
 # %% [markdown]
 # ## 1 · The four numbers (5')
 #
-# The committee decides one thing: keep Sayigh as it is, keep it with conditions, or stop it. Four
+# The committee decides one thing: keep the drafting assistant as it is, keep it with conditions, or stop it. Four
 # numbers bear on that: the effect on officer time with its interval, as a share of the time before;
 # the change in returns for the group that is harmed; the chance that a year pays back; the share of
-# decisions drafted with Sayigh against the 90% promised. Drafts generated, logins and satisfaction
+# decisions drafted with the drafting assistant against the 90% promised. Drafts generated, logins and satisfaction
 # are activity: they do not go on the screen.
 #
 # ✏️ **Exercise** · Write `four_numbers()`: a dict with `effect` (min, lo, hi and `pct` of
@@ -87,15 +87,15 @@ U.keep("d4_2_four", FOUR)
 e, h = FOUR["effect"], FOUR["harm"]
 print(f"officer time: {e['min']:.1f} min per decision ({e['lo']:.1f} to {e['hi']:.1f}), {e['pct']:.0f}% against a target of -40%")
 print(f"returns, individual applicants: {h['points']:+.1f} points ({h['lo']:+.1f} to {h['hi']:+.1f})")
-print(f"chance a year pays back: {FOUR['p_break_even']:.0%}; decisions drafted with Sayigh: {FOUR['use']:.0%} (promised 90%)")
+print(f"chance a year pays back: {FOUR['p_break_even']:.0%}; decisions drafted with the drafting assistant: {FOUR['use']:.0%} (promised 90%)")
 U.check(-15 < e["pct"] < -5, "the effect is about a tenth of officer time")
 
 # %% [markdown]
 # ## 2 · Observed against the counterfactual line (8')
 #
-# For each office-week with Sayigh, the minutes without Sayigh are the observed minutes minus the
+# For each office-week with the drafting assistant, the minutes without the drafting assistant are the observed minutes minus the
 # effect for its week since go-live (`U.aggregate(U.att_gt(ow), "event")`; beyond the last estimated
-# week, the last value). Averaged over offices, the gap between the two lines is what Sayigh did.
+# week, the last value). Averaged over offices, the gap between the two lines is what the drafting assistant did.
 #
 # ✏️ **Exercise** · Write `counterfactual()`: a DataFrame indexed by week with `observed` (the
 # decision-weighted mean minutes over all 24 offices) and `without` (the same with the effect
@@ -124,12 +124,12 @@ except NotImplementedError:
     CF.index = CF.index.astype(int)
 U.keep("d4_2_cf", CF)
 gap = (CF.without - CF.observed).loc[49:52].mean()
-print(f"weeks 49-52: observed {CF.observed.loc[49:52].mean():.1f}, without Sayigh {CF.without.loc[49:52].mean():.1f} minutes; gap {gap:.1f}")
-U.check(gap > 3, "by the end of the year Sayigh saves several minutes a decision across the Authority")
+print(f"weeks 49-52: observed {CF.observed.loc[49:52].mean():.1f}, without the drafting assistant {CF.without.loc[49:52].mean():.1f} minutes; gap {gap:.1f}")
+U.check(gap > 3, "by the end of the year the drafting assistant saves several minutes a decision across the authority")
 
 
 def panel_counterfactual(ax):
-    ax.plot(CF.index, CF.without, ls="--", color="grey", label="without Sayigh (estimated)")
+    ax.plot(CF.index, CF.without, ls="--", color="grey", label="without the drafting assistant (estimated)")
     ax.plot(CF.index, CF.observed, color="C0", label="observed")
     ax.fill_between(CF.index, CF.observed, CF.without, color="C0", alpha=0.15)
     for w in (10, 18, 26, 40):
@@ -206,11 +206,11 @@ def screen():
     cells = [(f"{e['pct']:.0f}%", "officer time per decision\n(target -40%)"),
              (f"{h['points']:+.1f} pts", "returns, individual applicants"),
              (f"{FOUR['p_break_even']:.0%}", "chance a year pays back"),
-             (f"{FOUR['use']:.0%}", "decisions drafted with Sayigh\n(promised 90%)")]
+             (f"{FOUR['use']:.0%}", "decisions drafted with the drafting assistant\n(promised 90%)")]
     for i, (big, small) in enumerate(cells):
         head.text(0.02 + i * 0.25, 0.55, big, fontsize=20, weight="bold", transform=head.transAxes)
         head.text(0.02 + i * 0.25, 0.0, small, fontsize=9, transform=head.transAxes)
-    fig.suptitle("Sayigh after one year: keep, change or stop?", fontsize=13, x=0.02, ha="left")
+    fig.suptitle("The drafting assistant after one year: keep, change or stop?", fontsize=13, x=0.02, ha="left")
     panels = [(gs[1, 0], panel_counterfactual), (gs[1, 1], panel_target), (gs[2, 0], panel_quality), (gs[2, 1], panel_value)]
     done = 0
     for spec, f in panels:
@@ -243,7 +243,7 @@ U.check(DONE == 4 or not U.STRICT, "all four panels are on the screen")
 # 1. Why is the drafts count not on the screen? <details><summary>Answer</summary>It is activity:
 #    it rises whether or not anything improves.</details>
 # 2. What does the dashed line show? <details><summary>Answer</summary>The estimated minutes without
-#    Sayigh: observed minus the effect for each office's week since go-live.</details>
+#    the drafting assistant: observed minus the effect for each office's week since go-live.</details>
 # 3. Why show the target next to the interval? <details><summary>Answer</summary>The committee sees
 #    at once that the whole interval is far from the promise.</details>
 #

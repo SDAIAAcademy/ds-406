@@ -3,11 +3,11 @@
 # dependencies = ["numpy>=2.0", "pandas>=2.2", "scipy>=1.14", "statsmodels>=0.14.4"]
 # ///
 # %% [markdown]
-# # Lab 2.1 · A design the Manhal rollout can run
+# # Lab 2.1 · A design the data-sharing platform rollout can run
 #
 # Day 2 · Session 1 (Choosing a design the rollout can run) · 25 min.
 #
-# Manhal, the data-sharing platform, is installed office by office, and every office must have it
+# The data-sharing platform is installed office by office, and every office must have it
 # within a year. That rule decides which designs are possible before any power is computed. You choose
 # the unit that is randomised, read the intraclass correlation from eight weeks before the rollout,
 # apply DS-205's design effect to it, and compare what a year-long parallel trial and a half-year
@@ -15,8 +15,8 @@
 #
 # **AI policy: AI-tutor.** It may explain the formulas; the choice of unit and design is yours.
 #
-# **Reference state.** `data/manhal_pre.csv`: days to decision for each application that needs
-# records from other agencies, eight weeks before Manhal. Nothing from another lab.
+# **Reference state.** `data/platform_pre.csv`: days to decision for each application that needs
+# records from other agencies, eight weeks before the data-sharing platform. Nothing from another lab.
 #
 # **Tasks**
 # - [ ] 1 · Three candidate units, and what leaks between them (5')
@@ -37,23 +37,23 @@ if IN_COLAB:
     os.chdir("/content/ds-406/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("rawdah.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("municipal.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import numpy as np
 import pandas as pd
 from scipy import stats
-import rawdah as U
+import municipal as U
 
-M = U.manhal_pre()
+M = U.platform_pre()
 print(f"{len(M):,} applications in {M.office.nunique()} offices over {M.week.nunique()} weeks")
 print(M.groupby("office").days_to_decision.agg(["count", "mean"]).round(1).head(6).to_string())
 
 # %% [markdown]
 # ## 1 · Three candidate units (5')
 #
-# Manhal could be switched on per **application** (a random half of files), per **officer**, or per
+# The data-sharing platform could be switched on per **application** (a random half of files), per **officer**, or per
 # **office**. Contamination happens when the treated and untreated share something the treatment
 # changes.
 #
@@ -64,7 +64,7 @@ print(M.groupby("office").days_to_decision.agg(["count", "mean"]).round(1).head(
 def units() -> tuple[dict, str]:
     # BEGIN SOLUTION
     u = {
-        "application": "the same officer handles both kinds of file and learns to fetch records directly for all of them; Manhal is installed per office, not per file",
+        "application": "the same officer handles both kinds of file and learns to fetch records directly for all of them; the data-sharing platform is installed per office, not per file",
         "officer": "officers in one office share the records clerk and the queue; a faster colleague changes everyone's wait",
         "office": "little: offices have their own queues and clerks; only regional templates are shared",
     }
@@ -80,7 +80,7 @@ except NotImplementedError:
 U.keep("d2_1_units", [UNITS, CHOICE])
 for k, v in UNITS.items():
     print(f"{k:>11}: {v}")
-U.check(CHOICE == "office", "the office: the unit Manhal is installed in, and the one that contains spillover")
+U.check(CHOICE == "office", "the office: the unit the data-sharing platform is installed in, and the one that contains spillover")
 
 # %% [markdown]
 # ## 2 · The intraclass correlation (5')
@@ -121,7 +121,7 @@ try:
 except NotImplementedError:
     lo, hi = U.reference("d2_1_icc_interval")
 U.keep("d2_1_icc_interval", [lo, hi])
-print(f"ICC = {ICC:.3f} (95% bootstrap interval over offices {lo:.3f} to {hi:.3f}); the generator's truth is {U.truth()['manhal_icc']}")
+print(f"ICC = {ICC:.3f} (95% bootstrap interval over offices {lo:.3f} to {hi:.3f}); the generator's truth is {U.truth()['platform_icc']}")
 U.check(0.05 < ICC < 0.25, "about a tenth of the variance lies between offices")
 
 # %% [markdown]
@@ -131,7 +131,7 @@ U.check(0.05 < ICC < 0.25, "about a tenth of the variance lies between offices")
 #
 # DS-205 gave the design effect, DE = 1 + (m - 1) ICC, for m units per cluster: the variance of a mean
 # is multiplied by DE, so N units are worth N / DE independent ones. It is given below. Apply it to one
-# year of Manhal-relevant applications: `m` is the mean per office per week in the data, times 48 weeks.
+# year of applications that need other agencies' records: `m` is the mean per office per week in the data, times 48 weeks.
 
 # %%
 def design_effect(m: float, icc: float) -> float:
@@ -155,7 +155,7 @@ U.check(DE > 20, "clustering costs most of the sample")
 # 🔍 **Look at** the effective sample: once m is large, it is close to k / ICC, about 24 / 0.12 = 200
 # whatever m is. More applications per office barely help; more offices do.
 #
-# For a parallel trial with 12 offices on Manhal and 12 without, the minimum detectable effect at 80%
+# For a parallel trial with 12 offices on the data-sharing platform and 12 without, the minimum detectable effect at 80%
 # power and a two-sided 5% test is about (z_0.975 + z_0.8) times the standard error of the difference,
 # and that standard error is sqrt(2 sigma squared DE / (N / 2)), with sigma the standard deviation of
 # days to decision.
@@ -184,9 +184,9 @@ U.check(MDE > 4 * MDE_naive, "ignoring clustering would promise a trial four tim
 # %% [markdown]
 # ## 4 · Which designs the rollout rule allows (8')
 #
-# The year-long parallel trial leaves 12 offices without Manhal for 48 weeks: the rollout rule forbids
-# it. A **waitlist** design installs Manhal in 12 offices chosen at random now and in the other 12 after
-# 24 weeks, and compares the two groups during those first 24 weeks. Every office has Manhal within a
+# The year-long parallel trial leaves 12 offices without the data-sharing platform for 48 weeks: the rollout rule forbids
+# it. A **waitlist** design installs the data-sharing platform in 12 offices chosen at random now and in the other 12 after
+# 24 weeks, and compares the two groups during those first 24 weeks. Every office has the data-sharing platform within a
 # year.
 #
 # ✏️ **Exercise** · Write `mde_parallel(weeks)`: the minimum detectable effect of a 12-against-12
@@ -221,7 +221,7 @@ U.check(DESIGNS[24] < 1.02 * DESIGNS[48], "half a year of waiting costs almost n
 # close to the number of offices over the ICC whatever the period, so 24 weeks detect almost what 48
 # weeks would. The waitlist meets the rule; but a comparison of means still needs more than two days.
 # Lab 2.2 tries the stepped wedge: every office crosses over and is compared with its own weeks before
-# Manhal, which removes most of the difference between offices.
+# the data-sharing platform, which removes most of the difference between offices.
 #
 # ## ✱ Stretch · A mixed model
 #
@@ -232,7 +232,7 @@ U.check(DESIGNS[24] < 1.02 * DESIGNS[48], "half a year of waiting costs almost n
 # ## Checkpoint
 #
 # 1. Why randomise offices when applications would give far more units? <details><summary>Answer
-#    </summary>Manhal is installed per office, and officers in an office share the queue: treated and
+#    </summary>The data-sharing platform is installed per office, and officers in an office share the queue: treated and
 #    untreated files would not be independent.</details>
 # 2. Why does a 24-week waitlist detect almost what a 48-week parallel trial would? <details><summary>
 #    Answer</summary>With many applications per office the effective sample is close to the number of

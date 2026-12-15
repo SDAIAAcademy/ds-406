@@ -10,7 +10,7 @@
     "ar": "قياس أثر برامج البيانات والذكاء الاصطناعي"
   },
   "tagline": "Show whether a data or AI programme worked, how sure you are, and what to do next",
-  "description": "Participants evaluate three programmes of the fictional Al-Rawdah Municipal Services Authority: a drafting assistant rolled out in phases to 24 permit offices, a citizen service chatbot and a data-sharing platform. They turn claims into outcome measures, design a trial for a rollout still to come, estimate the effect of one that has happened while correcting for the keenest offices adopting first, carry the uncertainty into a value case, and brief a panel playing the executive committee on whether to stop, continue or scale. DS-302 and DS-303 teach the methods; this course applies them to programmes.",
+  "description": "Participants evaluate three programmes of a fictional municipal services authority (the case organisation): a drafting assistant rolled out in phases to 24 permit offices, a citizen service chatbot and a data-sharing platform. They turn claims into outcome measures, design a trial for a rollout still to come, estimate the effect of one that has happened while correcting for the keenest offices adopting first, carry the uncertainty into a value case, and brief a panel playing the executive committee on whether to stop, continue or scale. DS-302 and DS-303 teach the methods; this course applies them to programmes.",
   "track": "data-science",
   "level": 400,
   "badge": {
@@ -67,8 +67,8 @@
     }
   ],
   "case_study": {
-    "name": "Al-Rawdah Municipal Services Authority",
-    "summary": "Al-Rawdah Municipal Services Authority is a fictional municipal authority with 24 permit offices and three programmes: Sayigh, a drafting assistant rolled out in phases with five volunteer offices first; Mujib, a citizen service chatbot tested with a randomised text-message encouragement; and Manhal, a data-sharing platform still to be rolled out. Participants work as its head of programme evaluation on a synthetic 52-week panel of 24 offices and three applicant groups, generated with a fixed seed, with planted selection into adoption, a fading effect, spillover to neighbouring offices and harm to one applicant group, so every estimate can be checked against the truth."
+    "name": "A municipal services authority",
+    "summary": "The case organisation is a fictional municipal services authority (هيئة للخدمات البلدية) with 24 permit offices and three programmes: a permit-decision drafting assistant rolled out in phases with five volunteer offices first; a citizen service chatbot tested with a randomised text-message encouragement; and a data-sharing platform still to be rolled out. Participants work as its head of programme evaluation on a synthetic 52-week panel of 24 offices and three applicant groups, generated with a fixed seed, with planted selection into adoption, a fading effect, spillover to neighbouring offices and harm to one applicant group, so every estimate can be checked against the truth."
   },
   "format": "intensive",
   "format_note": "Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task",
@@ -122,7 +122,7 @@
                 "minutes": 5
               }
             ],
-            "stretch": "A logic model for Mujib from its charter paragraph"
+            "stretch": "A logic model for the citizen service chatbot from its charter paragraph"
           }
         },
         {
@@ -264,9 +264,9 @@
           ],
           "lab": {
             "id": "2.1",
-            "title": "A design the Manhal rollout can run",
+            "title": "A design the data-sharing platform rollout can run",
             "minutes": 25,
-            "summary": "Choose the randomisation unit for Manhal, apply the design effect to eight weeks of applications, and compare what a year-long parallel trial and a half-year waitlist can detect.",
+            "summary": "Choose the randomisation unit for the data-sharing platform, apply the design effect to eight weeks of applications, and compare what a year-long parallel trial and a half-year waitlist can detect.",
             "href": "D2_1_design_effect.ipynb",
             "steps": [
               {
@@ -304,7 +304,7 @@
             "id": "2.2",
             "title": "Power of a six-step stepped wedge",
             "minutes": 25,
-            "summary": "Simulate the power of a six-step stepped-wedge plan across 24 offices for Manhal, and compare it with a parallel trial of 12 offices against 12.",
+            "summary": "Simulate the power of a six-step stepped-wedge plan across 24 offices for the data-sharing platform, and compare it with a parallel trial of 12 offices against 12.",
             "href": "D2_2_stepped_wedge.ipynb",
             "steps": [
               {
@@ -340,7 +340,7 @@
           ],
           "lab": {
             "id": "2.3",
-            "title": "Mujib's effect among compliers",
+            "title": "The chatbot's effect among compliers",
             "minutes": 25,
             "summary": "Estimate the chatbot's effect among compliers from a randomised encouragement of 20,000 applicants, and compare it with users against non-users.",
             "href": "D2_3_encouragement.ipynb",
@@ -382,7 +382,7 @@
           ],
           "lab": {
             "id": "2.4",
-            "title": "The measurement plan for Manhal",
+            "title": "The measurement plan for the data-sharing platform",
             "minutes": 25,
             "summary": "Write the primary outcome, analysis, stopping rule, the result that would change the decision and the notice to measured staff, then fingerprint the plan.",
             "href": "D2_4_measurement_plan.ipynb",
@@ -408,7 +408,7 @@
                 "minutes": 3
               }
             ],
-            "stretch": "A plan for Mujib's next encouragement wave"
+            "stretch": "A plan for the chatbot's next encouragement wave"
           }
         }
       ]
@@ -434,7 +434,7 @@
             "id": "3.1",
             "title": "How the naive comparison overstates",
             "minutes": 25,
-            "summary": "Show how comparing adopters with non-adopters, and pilot offices before and after, overstates Sayigh's effect against the known truth.",
+            "summary": "Show how comparing adopters with non-adopters, and pilot offices before and after, overstates the drafting assistant's effect against the known truth.",
             "href": "D3_1_selection.ipynb",
             "steps": [
               {
@@ -470,9 +470,9 @@
           ],
           "lab": {
             "id": "3.2",
-            "title": "Sayigh's phased rollout, read for the committee",
+            "title": "The drafting assistant's phased rollout, read for the committee",
             "minutes": 25,
-            "summary": "Apply DS-303's staggered estimator to Sayigh's four waves: audit one wave by hand, aggregate by wave size with a bootstrap interval, read the event study, and write the result in three sentences.",
+            "summary": "Apply DS-303's staggered estimator to the drafting assistant's four waves: audit one wave by hand, aggregate by wave size with a bootstrap interval, read the event study, and write the result in three sentences.",
             "href": "D3_2_staggered_rollout.ipynb",
             "steps": [
               {

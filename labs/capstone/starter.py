@@ -4,7 +4,7 @@
 # ///
 """Release the capstone data for one programme, but only after the measurement plan is fixed.
 
-    uv run python capstone/starter.py --programme sayigh --seed 1234 --plan ../my-capstone/plan.md --out ../my-capstone/data
+    uv run python capstone/starter.py --programme drafting --seed 1234 --plan ../my-capstone/plan.md --out ../my-capstone/data
 
 Run from labs/. The trainer gives each participant a seed. The script refuses to write any data until
 it finds a plan file with the required sections; it then prints the plan's SHA-256 fingerprint and
@@ -12,11 +12,11 @@ writes it, with the date and the seed, to RELEASE.md next to the data. Commit pl
 the fingerprint and the commit date show the plan came first.
 
 Programmes:
-  sayigh  a new phased rollout of the drafting assistant to 24 offices (same structure as the labs,
-          different offices and effect sizes)
-  mujib   a new SMS encouragement trial of the chatbot
-  manhal  the data-sharing platform, rolled out as a randomised stepped wedge in six steps; one year
-          of days to decision for applications that need other agencies' records
+  drafting  a new phased rollout of the drafting assistant to 24 offices (same structure as the labs,
+            different offices and effect sizes)
+  chatbot   a new SMS encouragement trial of the chatbot
+  platform  the data-sharing platform, rolled out as a randomised stepped wedge in six steps; one year
+            of days to decision for applications that need other agencies' records
 
 Trainers: add --truth to print the planted effects for a seed instead of releasing data.
 Everything is synthetic.
@@ -56,11 +56,11 @@ def check_plan(path: Path) -> str:
 
 def params(programme: str, seed: int) -> dict:
     r = np.random.default_rng(seed + 7)
-    if programme == "sayigh":
+    if programme == "drafting":
         return {"effect_scale": round(float(r.uniform(0.6, 1.2)), 3),
                 "rework_individual": round(float(r.choice([0.0, 0.02, 0.03])), 3),
                 "spill": round(float(r.uniform(-1.5, 0.0)), 2)}
-    if programme == "mujib":
+    if programme == "chatbot":
         return {"complier_share": round(float(r.uniform(0.15, 0.3)), 3),
                 "always_share": round(float(r.uniform(0.04, 0.1)), 3),
                 "effect": round(float(r.uniform(-0.1, -0.02)), 3)}
@@ -68,7 +68,7 @@ def params(programme: str, seed: int) -> dict:
             "drift_per_week": round(float(r.uniform(-0.04, 0.0)), 3)}
 
 
-def sayigh(seed: int, p: dict, out: Path):
+def drafting(seed: int, p: dict, out: Path):
     G.SIZE_MULT = {k: v * p["effect_scale"] for k, v in {"small": 1.25, "medium": 1.0, "large": 0.85}.items()}
     G.GROUP_REWORK_EFFECT = {"individual": p["rework_individual"], "business": -0.012, "developer": -0.010}
     G.SPILL = p["spill"]
@@ -79,7 +79,7 @@ def sayigh(seed: int, p: dict, out: Path):
     return {"offices.csv": off, "panel.csv": pan, "activity.csv": act}
 
 
-def mujib(seed: int, p: dict, out: Path, n: int = 20_000):
+def chatbot(seed: int, p: dict, out: Path, n: int = 20_000):
     rng = np.random.default_rng(seed)
     z = rng.permutation(np.repeat([0, 1], n // 2))
     never = 1 - p["complier_share"] - p["always_share"]
@@ -90,15 +90,15 @@ def mujib(seed: int, p: dict, out: Path, n: int = 20_000):
     calls = rng.poisson(np.select([kind == "always"], [0.5], 1.1) - 0.35 * d)
     grp = rng.choice(G.GROUPS, n, p=[0.55, 0.30, 0.15])
     trial = pd.DataFrame({"applicant": np.arange(600001, 600001 + n), "group": grp, "encouraged": z,
-                          "used_mujib": d, "incomplete": y.astype(int), "calls": calls})
-    return {"mujib_trial.csv": trial}
+                          "used_chatbot": d, "incomplete": y.astype(int), "calls": calls})
+    return {"chatbot_trial.csv": trial}
 
 
-def manhal(seed: int, p: dict, out: Path):
+def platform(seed: int, p: dict, out: Path):
     rng = np.random.default_rng(seed)
     off = G.offices(rng)[["office", "region", "size", "officers"]]
     steps = np.repeat([9, 17, 25, 33, 41, 49], 4)          # six steps of four offices, order drawn at random
-    off = off.assign(manhal_week=rng.permutation(steps))
+    off = off.assign(platform_week=rng.permutation(steps))
     rows = []
     for _, o in off.iterrows():
         u = rng.normal(0, p["office_sd"])
@@ -106,17 +106,17 @@ def manhal(seed: int, p: dict, out: Path):
             n = int(rng.poisson(o.officers * 2.0))
             if n == 0:
                 continue
-            on = w >= o.manhal_week
+            on = w >= o.platform_week
             mu = 14 + u + p["drift_per_week"] * (w - 1) + (p["effect_days"] if on else 0.0)
             days = np.maximum(1.0, mu + rng.normal(0, p["residual_sd"], n))
             rows.append((o.office, w, n, round(float(days.mean()), 2)))
     pan = pd.DataFrame(rows, columns=["office", "week", "applications", "mean_days_to_decision"])
-    return {"manhal_offices.csv": off, "manhal_panel.csv": pan}
+    return {"platform_offices.csv": off, "platform_panel.csv": pan}
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--programme", required=True, choices=["sayigh", "mujib", "manhal"])
+    ap.add_argument("--programme", required=True, choices=["drafting", "chatbot", "platform"])
     ap.add_argument("--seed", required=True, type=int, help="the seed your trainer gave you")
     ap.add_argument("--plan", type=Path, help="your measurement plan (Markdown)")
     ap.add_argument("--out", type=Path, help="folder for the data")
@@ -132,7 +132,7 @@ def main():
     text = check_plan(a.plan)
     fp = hashlib.sha256(text.encode("utf-8")).hexdigest()
     a.out.mkdir(parents=True, exist_ok=True)
-    files = {"sayigh": sayigh, "mujib": mujib, "manhal": manhal}[a.programme](a.seed, p, a.out)
+    files = {"drafting": drafting, "chatbot": chatbot, "platform": platform}[a.programme](a.seed, p, a.out)
     for name, df in files.items():
         df.loc[:, [c for c in df.columns if not c.startswith("_")]].to_csv(a.out / name, index=False, lineterminator="\n")
     release = (f"# Data release\n\nProgramme: {a.programme}\nSeed: {a.seed}\nReleased: {dt.date.today().isoformat()}\n"

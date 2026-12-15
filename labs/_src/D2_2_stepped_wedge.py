@@ -7,7 +7,7 @@
 #
 # Day 2 · Session 2 (Stepped-wedge rollouts) · 25 min.
 #
-# Every office must have Manhal within a year, so a trial that keeps half the offices waiting is not
+# Every office must have the data-sharing platform within a year, so a trial that keeps half the offices waiting is not
 # allowed. A stepped wedge randomises the **order**: after four baseline weeks, four offices switch
 # on every eight weeks, until all 24 have it. You lay out the schedule, simulate one trial and
 # estimate its effect, then simulate many to find the power, and compare it with a parallel trial of
@@ -15,7 +15,7 @@
 #
 # **AI policy: AI-tutor.**
 #
-# **Reference state.** The office-level and application-level noise measured before Manhal (Lab
+# **Reference state.** The office-level and application-level noise measured before the data-sharing platform (Lab
 # 2.1's numbers are supplied below), 24 offices, 52 weeks. Nothing from another lab is needed.
 #
 # **Tasks**
@@ -37,20 +37,20 @@ if IN_COLAB:
     os.chdir("/content/ds-406/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("rawdah.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("municipal.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import numpy as np
 import pandas as pd
 from scipy import stats
-import rawdah as U
+import municipal as U
 
 plt = U.style()
 OFFICES, WEEKS = 24, 52
 SD_OFFICE, SD_APP = 2.3, 6.2           # days: between offices, between applications (Lab 2.1)
 SD_WEEK = 1.5                          # days: an office's week-to-week swings in backlog, from the case system
-APPS = (U.offices().officers.to_numpy() * 2.0)   # Manhal-relevant applications per office per week
+APPS = (U.offices().officers.to_numpy() * 2.0)   # applications that need other agencies' records, per office per week
 EFFECT = -0.7                          # days: the smallest effect worth acting on, agreed with the owner
 print(f"{APPS.sum():.0f} applications a week; office means have noise {SD_APP / np.sqrt(APPS.mean()):.2f} days a week")
 
@@ -58,7 +58,7 @@ print(f"{APPS.sum():.0f} applications a week; office means have noise {SD_APP / 
 # ## 1 · The schedule (5')
 #
 # ✏️ **Exercise** · Write `schedule(rng)`: a 24 x 52 array of 0 and 1, one row per office (in the
-# order of `U.offices()`), 1 from the week the office has Manhal. Weeks 1 to 4 are baseline for
+# order of `U.offices()`), 1 from the week the office has the data-sharing platform. Weeks 1 to 4 are baseline for
 # everyone; steps start in weeks 5, 13, 21, 29, 37 and 45; four offices per step, the order drawn
 # at random with `rng.permutation`.
 
@@ -177,7 +177,7 @@ U.check(P_SW > 0.8 and P_NULL < 0.1, "the six-step plan has the power, and the t
 # %% [markdown]
 # ## 4 · Against a parallel trial (5')
 #
-# ✏️ **Exercise** · Write `parallel(rng)`: 12 offices chosen at random get Manhal from week 5, the
+# ✏️ **Exercise** · Write `parallel(rng)`: 12 offices chosen at random get the data-sharing platform from week 5, the
 # other 12 never do within the year. Compute its power for the same effect.
 
 # %%

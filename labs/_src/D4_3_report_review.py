@@ -7,13 +7,13 @@
 #
 # Day 4 · Session 3 (Reviewing an impact report) · 25 min.
 #
-# Nasaq Analytics recommends scaling Sayigh "immediately". The deputy chief executive asks you one question: does the
+# An analytics vendor recommends scaling the permit-decision drafting assistant "immediately". The deputy chief executive asks you one question: does the
 # report support that? You mark each claim against a catalogue of flaws, grade it, re-run two claims
 # from the data, and write the half-page memo the committee will read.
 #
 # **AI policy: AI-tutor.** It may explain a flaw; the grades and the memo are yours.
 #
-# **Reference state.** `data/nasaq_report.md`, `data/panel.csv`, `data/ratings.csv`; reference copies
+# **Reference state.** `data/vendor_report.md`, `data/panel.csv`, `data/ratings.csv`; reference copies
 # of Lab 3.1 and Lab 4.1 results.
 #
 # **Tasks**
@@ -35,16 +35,16 @@ if IN_COLAB:
     os.chdir("/content/ds-406/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("rawdah.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("municipal.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import numpy as np
 import pandas as pd
-import rawdah as U
+import municipal as U
 
 ow = U.office_week()
-REPORT = U.text("nasaq_report.md")
+REPORT = U.text("vendor_report.md")
 print(REPORT)
 
 # %% [markdown]
@@ -109,8 +109,8 @@ def grade() -> dict:
         "R2": ("unsupported", "self-reported; the logs show less than half the reported saving"),
         "R3": ("unsupported", "drafts are activity, not impact; they rise whatever happens to decisions"),
         "R4": ("partly", "blind raters see a smaller gain, 0.5 points on 40 cases, at the edge of chance"),
-        "R5": ("unsupported", "satisfaction of volunteers is not an outcome for citizens or the Authority"),
-        "R6": ("unsupported", "the pilot offices were 13 minutes faster before Sayigh"),
+        "R5": ("unsupported", "satisfaction of volunteers is not an outcome for citizens or the authority"),
+        "R6": ("unsupported", "the pilot offices were 13 minutes faster before the drafting assistant"),
         "R7": ("unsupported", "scales a biased 18% with no costs; the value case is near break-even"),
     }
     # END SOLUTION
@@ -131,8 +131,8 @@ U.check(sum(g == "supported" for g, _ in GRADES.values()) == 0, "no claim is sup
 # ✏️ **Exercise** · Re-run R1 and R4 from the data.
 #
 # - R1: the pilot offices' change from weeks 1 to 9 to weeks 12 to 17, minus the change of offices
-#   without Sayigh in those weeks, as minutes and as a share of the pilot's minutes in weeks 1 to 9.
-# - R4: the gap in mean rubric score, Sayigh minus hand-written, on the **blind** ratings (the mean of
+#   without the drafting assistant in those weeks, as minutes and as a share of the pilot's minutes in weeks 1 to 9.
+# - R4: the gap in mean rubric score, assistant-drafted minus hand-written, on the **blind** ratings (the mean of
 #   rater A and rater B), and on the manager's.
 
 # %%
@@ -145,7 +145,7 @@ def rerun() -> dict:
     ctrl, _ = change(ow[ow.adopt > 17])
     r = U.ratings()
     blind = (r.rater_a + r.rater_b) / 2
-    s = r.drafted_with_sayigh == 1
+    s = r.drafted_with_assistant == 1
     return {"R1_minutes": float(pilot - ctrl), "R1_pct": float(100 * (pilot - ctrl) / base),
             "R1_vendor_pct": float(100 * pilot / base),
             "R4_blind": float(blind[s].mean() - blind[~s].mean()),
@@ -182,16 +182,16 @@ P_BE = U.reference("d4_1_p_be")
 def memo() -> str:
     # BEGIN SOLUTION
     return (
-        "To: deputy chief executive. From: head of programme evaluation. Subject: Nasaq's impact report on Sayigh.\n\n"
-        "The report does not support scaling Sayigh immediately. None of its seven claims holds as stated.\n\n"
+        "To: deputy chief executive. From: head of programme evaluation. Subject: The vendor's impact report on the drafting assistant.\n\n"
+        "The report does not support scaling the drafting assistant immediately. None of its seven claims holds as stated.\n\n"
         f"Re-run from our data, the pilot's 18% faster decisions (R1) become {abs(RERUN['R1_pct']):.0f}% once the change "
-        "in offices without Sayigh is removed, and that is in the pilot's first weeks, its best. Across all offices "
+        "in offices without the drafting assistant is removed, and that is in the pilot's first weeks, its best. Across all offices "
         "over the year, our estimate is about 10%. The quality gain (R4) falls from 0.8 points with managers who knew "
-        f"which letters Sayigh drafted to {RERUN['R4_blind']:.1f} with blind raters, on 40 cases.\n\n"
+        f"which letters the drafting assistant drafted to {RERUN['R4_blind']:.1f} with blind raters, on 40 cases.\n\n"
         "The report cannot show impact from drafts, survey savings or satisfaction (R2, R3, R5), compares offices "
-        "that were faster before Sayigh (R6) and scales a biased number without costs (R7). Our value case gives "
-        f"Sayigh a {P_BE[0]:.0%} chance of paying back next year, and individual applicants see more returns.\n\n"
-        "Recommendation: keep Sayigh in the 21 offices, fix the individual-applicant templates, and decide on the "
+        "that were faster before the drafting assistant (R6) and scales a biased number without costs (R7). Our value case gives "
+        f"The drafting assistant a {P_BE[0]:.0%} chance of paying back next year, and individual applicants see more returns.\n\n"
+        "Recommendation: keep the drafting assistant in the 21 offices, fix the individual-applicant templates, and decide on the "
         "last three offices at the quarterly review against the use and returns targets in our brief."
     )
     # END SOLUTION
@@ -221,7 +221,7 @@ U.check(n_words <= 200, "the memo fits in 200 words")
 #    once drift is removed; R6 compares offices that already differed by more than the effect.
 #    </details>
 # 2. Why does the manager's rating gap not count? <details><summary>Answer</summary>The manager knew
-#    which letters Sayigh drafted; expectation enters the score.</details>
+#    which letters the drafting assistant drafted; expectation enters the score.</details>
 # 3. What should a memo on a report lead with? <details><summary>Answer</summary>The answer to the
 #    question asked: does it support the decision, in one sentence.</details>
 #

@@ -7,7 +7,7 @@
 #
 # Day 1 · Session 2 (Outcomes that matter) · 25 min.
 #
-# The vendor's dashboard for Sayigh shows five activity counts. None of them can say whether a
+# The vendor's dashboard for the permit-decision drafting assistant shows five activity counts. None of them can say whether a
 # citizen got a correct decision sooner. You replace them with measures of speed, quality and value
 # computed from the case management data, including rework and its cost, and write the measure table
 # with a source and an owner for each.
@@ -38,13 +38,13 @@ if IN_COLAB:
     os.chdir("/content/ds-406/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("rawdah.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("municipal.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import numpy as np
 import pandas as pd
-import rawdah as U
+import municipal as U
 
 act = U.activity()
 pan = U.panel()
@@ -55,7 +55,7 @@ print(pan.head(3).to_string())
 # %% [markdown]
 # ## 1 · The dashboard (4')
 #
-# ✏️ **Exercise** · Write `dashboard(act)`: for the whole Authority, the totals of the five counts
+# ✏️ **Exercise** · Write `dashboard(act)`: for the whole authority (the case organisation), the totals of the five counts
 # (`drafts_generated`, `logins`, `templates_used`, `chat_prompts`, `training_hours`) in weeks 1 to 26
 # and weeks 27 to 52. Return a DataFrame with one row per count and the two halves as columns.
 
@@ -84,7 +84,7 @@ U.check(int(DASH.loc["drafts_generated"].iloc[1]) > int(DASH.loc["drafts_generat
 #
 # ## 2 · Speed (6')
 #
-# Two speeds matter, to two different people: officer minutes per decision (the Authority's cost)
+# Two speeds matter, to two different people: officer minutes per decision (the authority's cost)
 # and days from application to decision (the citizen's wait). Both must be averaged **per decision**,
 # not per row: a row of the panel is an office, a week and an applicant group.
 #
@@ -112,24 +112,24 @@ print(f"week 1, decision-weighted {SPEED.iloc[0, 0]:.2f} against unweighted {unw
 U.check(SPEED.iloc[-4:, 0].mean() < SPEED.iloc[:4, 0].mean(), "minutes per decision lower at the end of the year than at the start")
 
 # %% [markdown]
-# 🔍 **Look at** the drop from start to end. Is it Sayigh? Every office also gets a little faster
+# 🔍 **Look at** the drop from start to end. Is it the drafting assistant? Every office also gets a little faster
 # each week, and the summer season slows everyone. Day 3 separates these.
 #
 # ## 3 · Quality: returns for correction (5')
 #
-# A decision returned for correction within 30 days is the cheapest quality measure the Authority
+# A decision returned for correction within 30 days is the cheapest quality measure the authority
 # already logs. Measure it as a rate per decision, by applicant group.
 #
 # ✏️ **Exercise** · Write `returns(pan)`: the return rate (`rework / decisions`) by applicant group,
-# for office-weeks with and without Sayigh (`week >= adopt_week`). Return a DataFrame with groups as
+# for office-weeks with and without the drafting assistant (`week >= adopt_week`). Return a DataFrame with groups as
 # rows and two columns, `without` and `with`.
 
 # %%
 def returns(pan: pd.DataFrame) -> pd.DataFrame:
     # BEGIN SOLUTION
     d = pan.merge(off[["office", "adopt_week"]], on="office")
-    d["sayigh"] = np.where(d.week >= d.adopt_week.astype(float).fillna(1e9), "with", "without")
-    g = d.groupby(["group", "sayigh"])[["rework", "decisions"]].sum()
+    d["assistant"] = np.where(d.week >= d.adopt_week.astype(float).fillna(1e9), "with", "without")
+    g = d.groupby(["group", "assistant"])[["rework", "decisions"]].sum()
     return (g.rework / g.decisions).unstack()[["without", "with"]]
     # END SOLUTION
 
@@ -141,10 +141,10 @@ except NotImplementedError:
     RET = U.reference("d1_2_returns")
 U.keep("d1_2_returns", RET)
 print((100 * RET).round(2).to_string())
-U.check(RET.loc["individual", "with"] > RET.loc["individual", "without"], "returns for individual applicants are higher with Sayigh")
+U.check(RET.loc["individual", "with"] > RET.loc["individual", "without"], "returns for individual applicants are higher with the drafting assistant")
 
 # %% [markdown]
-# A raw comparison, not an effect yet: offices with Sayigh differ from offices without it (Day 3).
+# A raw comparison, not an effect yet: offices with the drafting assistant differ from offices without it (Day 3).
 # But it is the first sign that one group may lose.
 #
 # ## 4 · Value: the cost of rework (5')
@@ -198,7 +198,7 @@ def measures() -> pd.DataFrame:
         ("cost per 100 decisions", "value", "C5", "100 x (minutes x SAR 2.6 + return rate x SAR 180)",
          "case management system and finance", "finance directorate"),
         ("weekly active officers", "activity", "C4", "officers with at least one draft in the week / officers",
-         "Sayigh logs", "Nasaq Analytics, reported to the chief data office"),
+         "Drafting-assistant logs", "The vendor, reported to the chief data office"),
     ]
     return pd.DataFrame(rows, columns=["measure", "kind", "claim", "definition", "source", "owner"])
     # END SOLUTION
@@ -220,7 +220,7 @@ U.save("measure_table.csv", MEASURES.to_csv(index=False))
 # %% [markdown]
 # ## ✱ Stretch · Busy and worse
 #
-# Find the office whose drafts rose most from its first four weeks with Sayigh to weeks 9 to 12, and
+# Find the office whose drafts rose most from its first four weeks with the drafting assistant to weeks 9 to 12, and
 # check its return rate for individual applicants over the same weeks.
 
 # %% [markdown]
@@ -230,7 +230,7 @@ U.save("measure_table.csv", MEASURES.to_csv(index=False))
 #    is an office, a week and a group; a small office's row would count as much as a large one's.
 #    </details>
 # 2. Drafts doubled. What does that tell the committee? <details><summary>Answer</summary>That more
-#    officers used Sayigh. Nothing about time, quality or cost.</details>
+#    officers used the drafting assistant. Nothing about time, quality or cost.</details>
 # 3. Why name an owner for each measure? <details><summary>Answer</summary>Someone must keep the
 #    definition stable and answer for the number; a measure without an owner drifts.</details>
 #

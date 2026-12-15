@@ -3,7 +3,7 @@
  "strata": [
   "office",
   "applicant group",
-  "drafted with Sayigh or by hand"
+  "drafted with the drafting assistant or by hand"
  ],
  "rubric": {
   "1": "wrong decision or missing legal basis",
@@ -15,7 +15,7 @@
  "blinding": [
   "office name and code",
   "officer name",
-  "Sayigh template footer and draft identifiers",
+  "Drafting-assistant template footer and draft identifiers",
   "document metadata",
   "letter formatting normalised to one style"
  ],

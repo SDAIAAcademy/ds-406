@@ -9,14 +9,14 @@
 #
 # Returns for correction catch only the errors someone noticed. To measure the quality of a decision
 # letter, two trained raters score a sample of decisions on a four-point rubric without knowing which
-# were drafted with Sayigh. You write the plan, compute how far the two raters agree on 40 rated
+# were drafted with the permit-decision drafting assistant. You write the plan, compute how far the two raters agree on 40 rated
 # cases, and see what the manager's unblinded ratings, quoted by the vendor, would have told you.
 #
 # **AI policy: AI-tutor.**
 #
 # **Reference state.** `data/ratings.csv`: 40 decisions, `rater_a` and `rater_b` (blind, 1 to 4),
 # `manager_unblinded` (the same decisions, rated by a manager who knew how each was drafted) and
-# `drafted_with_sayigh`, which the raters never saw. Nothing from another lab.
+# `drafted_with_assistant`, which the raters never saw. Nothing from another lab.
 #
 # **Tasks**
 # - [ ] 1 · The plan: sample, rubric, blinding (6')
@@ -37,14 +37,14 @@ if IN_COLAB:
     os.chdir("/content/ds-406/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("rawdah.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("municipal.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import numpy as np
 import pandas as pd
 from statsmodels.stats.inter_rater import cohens_kappa
-import rawdah as U
+import municipal as U
 
 R = U.ratings()
 print(R.head(6).to_string(index=False))
@@ -64,11 +64,11 @@ def plan() -> dict:
     # BEGIN SOLUTION
     return {
         "sample": "120 decisions a quarter, drawn at random from signed decisions by the quality unit",
-        "strata": ["office", "applicant group", "drafted with Sayigh or by hand"],
+        "strata": ["office", "applicant group", "drafted with the drafting assistant or by hand"],
         "rubric": {1: "wrong decision or missing legal basis", 2: "right decision, reasons incomplete",
                    3: "right decision, complete reasons, minor wording issues", 4: "right, complete and clear to the applicant"},
         "raters": "two trained officers from other offices, never rating their own office",
-        "blinding": ["office name and code", "officer name", "Sayigh template footer and draft identifiers",
+        "blinding": ["office name and code", "officer name", "Drafting-assistant template footer and draft identifiers",
                      "document metadata", "letter formatting normalised to one style"],
         "agreement": "quadratic-weighted kappa on every batch; below 0.6 triggers a calibration session",
         "adjudication": "a third rater scores every case where the two differ by two points or more",
@@ -85,7 +85,7 @@ U.keep("d1_3_plan", PLAN)
 for k, v in PLAN.items():
     print(f"{k:>12}: {v}")
 U.check({"sample", "strata", "rubric", "raters", "blinding", "agreement", "adjudication"} <= set(PLAN), "every part of the plan")
-U.check(any("sayigh" in s.lower() or "template" in s.lower() for s in PLAN["blinding"]), "the plan removes what reveals Sayigh")
+U.check(any("assistant" in s.lower() or "template" in s.lower() for s in PLAN["blinding"]), "the plan removes what reveals the drafting assistant")
 
 # %% [markdown]
 # ## 2 · Agreement on 40 cases (7')
@@ -156,17 +156,17 @@ U.check(shift > 0.2, "rater B is lenient")
 #
 # ## 4 · Blind against unblinded (6')
 #
-# The vendor quotes the manager's ratings: Sayigh letters scored higher. The manager knew which
-# letters were drafted with Sayigh.
+# The vendor quotes the manager's ratings: assistant-drafted letters scored higher. The manager knew which
+# letters were drafted with the drafting assistant.
 #
-# ✏️ **Exercise** · Write `quality_gap(R, col)`: the mean score of Sayigh-drafted letters minus the
+# ✏️ **Exercise** · Write `quality_gap(R, col)`: the mean score of assistant-drafted letters minus the
 # mean of hand-written ones, for one rating column. Then compute it for the blind average
 # `(rater_a + rater_b) / 2` and for `manager_unblinded`.
 
 # %%
 def quality_gap(R: pd.DataFrame, col: str) -> float:
     # BEGIN SOLUTION
-    return float(R.loc[R.drafted_with_sayigh == 1, col].mean() - R.loc[R.drafted_with_sayigh == 0, col].mean())
+    return float(R.loc[R.drafted_with_assistant == 1, col].mean() - R.loc[R.drafted_with_assistant == 0, col].mean())
     # END SOLUTION
 
 
@@ -178,14 +178,14 @@ except NotImplementedError:
     GAPS = U.reference("d1_3_gaps")
 U.keep("d1_3_gaps", GAPS)
 rng = np.random.default_rng(13)
-flag, blind = R.drafted_with_sayigh.to_numpy(), R.blind.to_numpy()
+flag, blind = R.drafted_with_assistant.to_numpy(), R.blind.to_numpy()
 perm = []
 for _ in range(U.pick(4000, 1000)):
     f = rng.permutation(flag)
     perm.append(blind[f == 1].mean() - blind[f == 0].mean())
 p_blind = float(np.mean(np.abs(perm) >= abs(GAPS["blind"])))
-print(f"Sayigh minus hand-written: blind {GAPS['blind']:+.2f} points (permutation p = {p_blind:.2f}); manager {GAPS['manager_unblinded']:+.2f}")
-U.check(GAPS["manager_unblinded"] > GAPS["blind"] + 0.2, "the unblinded rating flatters Sayigh")
+print(f"Assistant-drafted minus hand-written: blind {GAPS['blind']:+.2f} points (permutation p = {p_blind:.2f}); manager {GAPS['manager_unblinded']:+.2f}")
+U.check(GAPS["manager_unblinded"] > GAPS["blind"] + 0.2, "the unblinded rating flatters the drafting assistant")
 
 # %% [markdown]
 # Forty cases is a small sample: the blind gap is at the edge of what chance produces, and a

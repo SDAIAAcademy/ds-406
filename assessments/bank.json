@@ -5,7 +5,7 @@
     {
       "id": "q-d1-estimand-horizon",
       "type": "single",
-      "prompt": "The director of permit offices wants Sayigh's claim C1 written as an estimand. Her draft reads: officer minutes per decision, with Sayigh against without, mean difference. Which part is still missing and matters most for Sayigh?",
+      "prompt": "The director of permit offices wants the drafting assistant's claim C1 written as an estimand. Her draft reads: officer minutes per decision, with the drafting assistant against without, mean difference. Which part is still missing and matters most for the drafting assistant?",
       "options": [
         "The statistical test to be used",
         "The horizon: which weeks after adoption the difference covers",
@@ -34,10 +34,10 @@
     {
       "id": "q-d1-output-outcome",
       "type": "single",
-      "prompt": "Mujib's dashboard shows 48,000 chatbot conversations in a quarter. The citizen channels manager wants to report it as the programme's main result. In a logic model, what is it?",
+      "prompt": "The chatbot's dashboard shows 48,000 conversations in a quarter. The citizen channels manager wants to report it as the programme's main result. In a logic model, what is it?",
       "options": [
         "An outcome: applicants were helped",
-        "Impact: the Authority serves citizens better",
+        "Impact: the authority serves citizens better",
         "An output: what the programme produced",
         "An input: the resources the chatbot used"
       ],
@@ -47,7 +47,7 @@
       "explanation": "A count of conversations is produced by the programme and visible only in its logs; it says nothing about incomplete applications or calls.",
       "misconceptions": [
         "Takes use as proof that something changed for applicants",
-        "Jumps from a count of use to the Authority's purpose",
+        "Jumps from a count of use to the authority's purpose",
         "",
         "Mixes up what was spent with what was done"
       ],
@@ -121,10 +121,10 @@
     {
       "id": "q-d1-unblinded",
       "type": "single",
-      "prompt": "A manager rates 40 letters and finds Sayigh's letters 0.8 points better; she knew which letters Sayigh drafted. Two blind raters find 0.5 points on the same letters. What should the report say about quality?",
+      "prompt": "A manager rates 40 letters and finds the drafting assistant's letters 0.8 points better; she knew which letters the drafting assistant drafted. Two blind raters find 0.5 points on the same letters. What should the report say about quality?",
       "options": [
-        "Sayigh improves quality by 0.8 points",
-        "Sayigh improves quality by the average, 0.65 points",
+        "The drafting assistant improves quality by 0.8 points",
+        "The drafting assistant improves quality by the average, 0.65 points",
         "Quality cannot be judged from ratings at all",
         "Use the blind ratings; the manager's ratings may carry her expectation"
       ],
@@ -150,7 +150,7 @@
     {
       "id": "q-d1-survey-vs-logs",
       "type": "single",
-      "prompt": "Officers in the volunteer offices report saving 20 minutes per decision; the logs, compared with offices not yet using Sayigh, show about 8. Which statement is right?",
+      "prompt": "Officers in the volunteer offices report saving 20 minutes per decision; the logs, compared with offices not yet using the drafting assistant, show about 8. Which statement is right?",
       "options": [
         "The survey is right: officers know their own work best",
         "The logs measure time; the survey measures how officers experience the tool",
@@ -748,7 +748,7 @@
     {
       "id": "q-d1-x-records-pulled",
       "type": "single",
-      "prompt": "Manhal's first quarterly report counts 46,300 land and civil defence records pulled through the platform. At which level of Manhal's logic model does this count belong?",
+      "prompt": "The data-sharing platform's first quarterly report counts 46,300 land and civil defence records pulled through the platform. At which level of the data-sharing platform's logic model does this count belong?",
       "options": [
         "An input, because the records are resources that officers need in order to reach their decisions",
         "An activity, because pulling records is the daily work that officers now do on the platform",
@@ -764,7 +764,7 @@
         "",
         "Reads a count of use as a change that people outside the programme could observe"
       ],
-      "explanation": "Pulling records is the activity; the number of records pulled is what that activity produced, and only Manhal's own logs can count it, so it is an output. An outcome would be visible without the tool's logs, such as days to decision on files that need these records.",
+      "explanation": "Pulling records is the activity; the number of records pulled is what that activity produced, and only the data-sharing platform's own logs can count it, so it is an output. An outcome would be visible without the tool's logs, such as days to decision on files that need these records.",
       "lo": [
         "LO1"
       ],
@@ -779,7 +779,7 @@
     {
       "id": "q-d1-x-rework-price",
       "type": "single",
-      "prompt": "Prices from the measure table, and one office's figures for Sayigh.\nOfficer time: SAR 2.4 a minute.\nReturn for correction within 30 days: SAR 210 each.\nBefore Sayigh: 60 minutes per decision; 8% of decisions returned.\nAfter Sayigh: 52 minutes per decision; 14% of decisions returned.\nThe office's report says that Sayigh made it 8 minutes faster per decision.\nBy how much did the office's cost per 100 decisions change?",
+      "prompt": "Prices from the measure table, and one office's figures for the drafting assistant.\nOfficer time: SAR 2.4 a minute.\nReturn for correction within 30 days: SAR 210 each.\nBefore the drafting assistant: 60 minutes per decision; 8% of decisions returned.\nAfter the drafting assistant: 52 minutes per decision; 14% of decisions returned.\nThe office's report says that the drafting assistant made it 8 minutes faster per decision.\nBy how much did the office's cost per 100 decisions change?",
       "options": [
         "SAR -1,920, the 8 minutes saved priced at SAR 2.4 a minute over 100 decisions",
         "SAR -660, the minutes saved less the cost of 6 extra returns per 100 decisions",
@@ -792,7 +792,7 @@
       "misconceptions": [
         "Counts only the speed gain and leaves the cost of rework out of the value",
         "",
-        "Prices every return after Sayigh as new, forgetting the 8% that were returned before",
+        "Prices every return after the drafting assistant as new, forgetting the 8% that were returned before",
         "Counts only the extra rework and forgets that officer time was also saved"
       ],
       "explanation": "Before: 100 × (60 × 2.4 + 0.08 × 210) = 14,400 + 1,680 = SAR 16,080. After: 100 × (52 × 2.4 + 0.14 × 210) = 12,480 + 2,940 = SAR 15,420. Change: 15,420 - 16,080 = SAR -660. The 8 minutes are worth SAR 1,920, but 6 extra returns per 100 decisions cost SAR 1,260, so rework eats most of the speed gain.",
@@ -841,7 +841,7 @@
     {
       "id": "q-d1-x-survey-gap",
       "type": "single",
-      "prompt": "Sayigh's officer survey and the case logs after a full year.\nVolunteer offices: 21 minutes saved per decision reported; 7 minutes measured.\nOther 16 adopting offices: 15 minutes reported; 6 minutes measured.\nAll 21 adopting offices: 16 minutes reported; 6 minutes measured.\nMeasured: each office's change minus the change in offices not yet on Sayigh.\nThe vendor wants claim C1, less officer time per decision, judged on the survey figure.\nWhich figure should decide claim C1?",
+      "prompt": "The drafting assistant's officer survey and the case logs after a full year.\nVolunteer offices: 21 minutes saved per decision reported; 7 minutes measured.\nOther 16 adopting offices: 15 minutes reported; 6 minutes measured.\nAll 21 adopting offices: 16 minutes reported; 6 minutes measured.\nMeasured: each office's change minus the change in offices not yet on the drafting assistant.\nThe vendor wants claim C1, less officer time per decision, judged on the survey figure.\nWhich figure should decide claim C1?",
       "options": [
         "About 6 minutes, from the logs; the survey shows how officers experience the tool",
         "About 11 minutes, the midpoint of the survey and the logs across all adopting offices",
@@ -857,7 +857,7 @@
         "Trusts self-reports, which run high because drafting vanished while editing did not feel like work",
         "Takes the keenest offices' self-report, where investment in the tool inflates answers most"
       ],
-      "explanation": "The logs compare each office's change with offices not yet on Sayigh, so they measure time saved: (5 × 7 + 16 × 6) / 21 = 131 / 21 ≈ 6.2 minutes. Self-reports run high (16 against 6), most of all in the volunteer offices (21 against 7). Report both numbers, but the logs decide C1; the survey describes how officers experience the tool.",
+      "explanation": "The logs compare each office's change with offices not yet on the drafting assistant, so they measure time saved: (5 × 7 + 16 × 6) / 21 = 131 / 21 ≈ 6.2 minutes. Self-reports run high (16 against 6), most of all in the volunteer offices (21 against 7). Report both numbers, but the logs decide C1; the survey describes how officers experience the tool.",
       "lo": [
         "LO1"
       ],
@@ -903,11 +903,11 @@
     {
       "id": "q-d2-x-detectable-effect",
       "type": "single",
-      "prompt": "Planning note for Manhal, which every office must have within 12 months.\nMinimum detectable effect if all applications were independent: 0.25 days.\nEach design effect below is relative to that figure.\nDesign A, 12 offices start now and 12 in month 14, raw days: design effect 49.\nDesign B, Design A adjusted for each office's own baseline: design effect 9.\nDesign C, randomised order in six steps, office and week effects: design effect 4.\nSmallest effect the committee would act on: 0.9 days.\nWhich design should the evaluation lead propose?",
+      "prompt": "Planning note for the data-sharing platform, which every office must have within 12 months.\nMinimum detectable effect if all applications were independent: 0.25 days.\nEach design effect below is relative to that figure.\nDesign A, 12 offices start now and 12 in month 14, raw days: design effect 49.\nDesign B, Design A adjusted for each office's own baseline: design effect 9.\nDesign C, randomised order in six steps, office and week effects: design effect 4.\nSmallest effect the committee would act on: 0.9 days.\nWhich design should the evaluation lead propose?",
       "options": [
         "Design A, because 0.25 days is far below the 0.9 days the committee would act on",
         "Design B, because it detects 0.75 days and keeps a clean parallel comparison",
-        "Design C, because it detects 0.5 days and all offices have Manhal within the year",
+        "Design C, because it detects 0.5 days and all offices have the data-sharing platform within the year",
         "None of them, because even Design C can detect only effects of 1.0 day or more"
       ],
       "correct": [
@@ -934,10 +934,10 @@
     {
       "id": "q-d2-x-wedge-analysis",
       "type": "multi",
-      "prompt": "Manhal's stepped wedge switches on four offices every seven weeks, in a random order, until all 24 have it. Over the same year, days to decision fall in every office as the case system matures. About 26,000 applications will be logged during the rollout. The analyst is now writing the analysis section of the measurement plan. Which two choices belong in it? (Choose TWO.)",
+      "prompt": "The data-sharing platform's stepped wedge switches on four offices every seven weeks, in a random order, until all 24 have it. Over the same year, days to decision fall in every office as the case system matures. About 26,000 applications will be logged during the rollout. The analyst is now writing the analysis section of the measurement plan. Which two choices belong in it? (Choose TWO.)",
       "options": [
-        "Week effects, because office-weeks with Manhal fall later in the year than those without it",
-        "A plain comparison of all office-weeks with and without Manhal, since the order was random",
+        "Week effects, because office-weeks with the data-sharing platform fall later in the year than those without it",
+        "A plain comparison of all office-weeks with and without the data-sharing platform, since the order was random",
         "Standard errors clustered by office, with a t distribution on 23 degrees of freedom",
         "Standard errors that treat the 26,000 applications as independent of one another"
       ],
@@ -951,7 +951,7 @@
         "",
         "Treats applications as independent although files in one office resemble each other"
       ],
-      "explanation": "In a stepped wedge, treated weeks are later weeks, so without week effects the drift of the case system would be credited to Manhal. Offices are the randomised unit, so errors are clustered by office; with only 24 clusters, the t distribution on 24 - 1 = 23 degrees of freedom is safer than the normal.",
+      "explanation": "In a stepped wedge, treated weeks are later weeks, so without week effects the drift of the case system would be credited to the data-sharing platform. Offices are the randomised unit, so errors are clustered by office; with only 24 clusters, the t distribution on 24 - 1 = 23 degrees of freedom is safer than the normal.",
       "lo": [
         "LO2"
       ],
@@ -966,19 +966,19 @@
     {
       "id": "q-d2-x-complier-incomplete",
       "type": "single",
-      "prompt": "Mujib's encouragement trial: 24,000 applicants, half texted a link at random.\nNot texted: 5% used Mujib; 22.0% of applications returned as incomplete.\nTexted: 29% used Mujib; 20.2% returned as incomplete.\nUsers of Mujib, both groups together: 6.6% incomplete.\nNon-users, both groups together: 24.1% incomplete.\nWhat is the best estimate of Mujib's effect on incomplete applications among compliers?",
+      "prompt": "The chatbot's encouragement trial: 24,000 applicants, half texted a link at random.\nNot texted: 5% used the chatbot; 22.0% of applications returned as incomplete.\nTexted: 29% used the chatbot; 20.2% returned as incomplete.\nUsers of the chatbot, both groups together: 6.6% incomplete.\nNon-users, both groups together: 24.1% incomplete.\nWhat is the best estimate of the chatbot's effect on incomplete applications among compliers?",
       "options": [
         "A fall of 1.8 points, the difference between texted and not-texted applicants",
         "A fall of 6.2 points, the 1.8-point difference divided by the 29% take-up when texted",
         "A fall of 7.5 points, the 1.8-point difference divided by the 24-point rise in use",
-        "A fall of 17.5 points, the difference between users and non-users of Mujib"
+        "A fall of 17.5 points, the difference between users and non-users of the chatbot"
       ],
       "correct": [
         2
       ],
       "misconceptions": [
-        "Reports the effect of the invitation, averaged over many applicants who never used Mujib",
-        "Divides by take-up in the texted group and forgets the 5% who used Mujib anyway",
+        "Reports the effect of the invitation, averaged over many applicants who never used the chatbot",
+        "Divides by take-up in the texted group and forgets the 5% who used the chatbot anyway",
         "",
         "Compares users with non-users, who differ in care and reading before they ever apply"
       ],
@@ -1028,7 +1028,7 @@
     {
       "id": "q-d2-x-continue-rule",
       "type": "single",
-      "prompt": "Manhal's measurement plan was fixed and fingerprinted before week 1, and the data protection officer signed it under the Personal Data Protection Law. Its decision rule for days to decision has three parts. Scale if the 95% interval lies wholly below 0 and the estimate is at or below -0.8. Stop if the interval lies wholly above -0.8, and continue in every other case. The result is -0.6 days, with a 95% interval of -1.1 to -0.1. What does the plan say to do?",
+      "prompt": "The data-sharing platform's measurement plan was fixed and fingerprinted before week 1, and the data protection officer signed it under the Personal Data Protection Law. Its decision rule for days to decision has three parts. Scale if the 95% interval lies wholly below 0 and the estimate is at or below -0.8. Stop if the interval lies wholly above -0.8, and continue in every other case. The result is -0.6 days, with a 95% interval of -1.1 to -0.1. What does the plan say to do?",
       "options": [
         "Continue, because the estimate misses -0.8 but the interval still reaches beyond it",
         "Re-analyse with officer minutes, the secondary outcome, to see whether it moved more",
@@ -1090,9 +1090,9 @@
     {
       "id": "q-d3-x-coaching-trend",
       "type": "single",
-      "prompt": "Sayigh's five volunteer offices adopted first, in week 10. The evaluation compares each wave's change in minutes per decision with the change in offices not yet on Sayigh. The event study shows flat leads for the 10 weeks before go-live. After the brief is drafted, the director of permit offices adds one fact. In the month of go-live, the volunteer offices also began weekly coaching for officers, which the other offices did not have. Coaching of this kind makes officers faster over several months. The committee meets in 2 weeks and wants one number for Sayigh's effect. What does the coaching do to the estimate for the volunteer offices?",
+      "prompt": "The drafting assistant's five volunteer offices adopted first, in week 10. The evaluation compares each wave's change in minutes per decision with the change in offices not yet on the drafting assistant. The event study shows flat leads for the 10 weeks before go-live. After the brief is drafted, the director of permit offices adds one fact. In the month of go-live, the volunteer offices also began weekly coaching for officers, which the other offices did not have. Coaching of this kind makes officers faster over several months. The committee meets in 2 weeks and wants one number for the drafting assistant's effect. What does the coaching do to the estimate for the volunteer offices?",
       "options": [
-        "It makes the effect look larger, since coaching speeds up the volunteers on top of Sayigh",
+        "It makes the effect look larger, since coaching speeds up the volunteers on top of the drafting assistant",
         "It makes the effect look smaller, since the coaching takes officer time away from decisions",
         "It changes nothing, since comparing changes removes every difference between the two groups of offices",
         "It changes nothing, since flat leads before go-live prove that the paths stay parallel after"
@@ -1106,7 +1106,7 @@
         "Thinks comparing changes removes differences in trends, when it removes only fixed levels",
         "Takes flat leads as proof for the weeks after go-live, which no data can test"
       ],
-      "explanation": "Comparing each wave's change with not-yet offices holds levels and shared weekly changes fixed, but it assumes the volunteers would have moved like the others without Sayigh. Coaching that began at go-live makes them faster for another reason, so its gain is credited to Sayigh and the estimate is too large. Flat leads cannot reveal this, because the coaching started only at go-live.",
+      "explanation": "Comparing each wave's change with not-yet offices holds levels and shared weekly changes fixed, but it assumes the volunteers would have moved like the others without the drafting assistant. Coaching that began at go-live makes them faster for another reason, so its gain is credited to the drafting assistant and the estimate is too large. Flat leads cannot reveal this, because the coaching started only at go-live.",
       "lo": [
         "LO3"
       ],
@@ -1183,7 +1183,7 @@
     {
       "id": "q-d3-x-neighbour-templates",
       "type": "single",
-      "prompt": "Offices not yet on Sayigh copy its letter templates from neighbouring offices in their region. A spillover test on untreated office-weeks finds them 2.0 minutes faster per decision when all their neighbours have Sayigh. In the control office-weeks, 40% of neighbours had Sayigh on average. The staggered estimate with those controls is -5.0 minutes. What is the best estimate of Sayigh's effect?",
+      "prompt": "Offices not yet on the drafting assistant copy its letter templates from neighbouring offices in their region. A spillover test on untreated office-weeks finds them 2.0 minutes faster per decision when all their neighbours have the drafting assistant. In the control office-weeks, 40% of neighbours had the drafting assistant on average. The staggered estimate with those controls is -5.0 minutes. What is the best estimate of the drafting assistant's effect?",
       "options": [
         "About -7.0 minutes, adding back the full 2.0 minutes of a fully treated neighbourhood",
         "About -5.8 minutes, adding back the 0.8 minutes the controls gained from neighbours",
@@ -1194,7 +1194,7 @@
         1
       ],
       "misconceptions": [
-        "Applies the full spillover, although only 40% of the controls' neighbours had Sayigh",
+        "Applies the full spillover, although only 40% of the controls' neighbours had the drafting assistant",
         "",
         "Thinks the estimator removes spillover, but the controls were changed by the treatment",
         "Gets the direction wrong: faster controls make the treated-minus-control gap too small"
@@ -1214,7 +1214,7 @@
     {
       "id": "q-d4-x-break-even-use",
       "type": "single",
-      "prompt": "Value case for Sayigh next year.\nDecisions a year: 150,000.\nSaving per decision drafted with Sayigh: 6 minutes; officer minute: SAR 2.5.\nShare of saved time put to other work: 80%.\nExtra returns: 1 per 100 drafted decisions, at SAR 200 each.\nLicence, integration and blind review: SAR 1.2 million a year.\nDecisions drafted with Sayigh today: 72%.\nAt what share of decisions drafted with Sayigh does a year break even?",
+      "prompt": "Value case for the drafting assistant next year.\nDecisions a year: 150,000.\nSaving per decision drafted with the drafting assistant: 6 minutes; officer minute: SAR 2.5.\nShare of saved time put to other work: 80%.\nExtra returns: 1 per 100 drafted decisions, at SAR 200 each.\nLicence, integration and blind review: SAR 1.2 million a year.\nDecisions drafted with the drafting assistant today: 72%.\nAt what share of decisions drafted with the drafting assistant does a year break even?",
       "options": [
         "53%, below today's 72%, so a year already pays back at the current level of use",
         "62%, below today's 72%, so a year already pays back at the current level of use",
@@ -1276,23 +1276,23 @@
     {
       "id": "q-d4-x-headline-gap",
       "type": "single",
-      "prompt": "Draft headline panel for the executive committee, all 24 offices.\nMinutes per decision, weeks 1 to 4: 64.0.\nMinutes per decision, weeks 49 to 52: 51.0.\nEstimated minutes without Sayigh, weeks 49 to 52: 56.5 (95% interval 55.0 to 58.0).\nCharter target: 40% less officer time per decision.\nDrafts generated this year: 48,000.\nWhich headline should the screen show?",
+      "prompt": "Draft headline panel for the executive committee, all 24 offices.\nMinutes per decision, weeks 1 to 4: 64.0.\nMinutes per decision, weeks 49 to 52: 51.0.\nEstimated minutes without the drafting assistant, weeks 49 to 52: 56.5 (95% interval 55.0 to 58.0).\nCharter target: 40% less officer time per decision.\nDrafts generated this year: 48,000.\nWhich headline should the screen show?",
       "options": [
         "Officer time fell 20%, from 64.0 to 51.0 minutes, halfway to the 40% target",
-        "Sayigh saved 7.5 minutes a decision, most of the 13-minute fall over the year",
-        "Sayigh saved 5.5 minutes a decision (4.0 to 7.0), about 10%, against a 40% target",
-        "Sayigh produced 48,000 drafts this year, while decisions got 13 minutes faster overall"
+        "The drafting assistant saved 7.5 minutes a decision, most of the 13-minute fall over the year",
+        "The drafting assistant saved 5.5 minutes a decision (4.0 to 7.0), about 10%, against a 40% target",
+        "The drafting assistant produced 48,000 drafts this year, while decisions got 13 minutes faster overall"
       ],
       "correct": [
         2
       ],
       "misconceptions": [
-        "Credits the whole fall to Sayigh, including the drift every office shared as the case system matured",
-        "Swaps the parts: the 7.5-minute fall down to the line without Sayigh is drift, not effect",
+        "Credits the whole fall to the drafting assistant, including the drift every office shared as the case system matured",
+        "Swaps the parts: the 7.5-minute fall down to the line without the drafting assistant is drift, not effect",
         "",
-        "Puts an activity count in the headline beside a change that is not Sayigh's alone"
+        "Puts an activity count in the headline beside a change that is not the drafting assistant's alone"
       ],
-      "explanation": "Without Sayigh, offices would have reached 56.5 minutes. Sayigh's part is 56.5 - 51.0 = 5.5 minutes, with an interval of 55.0 - 51.0 = 4.0 to 58.0 - 51.0 = 7.0. As a share: 5.5 / 56.5 ≈ 10%, a quarter of the 40% target. The other 64.0 - 56.5 = 7.5 minutes is drift shared by all offices.",
+      "explanation": "Without the drafting assistant, offices would have reached 56.5 minutes. The drafting assistant's part is 56.5 - 51.0 = 5.5 minutes, with an interval of 55.0 - 51.0 = 4.0 to 58.0 - 51.0 = 7.0. As a share: 5.5 / 56.5 ≈ 10%, a quarter of the 40% target. The other 64.0 - 56.5 = 7.5 minutes is drift shared by all offices.",
       "lo": [
         "LO6"
       ],
@@ -1339,11 +1339,11 @@
     {
       "id": "q-d4-x-closing-sentence",
       "type": "single",
-      "prompt": "You brief the executive committee on Sayigh in three minutes. The deputy chief executive wants one recommendation that can be repeated to the board. The value simulation gives a 58% chance that a year pays back as it is. Once the templates for individual applicants are fixed, the chance rises to 86%, and the fix takes 8 weeks. Sayigh now saves about 6 minutes per decision in its 21 offices. Today the committee decides whether to keep it in those offices. The course's scale is: almost certain 95%+, very likely 80%+, likely 60%+, about as likely as not 40%+, unlikely 20%+. Which closing sentence should the brief use?",
+      "prompt": "You brief the executive committee on the drafting assistant in three minutes. The deputy chief executive wants one recommendation that can be repeated to the board. The value simulation gives a 58% chance that a year pays back as it is. Once the templates for individual applicants are fixed, the chance rises to 86%, and the fix takes 8 weeks. The drafting assistant now saves about 6 minutes per decision in its 21 offices. Today the committee decides whether to keep it in those offices. The course's scale is: almost certain 95%+, very likely 80%+, likely 60%+, about as likely as not 40%+, unlikely 20%+. Which closing sentence should the brief use?",
       "options": [
         "Continue in the 21 offices: payback is about as likely as not (58%), very likely (86%) after the 8-week fix",
         "Continue in the 21 offices: payback is likely at 58% today, and is almost certain at 86% after the 8-week fix",
-        "Scale to all 24 offices now, since a typical simulated year of Sayigh ends with net value above zero",
+        "Scale to all 24 offices now, since a typical simulated year of the drafting assistant ends with net value above zero",
         "Stop, continue or scale: each of the three paths has risks, and the committee should weigh them today"
       ],
       "correct": [

@@ -3,11 +3,11 @@
 # dependencies = ["numpy>=2.0", "pandas>=2.2", "linearmodels>=6.0", "matplotlib>=3.9"]
 # ///
 # %% [markdown]
-# # Lab 3.2 · Sayigh's phased rollout, read for the committee
+# # Lab 3.2 · The drafting assistant's phased rollout, read for the committee
 #
 # Day 3 · Session 2 (Reading a phased rollout for the committee) · 25 min.
 #
-# Sayigh reached offices in four waves. Each wave can be compared with the offices that had not
+# The permit-decision drafting assistant reached offices in four waves. Each wave can be compared with the offices that had not
 # adopted yet, before and after its go-live: a difference in differences per cohort and week (a
 # group-time effect, in the manner of Callaway and Sant'Anna). DS-303 taught the estimator; here you
 # apply it to a rollout and make the choices it forces: the controls, the base window around the
@@ -39,13 +39,13 @@ if IN_COLAB:
     os.chdir("/content/ds-406/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("rawdah.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("municipal.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import numpy as np
 import pandas as pd
-import rawdah as U
+import municipal as U
 
 plt = U.style()
 ow = U.office_week()
@@ -143,9 +143,9 @@ try:
 except NotImplementedError:
     ATT = U.reference("d3_2_att")
 U.keep("d3_2_att", ATT)
-print(f"Sayigh's effect: {ATT['att']:.2f} minutes per decision (95% interval {ATT['lo']:.2f} to {ATT['hi']:.2f}); "
+print(f"The drafting assistant's effect: {ATT['att']:.2f} minutes per decision (95% interval {ATT['lo']:.2f} to {ATT['hi']:.2f}); "
       f"{len(ATT['draws'])} resamples of 24 offices")
-print(f"as a share of minutes before Sayigh: {100 * ATT['att'] / ow[ow.treated == 0].handling_min.mean():.0f}%; truth {TRUTH['att_minutes_overall']:.2f} minutes")
+print(f"as a share of minutes before the drafting assistant: {100 * ATT['att'] / ow[ow.treated == 0].handling_min.mean():.0f}%; truth {TRUTH['att_minutes_overall']:.2f} minutes")
 U.save("d3_2_att_draws.json", pd.Series(ATT["draws"]).to_json())
 U.check(ATT["hi"] < 0 and ATT["lo"] > -10, "a clear reduction, far below the charter's 40%")
 
@@ -174,7 +174,7 @@ def event_study() -> pd.DataFrame:
     ax.plot(tr.index, tr.values, ls="--", color="grey", label="truth")
     ax.axhline(0, color="black", lw=0.8); ax.axvline(-0.5, color="black", lw=0.8, ls=":")
     ax.set_xlabel("weeks since go-live"); ax.set_ylabel("minutes per decision"); ax.legend(fontsize=8)
-    ax.set_title("Sayigh: event study, not-yet-treated offices as controls")
+    ax.set_title("The drafting assistant: event study, not-yet-treated offices as controls")
     U.show(fig, "d3_2_event_study.png")
     return band
     # END SOLUTION
@@ -218,7 +218,7 @@ U.check(abs(TWFE[0] - ATT["att"]) > 1, "the two differ by more than a minute")
 
 # %% [markdown]
 # Two-way fixed effects uses offices that adopted earlier as controls for later ones. When the effect
-# changes over time, as Sayigh's fades, those comparisons distort the average; its weights are not
+# changes over time, as the drafting assistant's fades, those comparisons distort the average; its weights are not
 # the ones you would choose. That it lands closer to the truth here is luck: two biases offsetting.
 # Report the staggered estimate, and the fixed-effects number only for contrast.
 #
@@ -227,7 +227,7 @@ U.check(abs(TWFE[0] - ATT["att"]) > 1, "the two differ by more than a minute")
 #
 # ## ✱ Stretch · Never-treated controls only
 #
-# Run `U.att_gt(ow, control="never")`: only the three offices without Sayigh all year. What happens
+# Run `U.att_gt(ow, control="never")`: only the three offices without the drafting assistant all year. What happens
 # to the estimate and to its interval?
 
 # %% [markdown]

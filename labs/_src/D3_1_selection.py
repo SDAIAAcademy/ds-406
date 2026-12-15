@@ -7,7 +7,7 @@
 #
 # Day 3 · Session 1 (Selection into adoption) · 25 min.
 #
-# Sayigh's rollout was not randomised: five offices volunteered and went first. You show who adopted
+# The permit-decision drafting assistant's rollout was not randomised: five offices volunteered and went first. You show who adopted
 # first, then compute the two comparisons a dashboard would show, adopters against non-adopters and
 # the pilot offices before and after, and set each against the truth the generator planted.
 #
@@ -35,13 +35,13 @@ if IN_COLAB:
     os.chdir("/content/ds-406/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("rawdah.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("municipal.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import numpy as np
 import pandas as pd
-import rawdah as U
+import municipal as U
 
 plt = U.style()
 ow = U.office_week()          # office x week, decision-weighted; adopt, treated, event
@@ -53,7 +53,7 @@ print(ow[["office", "week", "decisions", "handling_min", "adopt", "treated"]].he
 #
 # ✏️ **Exercise** · Write `before_rollout(ow)`: for each adoption cohort (the `adopt` week; 10000
 # means not yet), the number of offices and their mean handling minutes in weeks 1 to 9, before any
-# office had Sayigh.
+# office had the drafting assistant.
 
 # %%
 def before_rollout(ow: pd.DataFrame) -> pd.DataFrame:
@@ -74,14 +74,14 @@ print(PRE.round(1).to_string())
 U.check(PRE.minutes_weeks_1_9.is_monotonic_increasing, "the earlier a cohort adopted, the faster it already was")
 
 # %% [markdown]
-# Before anyone had Sayigh, the pilot offices were already about 13 minutes faster than the offices
+# Before anyone had the drafting assistant, the pilot offices were already about 13 minutes faster than the offices
 # that have not adopted yet. Keenness, management, staff: whatever made them volunteer also made them
 # fast.
 #
 # ## 2 · Adopters against non-adopters (6')
 #
 # ✏️ **Exercise** · Write `cross_section(ow, weeks)`: in the given weeks, mean minutes of office-weeks
-# with Sayigh minus office-weeks without it. Compute it for weeks 27 to 30, the weeks of the vendor's
+# with the drafting assistant minus office-weeks without it. Compute it for weeks 27 to 30, the weeks of the vendor's
 # report.
 
 # %%
@@ -109,7 +109,7 @@ U.check(NAIVE < truth_27_30 - 3, "the naive comparison overstates the effect by 
 #
 # ✏️ **Exercise** · Write `before_after(ow, before, after)`: mean minutes of the pilot offices (adopt
 # week 10) in the `after` weeks minus the `before` weeks, weighted by decisions. Then compute the same
-# change for the offices not yet treated at week 17, which never had Sayigh in those weeks.
+# change for the offices not yet treated at week 17, which never had the drafting assistant in those weeks.
 
 # %%
 def before_after(ow: pd.DataFrame, before: range, after: range, adopt=10) -> float:
@@ -130,14 +130,14 @@ except NotImplementedError:
     BA, BA_CTRL = U.reference("d3_1_before_after")
 U.keep("d3_1_before_after", [BA, BA_CTRL])
 truth_pilot = TRUTH["att_minutes_pilot_weeks_12_17"]
-print(f"pilot offices, weeks 12-17 minus weeks 1-9: {BA:.2f} minutes; offices without Sayigh over the same weeks: {BA_CTRL:.2f}")
+print(f"pilot offices, weeks 12-17 minus weeks 1-9: {BA:.2f} minutes; offices without the drafting assistant over the same weeks: {BA_CTRL:.2f}")
 print(f"truth for the pilot offices in weeks 12-17: {truth_pilot:.2f}")
-U.check(BA_CTRL < 0, "offices without Sayigh also got faster over the same weeks")
+U.check(BA_CTRL < 0, "offices without the drafting assistant also got faster over the same weeks")
 
 # %% [markdown]
-# 🔍 **Look at** the offices without Sayigh: they too got faster. Every office improves a little each
+# 🔍 **Look at** the offices without the drafting assistant: they too got faster. Every office improves a little each
 # week as the case system matures, and the summer slows everyone. Over eight weeks that drift is
-# small; over a year it is about six minutes, as large as Sayigh's effect.
+# small; over a year it is about six minutes, as large as the drafting assistant's effect.
 
 # %%
 yearly = ow[ow.adopt >= U.NOT_YET].groupby("week").handling_min.mean()
@@ -194,9 +194,9 @@ U.check(abs(BIASES.bias.iloc[0]) > abs(BIASES.bias.iloc[2]), "subtracting the un
 # ## Checkpoint
 #
 # 1. Why does the cross-section overstate? <details><summary>Answer</summary>The offices that
-#    adopted were already faster before Sayigh.</details>
+#    adopted were already faster before the drafting assistant.</details>
 # 2. Why is before-after biased even without selection? <details><summary>Answer</summary>Everything
-#    that changed over the same weeks for every office is counted as Sayigh's.</details>
+#    that changed over the same weeks for every office is counted as the drafting assistant's.</details>
 # 3. What two things must the estimator hold fixed? <details><summary>Answer</summary>Each office's
 #    level and each week's shared change.</details>
 #

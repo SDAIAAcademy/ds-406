@@ -7,7 +7,7 @@
 #
 # Day 3 · Session 3 (Who gains and who loses) · 25 min.
 #
-# An average gain can hide a loss. You estimate Sayigh's effect separately by office size and region,
+# An average gain can hide a loss. You estimate the permit-decision drafting assistant's effect separately by office size and region,
 # then by applicant group, for minutes and for returns for correction, and check whether the average
 # hides harm to one group. Then you write the subgroup table so that it is honest about how many
 # comparisons were made.
@@ -36,13 +36,13 @@ if IN_COLAB:
     os.chdir("/content/ds-406/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("rawdah.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("municipal.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import numpy as np
 import pandas as pd
-import rawdah as U
+import municipal as U
 
 ow = U.office_week()
 TRUTH = U.truth()
@@ -141,7 +141,7 @@ print("groups with more returns:", HARMED, "| truth by group:", TRUTH["rework_ef
 U.check(HARMED == ["individual"] and ALL_REWORK["lo"] < 0 < ALL_REWORK["hi"], "no change on average; more returns for individual applicants")
 
 # %% [markdown]
-# On average Sayigh changes nothing in returns. For individual applicants it adds about two and a
+# On average the drafting assistant changes nothing in returns. For individual applicants it adds about two and a
 # half points: one more return in every 40 decisions, each one a second visit for a citizen who is
 # not a business or a developer. That is a finding for the brief, not a footnote.
 #

@@ -3,19 +3,19 @@
 # dependencies = ["numpy>=2.0", "pandas>=2.2", "linearmodels>=6.0"]
 # ///
 # %% [markdown]
-# # Lab 2.3 · Mujib's effect among compliers
+# # Lab 2.3 · The chatbot's effect among compliers
 #
 # Day 2 · Session 3 (When use cannot be forced) · 25 min.
 #
-# Applicants cannot be made to use Mujib, the chatbot, so the trial randomised the **invitation**:
+# Applicants cannot be made to use the citizen service chatbot, so the trial randomised the **invitation**:
 # a random half of 20,000 applicants received a text message with a link. You compare users with
 # non-users to see why that misleads, then estimate the effect of the invitation (intention to
-# treat), the take-up it caused (the first stage) and their ratio: the effect of Mujib on the
+# treat), the take-up it caused (the first stage) and their ratio: the effect of the chatbot on the
 # applicants who used it because they were invited, the compliers.
 #
 # **AI policy: AI-tutor.**
 #
-# **Reference state.** `data/mujib_trial.csv`: `encouraged` (randomised), `used_mujib`, `incomplete`
+# **Reference state.** `data/chatbot_trial.csv`: `encouraged` (randomised), `used_chatbot`, `incomplete`
 # (the application was returned as incomplete), `calls` to the contact centre, applicant group.
 # Nothing from another lab.
 #
@@ -39,17 +39,17 @@ if IN_COLAB:
     os.chdir("/content/ds-406/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("rawdah.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("municipal.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import numpy as np
 import pandas as pd
 from linearmodels.iv import IV2SLS
-import rawdah as U
+import municipal as U
 
-T = U.mujib()
-print(pd.crosstab(T.encouraged, T.used_mujib, margins=True).to_string())
+T = U.chatbot_trial()
+print(pd.crosstab(T.encouraged, T.used_chatbot, margins=True).to_string())
 
 
 def diff(d: pd.DataFrame, y: str, by: str) -> tuple[float, float]:
@@ -61,13 +61,13 @@ def diff(d: pd.DataFrame, y: str, by: str) -> tuple[float, float]:
 # %% [markdown]
 # ## 1 · Users against non-users (4')
 #
-# ✏️ **Exercise** · Compute `NAIVE`: the incomplete rate of applicants who used Mujib minus that of
+# ✏️ **Exercise** · Compute `NAIVE`: the incomplete rate of applicants who used the chatbot minus that of
 # applicants who did not, with `diff`.
 
 # %%
 def naive() -> tuple[float, float]:
     # BEGIN SOLUTION
-    return diff(T, "incomplete", "used_mujib")
+    return diff(T, "incomplete", "used_chatbot")
     # END SOLUTION
 
 
@@ -110,13 +110,13 @@ U.check(ITT[0] < 0 and abs(ITT[0]) < abs(NAIVE[0]) / 4, "a real but much smaller
 # %% [markdown]
 # ## 3 · Take-up (5')
 #
-# ✏️ **Exercise** · Compute `FS`, the first stage: the share using Mujib among encouraged applicants
+# ✏️ **Exercise** · Compute `FS`, the first stage: the share using the chatbot among encouraged applicants
 # minus the share among the others.
 
 # %%
 def first_stage() -> tuple[float, float]:
     # BEGIN SOLUTION
-    return diff(T, "used_mujib", "encouraged")
+    return diff(T, "used_chatbot", "encouraged")
     # END SOLUTION
 
 
@@ -126,26 +126,26 @@ try:
 except NotImplementedError:
     FS = tuple(U.reference("d2_3_fs"))
 U.keep("d2_3_fs", list(FS))
-use = T.groupby("encouraged").used_mujib.mean()
+use = T.groupby("encouraged").used_chatbot.mean()
 print(f"use: {100 * use[0]:.1f}% without the message, {100 * use[1]:.1f}% with it; first stage {100 * FS[0]:.1f} points")
-U.check(FS[0] > 0.15, "the message moved about a fifth of applicants to use Mujib")
+U.check(FS[0] > 0.15, "the message moved about a fifth of applicants to use the chatbot")
 
 # %% [markdown]
 # ## 4 · The complier effect (7')
 #
 # If the message changes outcomes only through use (the exclusion restriction) and nobody avoids
-# Mujib because they were invited (monotonicity), the effect among compliers is ITT / first stage.
+# the chatbot because they were invited (monotonicity), the effect among compliers is ITT / first stage.
 # Two-stage least squares gives the same number with a standard error.
 #
 # ✏️ **Exercise** · Write `cace()`: the Wald ratio, and the coefficient and standard error of
-# `used_mujib` from `IV2SLS.from_formula("incomplete ~ 1 + [used_mujib ~ encouraged]", T)` with robust
+# `used_chatbot` from `IV2SLS.from_formula("incomplete ~ 1 + [used_chatbot ~ encouraged]", T)` with robust
 # standard errors.
 
 # %%
 def cace() -> dict:
     # BEGIN SOLUTION
-    fit = IV2SLS.from_formula("incomplete ~ 1 + [used_mujib ~ encouraged]", T).fit(cov_type="robust")
-    return {"wald": ITT[0] / FS[0], "iv": float(fit.params["used_mujib"]), "se": float(fit.std_errors["used_mujib"])}
+    fit = IV2SLS.from_formula("incomplete ~ 1 + [used_chatbot ~ encouraged]", T).fit(cov_type="robust")
+    return {"wald": ITT[0] / FS[0], "iv": float(fit.params["used_chatbot"]), "se": float(fit.std_errors["used_chatbot"])}
     # END SOLUTION
 
 
@@ -157,13 +157,13 @@ except NotImplementedError:
 U.keep("d2_3_cace", CACE)
 lo, hi = CACE["iv"] - 1.96 * CACE["se"], CACE["iv"] + 1.96 * CACE["se"]
 print(f"complier effect: Wald {100 * CACE['wald']:+.1f} points; two-stage least squares {100 * CACE['iv']:+.1f} (95% interval {100 * lo:+.1f} to {100 * hi:+.1f})")
-print(f"truth: {100 * U.truth()['mujib_effect_compliers']:+.1f} points; users against non-users said {100 * NAIVE[0]:+.1f}")
-U.check(abs(CACE["wald"] - CACE["iv"]) < 1e-6 and lo < U.truth()["mujib_effect_compliers"] < hi, "Wald and 2SLS agree, and the interval covers the truth")
+print(f"truth: {100 * U.truth()['chatbot_effect_compliers']:+.1f} points; users against non-users said {100 * NAIVE[0]:+.1f}")
+U.check(abs(CACE["wald"] - CACE["iv"]) < 1e-6 and lo < U.truth()["chatbot_effect_compliers"] < hi, "Wald and 2SLS agree, and the interval covers the truth")
 
 # %% [markdown]
 # ## 5 · Who the estimate is about (4')
 #
-# The complier effect is about one group: applicants who use Mujib when texted and not otherwise.
+# The complier effect is about one group: applicants who use the chatbot when texted and not otherwise.
 # Not about the applicants who would use it anyway, nor about those who never will.
 #
 # ✏️ **Exercise** · Fill `SHARES` with the estimated shares of always-takers (use among the
@@ -172,7 +172,7 @@ U.check(abs(CACE["wald"] - CACE["iv"]) < 1e-6 and lo < U.truth()["mujib_effect_c
 # %%
 def shares() -> dict:
     # BEGIN SOLUTION
-    always = float(T.loc[T.encouraged == 0, "used_mujib"].mean())
+    always = float(T.loc[T.encouraged == 0, "used_chatbot"].mean())
     return {"always": always, "compliers": FS[0], "never": 1 - always - FS[0]}
     # END SOLUTION
 
@@ -184,10 +184,10 @@ except NotImplementedError:
     SHARES = U.reference("d2_3_shares")
 U.keep("d2_3_shares", SHARES)
 print({k: f"{100 * v:.0f}%" for k, v in SHARES.items()})
-U.check(SHARES["never"] > 0.6, "most applicants would not use Mujib either way")
+U.check(SHARES["never"] > 0.6, "most applicants would not use the chatbot either way")
 
 # %% [markdown]
-# For the citizen channels manager this matters twice. Scaling the text message reaches compliers like these; making Mujib
+# For the citizen channels manager this matters twice. Scaling the text message reaches compliers like these; making the chatbot
 # the default channel would reach never-takers, about whom this trial says nothing.
 #
 # ## ✱ Stretch · Calls
@@ -199,11 +199,11 @@ U.check(SHARES["never"] > 0.6, "most applicants would not use Mujib either way")
 # ## Checkpoint
 #
 # 1. Why is the users-against-non-users gap biased? <details><summary>Answer</summary>Users chose to
-#    use Mujib; careful applicants both use it and submit complete applications.</details>
+#    use the chatbot; careful applicants both use it and submit complete applications.</details>
 # 2. What does the intention-to-treat effect answer? <details><summary>Answer</summary>What sending
 #    the message to everyone would change, averaged over those who ignore it.</details>
 # 3. When would the complier effect be biased? <details><summary>Answer</summary>If the message
-#    itself changed behaviour (it listed required documents, say), not only through using Mujib.
+#    itself changed behaviour (it listed required documents, say), not only through using the chatbot.
 #    </details>
 #
-# **Carry forward.** Capstone option B evaluates Mujib's next wave with this design.
+# **Carry forward.** Capstone option B evaluates the chatbot's next wave with this design.

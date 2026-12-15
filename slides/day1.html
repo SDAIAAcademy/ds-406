@@ -1,5 +1,5 @@
 <section class="slide title" id="title" data-auto="title">
-  <aside class="notes"><p>Welcome. Introduce yourself and the case: you are all, for four days, the head of programme evaluation at Al-Rawdah Municipal Services Authority. Ask the room one question to set the pace: "Who has been asked to prove that a programme worked after it had already been rolled out?" Most hands go up. That is Day 3. Today is what has to be true before any number means anything.</p><p>Rhythm: four sessions, each about 25 minutes of ideas and a 25-minute lab. Press B for a break when the room needs one.</p></aside>
+  <aside class="notes"><p>Welcome. Introduce yourself and the case: you are all, for four days, the head of programme evaluation at a municipal services authority, the case organisation. Ask the room one question to set the pace: "Who has been asked to prove that a programme worked after it had already been rolled out?" Most hands go up. That is Day 3. Today is what has to be true before any number means anything.</p><p>Rhythm: four sessions, each about 25 minutes of ideas and a 25-minute lab. Press B for a break when the room needs one.</p></aside>
 </section>
 
 <section class="slide" id="agenda" data-auto="agenda">
@@ -8,14 +8,14 @@
 
 <section class="slide" id="three-programmes" data-lo="LO1" data-label="The case">
   <div class="kicker">The case for four days</div>
-  <h2>Al-Rawdah runs three programmes and must decide what to scale</h2>
+  <h2>A municipal services authority runs three programmes and must decide what to scale</h2>
   <div class="cols cols-3">
-    <div class="card c-teal"><h4>Sayigh · صائغ</h4><p class="small mb0">Drafts permit decision letters. Rolled out in phases: five volunteer offices in week 10, then weeks 18, 26 and 40. Three offices start next year.</p></div>
-    <div class="card c-cyan"><h4>Mujib · مُجيب</h4><p class="small mb0">A citizen service chatbot. Applicants cannot be made to use it; a trial texted a link to a random half of 20,000 applicants.</p></div>
-    <div class="card c-purple"><h4>Manhal · منهل</h4><p class="small mb0">A data-sharing platform that pulls land and civil defence records. Every office must have it within a year. Not started.</p></div>
+    <div class="card c-teal"><h4>Permit-decision drafting assistant</h4><p class="small mb0">Drafts permit decision letters. Rolled out in phases: five volunteer offices in week 10, then weeks 18, 26 and 40. Three offices start next year.</p></div>
+    <div class="card c-cyan"><h4>Citizen service chatbot</h4><p class="small mb0">Applicants cannot be made to use it; a trial texted a link to a random half of 20,000 applicants.</p></div>
+    <div class="card c-purple"><h4>Data-sharing platform</h4><p class="small mb0">Pulls land and civil defence records. Every office must have it within a year. Not started.</p></div>
   </div>
   <p class="small mt">24 permit offices in four regions. A synthetic 52-week panel, three applicant groups: individuals, businesses, developers. The generator knows the truth, so every estimate can be checked.</p>
-  <aside class="notes"><p>Name the roles once: the deputy chief executive chairs the executive committee that will decide on Day 4; the director of permit offices owns Sayigh; the citizen channels manager owns Mujib; the data protection officer signs off the data terms; Nasaq Analytics is the vendor whose impact report you review on Day 4.</p><p>All data is synthetic, generated with a fixed seed. Nothing describes a real office, officer or citizen.</p></aside>
+  <aside class="notes"><p>Name the roles once: the deputy chief executive chairs the executive committee that will decide on Day 4; the director of permit offices owns the drafting assistant; the citizen channels manager owns the chatbot; the data protection officer signs off the data terms; an analytics vendor wrote the impact report you review on Day 4.</p><p>All data is synthetic, generated with a fixed seed. Nothing describes a real office, officer or citizen.</p></aside>
 </section>
 
 <!-- Session 1 -->
@@ -42,7 +42,7 @@
   <div class="flow">
     <div class="step c-navy"><b>Inputs</b>licences, hosting, training, review</div>
     <div class="arrow">→</div>
-    <div class="step c-teal"><b>Activities</b>Sayigh drafts; officers edit and sign</div>
+    <div class="step c-teal"><b>Activities</b>The drafting assistant drafts; officers edit and sign</div>
     <div class="arrow frag" data-frag="b">→</div>
     <div class="step c-cyan frag" data-frag="b"><b>Outputs</b>drafts, active officers, templates</div>
     <div class="arrow frag" data-frag="c">→</div>
@@ -50,7 +50,7 @@
     <div class="arrow frag" data-frag="d">→</div>
     <div class="step c-purple frag" data-frag="d"><b>Impact</b>correct decisions sooner, time for inspections</div>
   </div>
-  <div class="callout tip mt"><b>The test.</b> An outcome is visible without the tool's own logs. If only Sayigh can count it, it is an output.</div>
+  <div class="callout tip mt"><b>The test.</b> An outcome is visible without the tool's own logs. If only the drafting assistant can count it, it is an output.</div>
   <aside class="notes"><p>Press once per level. The Magenta Book, HM Treasury's evaluation guidance, uses the same chain under the name theory of change; the words differ between guides, the order does not. Sources: the Magenta Book (course sources).</p><p>Common failure: putting "officers trained" or "drafts generated" in outcomes. Ask: would a citizen notice?</p></aside>
 </section>
 
@@ -74,21 +74,21 @@
   <h2>An estimand names the number that would settle the claim</h2>
   <table class="t small">
     <tr><th>Part</th><th>C1, written as an estimand</th></tr>
-    <tr><td>Population</td><td>permit decisions in offices that adopted Sayigh</td></tr>
+    <tr><td>Population</td><td>permit decisions in offices that adopted the drafting assistant</td></tr>
     <tr><td>Unit</td><td>a decision</td></tr>
     <tr><td>Outcome</td><td>officer handling minutes</td></tr>
-    <tr><td>Contrast</td><td>with Sayigh against without, same offices and weeks</td></tr>
+    <tr><td>Contrast</td><td>with the drafting assistant against without, same offices and weeks</td></tr>
     <tr><td>Horizon</td><td>weeks 0 to 26 after adoption</td></tr>
     <tr><td>Summary</td><td>mean difference in minutes, and as a percentage</td></tr>
   </table>
-  <aside class="notes"><p>DS-303 taught estimands for policy questions. Here the input is a claim in a charter. One estimand per claim, written before any method is chosen: otherwise the method decides the question. The horizon matters for Sayigh: Day 3 shows the effect fades after eight weeks.</p></aside>
+  <aside class="notes"><p>DS-303 taught estimands for policy questions. Here the input is a claim in a charter. One estimand per claim, written before any method is chosen: otherwise the method decides the question. The horizon matters for the drafting assistant: Day 3 shows the effect fades after eight weeks.</p></aside>
 </section>
 
 <section class="slide" id="vague-claim" data-lo="LO1" data-label="Forty per cent of what">
   <div class="kicker">Reading a claim as an evaluator</div>
   <h2>"40% faster" has at least three readings, with different answers</h2>
   <div class="cols cols-3">
-    <div class="card c-teal"><h4>Officer minutes</h4><p class="small mb0">Time an officer spends on one decision. Sayigh acts here first.</p></div>
+    <div class="card c-teal"><h4>Officer minutes</h4><p class="small mb0">Time an officer spends on one decision. The drafting assistant acts here first.</p></div>
     <div class="card c-cyan"><h4>Citizen days</h4><p class="small mb0">Days from complete application to decision. Mostly queue and inspections.</p></div>
     <div class="card c-coral"><h4>Drafting only</h4><p class="small mb0">Minutes spent writing the letter, not reviewing it. Not logged anywhere.</p></div>
   </div>
@@ -104,7 +104,7 @@
     <tr><td>C1 minutes</td><td>yes</td><td>case management system, by office and week</td></tr>
     <tr><td>C2 days</td><td>yes</td><td>case management system</td></tr>
     <tr><td>C3 quality</td><td>partly</td><td>returns are logged; quality needs a blind review</td></tr>
-    <tr><td>C4 use</td><td>yes, but an output</td><td>Sayigh logs</td></tr>
+    <tr><td>C4 use</td><td>yes, but an output</td><td>Drafting-assistant logs</td></tr>
     <tr><td>C5 money</td><td>partly</td><td>a value case built on C1 and C3 (Day 4)</td></tr>
   </table>
   <aside class="notes"><p>The answer key of Lab 1.1, step 4. Participants often mark C5 "yes" because the finance directorate has costs; the benefit side does not exist until C1 and C3 are estimated.</p></aside>
@@ -114,20 +114,20 @@
   <div class="kicker">Checkpoint</div>
   <h2>Where does it go in the logic model?</h2>
   <div class="quiz" data-type="single" data-lo="LO1">
-    <p class="lead">The monthly report of the director of permit offices says "officers used Sayigh in 31,000 decisions this quarter". Where does that number belong in Sayigh's logic model?</p>
+    <p class="lead">The monthly report of the director of permit offices says "officers used the drafting assistant in 31,000 decisions this quarter". Where does that number belong in the drafting assistant's logic model?</p>
     <div class="opts">
-      <div class="opt" data-why="Treats heavy use as proof of change: a decision can be drafted with Sayigh and take just as long">An outcome: decisions got faster</div>
+      <div class="opt" data-why="Treats heavy use as proof of change: a decision can be drafted with the drafting assistant and take just as long">An outcome: decisions got faster</div>
       <div class="opt" data-ok>An output: what the programme produced</div>
-      <div class="opt" data-why="Confuses the purpose of the Authority with a count of tool use">Impact: citizens are better served</div>
+      <div class="opt" data-why="Confuses the purpose of the authority with a count of tool use">Impact: citizens are better served</div>
       <div class="opt" data-why="Mixes up resources spent with what was done with them">An input: the licences at work</div>
     </div>
     <div class="callout tip why"><b>Why.</b> A count of use is produced by the programme and visible only in its logs; it says nothing about time, quality or cost.</div>
   </div>
-  <aside class="notes"><p>Answer: B. If many choose A, go back to the test on the logic model slide: would anyone outside Sayigh's logs notice?</p></aside>
+  <aside class="notes"><p>Answer: B. If many choose A, go back to the test on the logic model slide: would anyone outside the drafting assistant's logs notice?</p></aside>
 </section>
 
 <section class="slide lab" id="lab-1-1" data-auto="lab" data-lab="1.1">
-  <aside class="notes"><p>AI-off lab: the logic model is assessed without AI assistance, so assistants stay closed. Walk the room during step 3: the common gap is a contrast written as "after against before", which is not a contrast with and without Sayigh for the same weeks. The solution saves artifacts/logic_model.json.</p></aside>
+  <aside class="notes"><p>AI-off lab: the logic model is assessed without AI assistance, so assistants stay closed. Walk the room during step 3: the common gap is a contrast written as "after against before", which is not a contrast with and without the drafting assistant for the same weeks. The solution saves artifacts/logic_model.json.</p></aside>
 </section>
 
 <!-- Session 2 -->
@@ -138,13 +138,13 @@
   <div class="kicker">Lab 1.2, step 1</div>
   <h2>Every count on the vendor dashboard tripled; none says anything got better</h2>
   <table class="t">
-    <tr><th>Count, whole Authority</th><th class="num">Weeks 1 to 26</th><th class="num">Weeks 27 to 52</th></tr>
+    <tr><th>Count, whole authority</th><th class="num">Weeks 1 to 26</th><th class="num">Weeks 27 to 52</th></tr>
     <tr><td>Drafts generated</td><td class="num">12,434</td><td class="num">40,396</td></tr>
     <tr><td>Logins</td><td class="num">7,108</td><td class="num">22,692</td></tr>
     <tr><td>Templates used</td><td class="num">7,456</td><td class="num">24,195</td></tr>
     <tr><td>Chat prompts</td><td class="num">29,898</td><td class="num">96,985</td></tr>
   </table>
-  <aside class="notes"><p>From the solution run of Lab 1.2, full mode. The counts grow because more offices adopted in the second half: that is all they can show. Training hours fell (1,002 to 324) for the same reason. Ask: which of these would fall if Sayigh made decisions worse?</p></aside>
+  <aside class="notes"><p>From the solution run of Lab 1.2, full mode. The counts grow because more offices adopted in the second half: that is all they can show. Training hours fell (1,002 to 324) for the same reason. Ask: which of these would fall if the drafting assistant made decisions worse?</p></aside>
 </section>
 
 <section class="slide" id="four-kinds" data-lo="LO1" data-label="Four kinds">
@@ -175,13 +175,13 @@
   <div class="kicker">Lab 1.2, step 3</div>
   <h2>Returns fell for businesses and rose for individual applicants</h2>
   <table class="t">
-    <tr><th>Returned within 30 days</th><th class="num">Office-weeks without Sayigh</th><th class="num">With Sayigh</th></tr>
+    <tr><th>Returned within 30 days</th><th class="num">Office-weeks without the drafting assistant</th><th class="num">With the drafting assistant</th></tr>
     <tr><td>Business</td><td class="num">6.4%</td><td class="num">4.3%</td></tr>
     <tr><td>Developer</td><td class="num">9.2%</td><td class="num">7.6%</td></tr>
     <tr class="hl"><td>Individual</td><td class="num">10.5%</td><td class="num">13.0%</td></tr>
   </table>
-  <div class="callout note mt"><b>Not yet an effect.</b> Offices with Sayigh differ from offices without it. Day 3 estimates the effect properly.</div>
-  <aside class="notes"><p>Raw comparison from Lab 1.2. It is the first sign of the harm Day 3, Session 3 finds: Sayigh's templates fit business applications and misfit individual ones. Keep the warning on screen: this table compares different offices.</p></aside>
+  <div class="callout note mt"><b>Not yet an effect.</b> Offices with the drafting assistant differ from offices without it. Day 3 estimates the effect properly.</div>
+  <aside class="notes"><p>Raw comparison from Lab 1.2. It is the first sign of the harm Day 3, Session 3 finds: the drafting assistant's templates fit business applications and misfit individual ones. Keep the warning on screen: this table compares different offices.</p></aside>
 </section>
 
 <section class="slide" id="rework-cost" data-lo="LO1" data-label="Value">
@@ -210,7 +210,7 @@
     <tr><td>Return rate, by group</td><td>quality</td><td>C3</td><td>case management</td><td>quality unit</td></tr>
     <tr><td>Blind-rated quality</td><td>quality</td><td>C3</td><td>blind review</td><td>programme evaluation</td></tr>
     <tr><td>Cost per 100 decisions</td><td>value</td><td>C5</td><td>case management, finance</td><td>finance directorate</td></tr>
-    <tr><td>Weekly active officers</td><td>activity</td><td>C4</td><td>Sayigh logs</td><td>vendor, to the data office</td></tr>
+    <tr><td>Weekly active officers</td><td>activity</td><td>C4</td><td>Drafting-assistant logs</td><td>vendor, to the data office</td></tr>
   </table>
   <aside class="notes"><p>The solution's table. An owner keeps the definition stable and answers for the number. The activity measure stays, labelled as an output: the committee does want to know whether the tool is used. The NDMO Data Management and Personal Data Protection Standards give data ownership its own controls; the course does not restate them.</p></aside>
 </section>
@@ -230,7 +230,7 @@
   <div class="kicker">Checkpoint</div>
   <h2>Which pair of measures should C1 report?</h2>
   <div class="quiz" data-type="single" data-lo="LO1">
-    <p class="lead">The deputy chief executive asks for two numbers on Sayigh's claim C1, faster decisions, for the quarterly review. Which pair gives him the claim without rewarding careless speed?</p>
+    <p class="lead">The deputy chief executive asks for two numbers on the drafting assistant's claim C1, faster decisions, for the quarterly review. Which pair gives him the claim without rewarding careless speed?</p>
     <div class="opts">
       <div class="opt" data-why="Treats use as speed: drafts count the tool's activity, not the time a decision takes">Drafts generated and minutes per decision</div>
       <div class="opt" data-why="Relies on what officers feel, which runs well above what the logs show">Survey minutes saved and satisfaction</div>
@@ -259,9 +259,9 @@
       <li>Two trained raters score each letter on a four-point rubric.</li>
       <li>Raters never see how a letter was drafted, or which office wrote it.</li>
     </ul>
-    <div class="card c-coral"><h4>Why blind</h4><p class="small mb0">A rater who knows a letter came from Sayigh rates their expectation of Sayigh along with the letter.</p></div>
+    <div class="card c-coral"><h4>Why blind</h4><p class="small mb0">A rater who knows a letter came from the drafting assistant rates their expectation of the drafting assistant along with the letter.</p></div>
   </div>
-  <aside class="notes"><p>Blinding is the same idea as in a clinical trial: the person measuring must not know the arm. Here the hard part is practical: Sayigh's letters carry a template footer and draft identifiers. The plan removes them.</p></aside>
+  <aside class="notes"><p>Blinding is the same idea as in a clinical trial: the person measuring must not know the arm. Here the hard part is practical: the drafting assistant's letters carry a template footer and draft identifiers. The plan removes them.</p></aside>
 </section>
 
 <section class="slide" id="rating-plan" data-lo="LO1" data-label="The plan">
@@ -270,7 +270,7 @@
   <table class="t small">
     <tr><th>Part</th><th>In the solution</th></tr>
     <tr><td>Sample</td><td>120 decisions a quarter, at random, drawn by the quality unit</td></tr>
-    <tr><td>Strata</td><td>office, applicant group, drafted with Sayigh or by hand</td></tr>
+    <tr><td>Strata</td><td>office, applicant group, drafted with the drafting assistant or by hand</td></tr>
     <tr><td>Rubric</td><td>1 wrong or no legal basis; 2 reasons incomplete; 3 complete, minor wording; 4 right, complete, clear</td></tr>
     <tr><td>Blinding</td><td>office, officer, template footer and draft identifiers removed; one letter style</td></tr>
     <tr><td>Agreement</td><td>weighted kappa every batch; below 0.6 triggers calibration</td></tr>
@@ -309,9 +309,9 @@ kappa = (po - pe) / (1 - pe)</code></pre>
 
 <section class="slide" id="unblinded" data-lo="LO1" data-label="Blind or not">
   <div class="kicker">Lab 1.3, step 4</div>
-  <h2>The manager who knew rated Sayigh letters higher than the blind raters did</h2>
+  <h2>The manager who knew rated assistant-drafted letters higher than the blind raters did</h2>
   <div class="bars">
-    <div class="row"><span>Blind raters, Sayigh minus by hand</span><div class="bar c-teal" style="--w:62%"></div><span class="val">+0.50 points</span></div>
+    <div class="row"><span>Blind raters, assistant-drafted minus by hand</span><div class="bar c-teal" style="--w:62%"></div><span class="val">+0.50 points</span></div>
     <div class="row"><span>Manager, unblinded</span><div class="bar c-coral" style="--w:100%"></div><span class="val">+0.80 points</span></div>
   </div>
   <p class="small mt">The same 40 letters. The vendor's report quotes the manager's number.</p>
@@ -407,17 +407,17 @@ kappa = (po - pe) / (1 - pe)</code></pre>
   <h2>Report both numbers; let the logs decide the claim</h2>
   <div class="cols cols-2">
     <div class="card c-teal"><h4>The logs</h4><p class="small mb0">Decide C1 and feed the value case.</p></div>
-    <div class="card c-purple"><h4>The survey</h4><p class="small mb0">Says how officers experience Sayigh, which predicts whether they keep using it.</p></div>
+    <div class="card c-purple"><h4>The survey</h4><p class="small mb0">Says how officers experience the drafting assistant, which predicts whether they keep using it.</p></div>
   </div>
   <div class="callout warn mt"><b>Never multiply survey minutes by officer cost.</b> The vendor's value claim on Day 4 does exactly that.</div>
-  <aside class="notes"><p>Bridge to Day 4: R2 and R7 of the Nasaq report rest on the survey and a before-after comparison. The participants will grade them.</p></aside>
+  <aside class="notes"><p>Bridge to Day 4: R2 and R7 of the vendor's report rest on the survey and a before-after comparison. The participants will grade them.</p></aside>
 </section>
 
 <section class="slide" id="check-perceived" data-lo="LO1">
   <div class="kicker">Checkpoint</div>
   <h2>Which number goes into the value case?</h2>
   <div class="quiz" data-type="single" data-lo="LO1">
-    <p class="lead">The citizen channels manager's team surveyed Mujib's users: they say the chatbot saves them a 20-minute call. The contact centre logs show fewer calls from applicants randomly encouraged to use it than from the others. Which belongs in the value case?</p>
+    <p class="lead">The citizen channels manager's team surveyed the chatbot's users: they say the chatbot saves them a 20-minute call. The contact centre logs show fewer calls from applicants randomly encouraged to use it than from the others. Which belongs in the value case?</p>
     <div class="opts">
       <div class="opt" data-why="Takes the users' memory as a measurement, when self-reports run well above logs">20 minutes per user, from the survey</div>
       <div class="opt" data-why="Averages a belief with a measurement, which keeps half the bias">The mean of the survey and the logs</div>
@@ -441,16 +441,16 @@ kappa = (po - pe) / (1 - pe)</code></pre>
     <div class="card c-coral"><h4>Four kinds of measure</h4><p class="small mb0">Activity, speed, quality, value. Speed always travels with quality.</p></div>
     <div class="card c-purple"><h4>Measured over felt</h4><p class="small mb0">Blind ratings and logs decide; surveys describe experience.</p></div>
   </div>
-  <aside class="notes"><p>Ask each table for the one measure they would add to Sayigh's table. Collect two answers.</p></aside>
+  <aside class="notes"><p>Ask each table for the one measure they would add to the drafting assistant's table. Collect two answers.</p></aside>
 </section>
 
 <section class="slide dark" id="next" data-label="Next">
   <div class="kicker">Tomorrow</div>
-  <h2>Design before the rollout: Manhal has not started yet</h2>
+  <h2>Design before the rollout: the data-sharing platform has not started yet</h2>
   <ul class="bullets">
-    <li>Read the Manhal paragraph in <code>labs/data/programme_briefs.md</code>.</li>
+    <li>Read the paragraph on the data-sharing platform in <code>labs/data/programme_briefs.md</code>.</li>
     <li>Refresh power by simulation (DS-302): Day 2 simulates a stepped-wedge trial.</li>
     <li>Bring one question: what would you want fixed before a rollout starts?</li>
   </ul>
-  <aside class="notes"><p>The guided self-study for tonight is the Manhal paragraph and a re-run of a power simulation from DS-302 if anyone needs it.</p></aside>
+  <aside class="notes"><p>The guided self-study for tonight is the paragraph on the data-sharing platform and a re-run of a power simulation from DS-302 if anyone needs it.</p></aside>
 </section>

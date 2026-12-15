@@ -1,5 +1,5 @@
 <section class="slide title" id="title" data-auto="title">
-  <aside class="notes"><p>Three days produced estimates. Today turns them into a decision: what Sayigh is worth, one screen for the committee, a verdict on the vendor's report, and a brief with one recommendation. Ask the room for their lift sentences from yesterday; keep two on the board and come back to them in Session 4.</p></aside>
+  <aside class="notes"><p>Three days produced estimates. Today turns them into a decision: what the permit-decision drafting assistant is worth, one screen for the committee, a verdict on the vendor's report, and a brief with one recommendation. Ask the room for their lift sentences from yesterday; keep two on the board and come back to them in Session 4.</p></aside>
 </section>
 
 <section class="slide" id="agenda" data-auto="agenda">
@@ -10,9 +10,9 @@
   <div class="kicker">Review of Day 3</div>
   <h2>Which number goes into next year's value case?</h2>
   <div class="quiz" data-type="single" data-lo="LO3">
-    <p class="lead">Sayigh saved about 7.8 minutes a decision in its first eight weeks and about 6 afterwards. The vendor measured the pilot's first six weeks. Which effect should a value case for next year use?</p>
+    <p class="lead">The drafting assistant saved about 7.8 minutes a decision in its first eight weeks and about 6 afterwards. The vendor measured the pilot's first six weeks. Which effect should a value case for next year use?</p>
     <div class="opts">
-      <div class="opt" data-why="Takes the novelty weeks as the year, the same mistake as the vendor's report">7.8 minutes, what Sayigh can do</div>
+      <div class="opt" data-why="Takes the novelty weeks as the year, the same mistake as the vendor's report">7.8 minutes, what the drafting assistant can do</div>
       <div class="opt" data-ok>About 6 minutes, the effect after the first weeks</div>
       <div class="opt" data-why="Averages two periods as if they lasted equally long, when next year has no novelty weeks in 21 offices">6.9 minutes, the midpoint</div>
       <div class="opt" data-why="Uses the before-after change of the pilot, which still contains the drift every office shared">9.5 minutes, the pilot's own change</div>
@@ -27,8 +27,8 @@
 <section class="slide section" id="s1" data-auto="section" data-session="1"></section>
 
 <section class="slide" id="three-promises" data-lo="LO4" data-label="Three numbers">
-  <div class="kicker">What Sayigh is worth</div>
-  <h2>Three numbers for Sayigh's yearly value, and only one has a range</h2>
+  <div class="kicker">What the drafting assistant is worth</div>
+  <h2>Three numbers for the drafting assistant's yearly value, and only one has a range</h2>
   <div class="cols cols-3">
     <div class="stat"><div class="big">SAR 6.0 m</div><div class="lbl">the charter's promise, claim C5</div></div>
     <div class="stat"><div class="big">SAR 3.4 m</div><div class="lbl">the vendor's report, claim R7: 18% of officer time at 24 offices</div></div>
@@ -45,14 +45,14 @@
     <tr><th>Input</th><th>Value</th><th>Source</th></tr>
     <tr><td>Decisions a year, 24 offices</td><td>140,511</td><td>case system</td></tr>
     <tr><td>Effect, minutes per decision</td><td>400 bootstrap draws, around -5.9</td><td>Lab 3.2</td></tr>
-    <tr><td>Decisions drafted with Sayigh</td><td>77%, weeks 8+ after go-live</td><td>Sayigh logs</td></tr>
+    <tr><td>Decisions drafted with the drafting assistant</td><td>77%, weeks 8+ after go-live</td><td>Drafting-assistant logs</td></tr>
     <tr><td>Saved minutes that go to other work</td><td>60% to 100%, most likely 80%</td><td>owner's judgement</td></tr>
     <tr><td>Returns by applicant group</td><td>estimate and interval</td><td>Lab 3.3</td></tr>
     <tr><td>Officer minute; a return</td><td>SAR 2.6; SAR 180</td><td>charter</td></tr>
     <tr><td>Licence, integration, blind review</td><td>SAR 1.63 m a year</td><td>charter</td></tr>
   </table>
   <div class="callout tip mt"><b>Why it matters.</b> A saved minute is worth SAR 2.6 only if it goes to other work.</div>
-  <aside class="notes"><p>Training (SAR 900 per officer) is spent already for 21 offices: a decision about next year counts next year's costs only. The redeployment range is a judgement: say whose, in the brief. A saved minute is worth SAR 2.6 only if it is spent on other work.</p><p>Scope: the case values a year of Sayigh in all 24 offices, as the licence covers. If a participant asks about the three offices not yet on it, their one-off training is small next to the SAR 1.63 m and is left out; the recommendation still decides on those three separately.</p></aside>
+  <aside class="notes"><p>Training (SAR 900 per officer) is spent already for 21 offices: a decision about next year counts next year's costs only. The redeployment range is a judgement: say whose, in the brief. A saved minute is worth SAR 2.6 only if it is spent on other work.</p><p>Scope: the case values a year of the drafting assistant in all 24 offices, as the licence covers. If a participant asks about the three offices not yet on it, their one-off training is small next to the SAR 1.63 m and is left out; the recommendation still decides on those three separately.</p></aside>
 </section>
 
 <section class="slide" id="value-formula" data-lo="LO4" data-label="The model">
@@ -60,7 +60,7 @@
   <h2>Draw every uncertain input together, and compute the year many times</h2>
   <pre class="code" data-file="Lab 4.1"><code class="language-python">eff = rng.choice(EFFECT_DRAWS, n)              # minutes, from the bootstrap
 red = rng.triangular(0.6, 0.8, 1.0, n)         # share of time redeployed
-use = rng.normal(0.77, 0.04, n).clip(0, 1)     # share drafted with Sayigh
+use = rng.normal(0.77, 0.04, n).clip(0, 1)     # share drafted with the drafting assistant
 benefit = decisions * -eff * (use / 0.77) * red * 2.6
 returns = sum(d_g * rng.normal(est_g, sd_g, n) * 180 for each group g)
 net = benefit - returns - 1_630_000</code></pre>
@@ -72,7 +72,7 @@ net = benefit - returns - 1_630_000</code></pre>
   <div class="kicker">Lab 4.1, steps 2 and 3</div>
   <h2>As it is, a year pays back about half the time; fixing one harm makes it very likely</h2>
   <figure class="figure">
-    <img src="../assets/sayigh_value_case.png" alt="Two histograms of one year's net value in SAR million: as is, centred near zero from about -1.0 to +1.2; with the individual applicants' templates fixed, shifted right by about 0.3 million, with most of its mass above zero" width="700">
+    <img src="../assets/drafting_value_case.png" alt="Two histograms of one year's net value in SAR million: as is, centred near zero from about -1.0 to +1.2; with the individual applicants' templates fixed, shifted right by about 0.3 million, with most of its mass above zero" width="700">
     <figcaption>20,000 simulated years. As is: median SAR +0.02 m, P(break even) 53%. Templates fixed: 91%.</figcaption>
   </figure>
   <p class="small mt-s"><b>P(break even)</b>, the probability of breaking even: the share of simulated years whose net value is zero or more.</p>
@@ -83,12 +83,12 @@ net = benefit - returns - 1_630_000</code></pre>
   <div class="kicker">Lab 4.1, step 4</div>
   <h2>At 87% use, a year pays back four times in five</h2>
   <div class="cols cols-3">
-    <div class="stat"><div class="big">77%</div><div class="lbl">decisions drafted with Sayigh now</div></div>
+    <div class="stat"><div class="big">77%</div><div class="lbl">decisions drafted with the drafting assistant now</div></div>
     <div class="stat"><div class="big">76%</div><div class="lbl">use at which a year pays back half the time</div></div>
     <div class="stat"><div class="big">87%</div><div class="lbl">use for four years in five</div></div>
   </div>
   <div class="callout tip mt"><b>A lever, not a forecast.</b> The committee can set a use target and buy a known chance of paying back.</div>
-  <aside class="notes"><p>The charter promised 90% of officers using Sayigh weekly; that is a different measure (officers, not decisions). Use 87% of decisions as the condition in the brief.</p></aside>
+  <aside class="notes"><p>The charter promised 90% of officers using the drafting assistant weekly; that is a different measure (officers, not decisions). Use 87% of decisions as the condition in the brief.</p></aside>
 </section>
 
 <section class="slide" id="dvr" data-lo="LO4" data-label="National references">
@@ -106,7 +106,7 @@ net = benefit - returns - 1_630_000</code></pre>
   <div class="kicker">Checkpoint</div>
   <h2>What should you tell the committee?</h2>
   <div class="quiz" data-type="single" data-lo="LO4">
-    <p class="lead">Mujib's value case gives a median net value of SAR 0.4 million a year, with 30% of simulated years below zero. The deputy chief executive asks whether Mujib pays for itself. What is the best answer?</p>
+    <p class="lead">The citizen service chatbot's value case gives a median net value of SAR 0.4 million a year, with 30% of simulated years below zero. The deputy chief executive asks whether the chatbot pays for itself. What is the best answer?</p>
     <div class="opts">
       <div class="opt" data-why="Reports the median as if it were certain, hiding the years that lose money">Yes, it earns SAR 0.4 million a year</div>
       <div class="opt" data-why="Treats any chance of loss as a failure, when most simulated years pay back">No, it can lose money</div>
@@ -135,7 +135,7 @@ net = benefit - returns - 1_630_000</code></pre>
       <li>Logins and satisfaction: from volunteers.</li>
       <li>Minutes saved, as officers reported them: more than twice what the logs show.</li>
     </ul>
-    <div class="card c-coral"><h4>The committee's question</h4><p class="small mb0">Keep Sayigh as it is, keep it with conditions, or stop it?</p></div>
+    <div class="card c-coral"><h4>The committee's question</h4><p class="small mb0">Keep the drafting assistant as it is, keep it with conditions, or stop it?</p></div>
   </div>
   <div class="callout warn mt"><b>In plain words.</b> Activity counts how much the tool is used. It can rise while decisions get no faster and no better.</div>
   <aside class="notes"><p>Day 1 separated activity, speed, quality and value. A view for leadership shows the measures that bear on its decision, and says how sure we are about each.</p></aside>
@@ -148,7 +148,7 @@ net = benefit - returns - 1_630_000</code></pre>
     <div class="stat"><div class="big">-10%</div><div class="lbl">officer time per decision; target -40%</div></div>
     <div class="stat"><div class="big">+2.6</div><div class="lbl">points of returns, individual applicants</div></div>
     <div class="stat"><div class="big">53%</div><div class="lbl">chance a year pays back</div></div>
-    <div class="stat"><div class="big">77%</div><div class="lbl">decisions drafted with Sayigh; promised 90%</div></div>
+    <div class="stat"><div class="big">77%</div><div class="lbl">decisions drafted with the drafting assistant; promised 90%</div></div>
   </div>
   <div class="callout note mt"><b>One number each</b> for speed, quality, value and use. A point is one percentage point of the return rate.</div>
   <aside class="notes"><p>Speed, quality for the harmed group, value and use: one each. Use is the only activity measure on the screen, because the value case depends on it and the committee can act on it.</p></aside>
@@ -158,10 +158,10 @@ net = benefit - returns - 1_630_000</code></pre>
   <div class="kicker">Lab 4.2, the screen</div>
   <h2>One screen: the counterfactual line, the target, who pays, and the odds</h2>
   <figure class="figure">
-    <img src="../assets/sayigh_programme_view.png" alt="Dashboard of four panels under four headline numbers: observed minutes per decision falling below a dashed line of estimated minutes without Sayigh from week 10 on; the effect at -10% with a short interval far from the -40% target and the -18% vendor claim; returns by group with individual applicants above zero in red; a histogram of net value centred on zero" width="820">
+    <img src="../assets/drafting_programme_view.png" alt="Dashboard of four panels under four headline numbers: observed minutes per decision falling below a dashed line of estimated minutes without the drafting assistant from week 10 on; the effect at -10% with a short interval far from the -40% target and the -18% vendor claim; returns by group with individual applicants above zero in red; a histogram of net value centred on zero" width="820">
   </figure>
-  <p class="small mt-s"><b>Counterfactual:</b> what would have happened without Sayigh. The dashed line estimates it.</p>
-  <aside class="notes"><p>Walk it top-left to bottom-right. The dashed line is the estimated minutes without Sayigh: observed minus the event-time effect for each office-week. Vertical dotted lines mark the four waves. Ask: what would the deputy chief executive look at first? Usually the target panel.</p></aside>
+  <p class="small mt-s"><b>Counterfactual:</b> what would have happened without the drafting assistant. The dashed line estimates it.</p>
+  <aside class="notes"><p>Walk it top-left to bottom-right. The dashed line is the estimated minutes without the drafting assistant: observed minus the event-time effect for each office-week. Vertical dotted lines mark the four waves. Ask: what would the deputy chief executive look at first? Usually the target panel.</p></aside>
 </section>
 
 <section class="slide" id="counterfactual" data-lo="LO6" data-label="Counterfactual line">
@@ -170,13 +170,13 @@ net = benefit - returns - 1_630_000</code></pre>
   <div class="cols cols-2">
     <ul class="bullets">
       <li>All offices fell from 58.7 to 47.4 minutes over the year.</li>
-      <li>Without Sayigh: 51.8 by weeks 49 to 52.</li>
-      <li>Sayigh's part: <b>4.5 minutes</b>; the rest is the case system maturing.</li>
+      <li>Without the drafting assistant: 51.8 by weeks 49 to 52.</li>
+      <li>The drafting assistant's part: <b>4.5 minutes</b>; the rest is the case system maturing.</li>
     </ul>
     <div class="card c-purple"><h4>A line, not a sentence</h4><p class="small mb0">A trend chart without the counterfactual line invites the before-after reading the committee will make anyway.</p></div>
   </div>
-  <p class="small mt"><b>Drift</b> is the change that every office shared, with or without Sayigh.</p>
-  <aside class="notes"><p>The gap at the end of the year is smaller than the effect per treated office because three offices never had Sayigh and four only from week 40. Most of the year's fall is drift that every office shared.</p></aside>
+  <p class="small mt"><b>Drift</b> is the change that every office shared, with or without the drafting assistant.</p>
+  <aside class="notes"><p>The gap at the end of the year is smaller than the effect per treated office because three offices never had the drafting assistant and four only from week 40. Most of the year's fall is drift that every office shared.</p></aside>
 </section>
 
 <section class="slide" id="view-rules" data-lo="LO6" data-label="Rules">
@@ -193,14 +193,14 @@ net = benefit - returns - 1_630_000</code></pre>
 
 <section class="slide" id="check-view" data-lo="LO6">
   <div class="kicker">Checkpoint</div>
-  <h2>What should Manhal's screen show first?</h2>
+  <h2>What should the data-sharing platform's screen show first?</h2>
   <div class="quiz" data-type="single" data-lo="LO6">
-    <p class="lead">Manhal's first quarterly view must help the committee decide whether to continue its rollout. Which headline belongs at the top?</p>
+    <p class="lead">The data-sharing platform's first quarterly view must help the committee decide whether to continue its rollout. Which headline belongs at the top?</p>
     <div class="opts">
-      <div class="opt" data-why="Shows activity, which grows with the rollout whatever happens to decisions">Records pulled through Manhal this quarter</div>
+      <div class="opt" data-why="Shows activity, which grows with the rollout whatever happens to decisions">Records pulled through the data-sharing platform this quarter</div>
       <div class="opt" data-ok>Change in days to decision for files needing other agencies' records, with its interval</div>
-      <div class="opt" data-why="Uses a perceived gain from staff, not a measured one">Share of officers who say Manhal saves them time</div>
-      <div class="opt" data-why="Shows the fall in all offices, which mixes Manhal with drift">Days to decision this quarter against last</div>
+      <div class="opt" data-why="Uses a perceived gain from staff, not a measured one">Share of officers who say the data-sharing platform saves them time</div>
+      <div class="opt" data-why="Shows the fall in all offices, which mixes the data-sharing platform with drift">Days to decision this quarter against last</div>
     </div>
     <div class="callout tip why"><b>Why.</b> The headline is the outcome of the claim, estimated against a counterfactual, with its uncertainty.</div>
   </div>
@@ -253,7 +253,7 @@ net = benefit - returns - 1_630_000</code></pre>
   <div class="kicker">Lab 4.3, step 3</div>
   <h2>Re-run from the data, both partly supported claims shrink</h2>
   <div class="cols cols-2">
-    <div class="card c-teal"><h4>R1 · speed</h4><p class="small mb0">Before-after in the pilot: -18%. Minus the change in offices without Sayigh: <b>-16%</b>, still in the pilot's first weeks. All offices over the year: about -10%.</p></div>
+    <div class="card c-teal"><h4>R1 · speed</h4><p class="small mb0">Before-after in the pilot: -18%. Minus the change in offices without the drafting assistant: <b>-16%</b>, still in the pilot's first weeks. All offices over the year: about -10%.</p></div>
     <div class="card c-coral"><h4>R4 · quality</h4><p class="small mb0">Manager, who knew: +0.8 points. Blind raters, who did not know: <b>+0.5</b>, on 40 decisions, at the edge of chance.</p></div>
   </div>
   <div class="callout tip mt"><b>Why it matters.</b> A re-run replaces an argument with a number.</div>
@@ -269,7 +269,7 @@ net = benefit - returns - 1_630_000</code></pre>
     <li>What the report cannot show, and why, in one paragraph.</li>
     <li>What to do instead.</li>
   </ol>
-  <p class="small mt">At most 200 words; the lab's model memo has 177.</p>
+  <p class="small mt">At most 200 words; the lab's model memo has 192.</p>
   <aside class="notes"><p>A memo to an executive is read from the top until the reader stops. Put the decision first, the evidence second, the method last.</p></aside>
 </section>
 
@@ -277,7 +277,7 @@ net = benefit - returns - 1_630_000</code></pre>
   <div class="kicker">Checkpoint</div>
   <h2>How would you grade this claim?</h2>
   <div class="quiz" data-type="single" data-lo="LO5">
-    <p class="lead">An internal report on Mujib says: "Applicants who used Mujib had 40% fewer incomplete applications than those who did not." Mujib's use was voluntary. What is the main flaw?</p>
+    <p class="lead">An internal report on the chatbot says: "Applicants who used the chatbot had 40% fewer incomplete applications than those who did not." The chatbot's use was voluntary. What is the main flaw?</p>
     <div class="opts">
       <div class="opt" data-why="Names a flaw of trend claims, when this one compares two groups at the same time">Before and after with no comparison</div>
       <div class="opt" data-why="Applies to a survey; incomplete applications are recorded by the system">Self-report as measurement</div>
@@ -290,7 +290,7 @@ net = benefit - returns - 1_630_000</code></pre>
 </section>
 
 <section class="slide lab" id="lab-4-3" data-auto="lab" data-lab="4.3">
-  <aside class="notes"><p>Ask participants to read the report on paper first and mark it before opening the notebook. The self-check accepts any codes as long as the main flaw of each claim is among them. Common error in the re-run: comparing the pilot with all other offices instead of those without Sayigh in weeks 12 to 17.</p></aside>
+  <aside class="notes"><p>Ask participants to read the report on paper first and mark it before opening the notebook. The self-check accepts any codes as long as the main flaw of each claim is among them. Common error in the re-run: comparing the pilot with all other offices instead of those without the drafting assistant in weeks 12 to 17.</p></aside>
 </section>
 
 <!-- Session 4 -->
@@ -303,7 +303,7 @@ net = benefit - returns - 1_630_000</code></pre>
   <div class="cols cols-21">
     <ol class="bullets">
       <li>Rewrite the templates for individual applicants within 8 weeks; confirm in the next blind review.</li>
-      <li>Raise decisions drafted with Sayigh from 77% to 87% by the end of next quarter.</li>
+      <li>Raise decisions drafted with the drafting assistant from 77% to 87% by the end of next quarter.</li>
       <li>Decide on the last three offices at the next quarterly review, against both targets.</li>
     </ol>
     <div class="stat"><div class="big">Continue</div><div class="lbl">in the 21 offices, with three conditions</div></div>
@@ -330,11 +330,11 @@ net = benefit - returns - 1_630_000</code></pre>
   <h2>Say probabilities in words from one fixed scale</h2>
   <table class="t small">
     <tr><th>Statement</th><th class="num">Probability</th><th>In words</th></tr>
-    <tr><td>Sayigh saves officer time</td><td class="num">100%</td><td>almost certain</td></tr>
+    <tr><td>The drafting assistant saves officer time</td><td class="num">100%</td><td>almost certain</td></tr>
     <tr><td>Individual applicants get more returns</td><td class="num">98%</td><td>almost certain</td></tr>
     <tr><td>A year pays back once the templates are fixed</td><td class="num">91%</td><td>very likely</td></tr>
     <tr><td>A year pays back as it is</td><td class="num">53%</td><td>about as likely as not</td></tr>
-    <tr><td>Sayigh saves 40% of officer time</td><td class="num">0%</td><td>almost certainly not</td></tr>
+    <tr><td>The drafting assistant saves 40% of officer time</td><td class="num">0%</td><td>almost certainly not</td></tr>
   </table>
   <p class="small mt">Scale: almost certain 95%+, very likely 80%+, likely 60%+, about as likely as not 40%+, unlikely 20%+, very unlikely 5%+.</p>
   <div class="callout tip mt"><b>Why it matters.</b> A fixed scale stops "likely" from meaning 55% in one paragraph and 90% in the next.</div>
@@ -355,7 +355,7 @@ net = benefit - returns - 1_630_000</code></pre>
     <div class="arrow">→</div>
     <div class="step c-purple"><b>The ask</b>what to decide today</div>
   </div>
-  <p class="small mt">About 130 words a minute: at most 390 words. The model script has 297.</p>
+  <p class="small mt">About 130 words a minute: at most 390 words. The model script has 307.</p>
   <aside class="notes"><p>Rehearsal in pairs, with a timer: the partner checks four things (first sentence, the three numbers, words for probabilities, the ask), then they swap. Three minutes of rehearsal is short; the point is to hear it once aloud.</p></aside>
 </section>
 
@@ -363,9 +363,9 @@ net = benefit - returns - 1_630_000</code></pre>
   <div class="kicker">The capstone</div>
   <h2>Pick one programme, fix the plan, then receive the data</h2>
   <div class="cols cols-3">
-    <div class="card c-teal"><h4>Sayigh</h4><p class="small mb0">A new seed of the phased rollout: estimate, sensitivity, value case.</p></div>
-    <div class="card c-cyan"><h4>Mujib</h4><p class="small mb0">A new encouragement trial: complier effect and its value.</p></div>
-    <div class="card c-coral"><h4>Manhal</h4><p class="small mb0">Design the rollout, then analyse its first year.</p></div>
+    <div class="card c-teal"><h4>Drafting assistant</h4><p class="small mb0">A new seed of the phased rollout: estimate, sensitivity, value case.</p></div>
+    <div class="card c-cyan"><h4>Chatbot</h4><p class="small mb0">A new encouragement trial: complier effect and its value.</p></div>
+    <div class="card c-coral"><h4>Data-sharing platform</h4><p class="small mb0">Design the rollout, then analyse its first year.</p></div>
   </div>
   <p class="small mt">The starter releases the data only after it finds your plan file, and prints its fingerprint. The fingerprint changes if the plan changes. An anonymised programme from your employer is possible with the trainer's approval.</p>
   <aside class="notes"><p>Show labs/capstone/README.md. The plan comes first, as on Day 2: the fingerprint and date prove it was fixed before the data. The briefing is ten minutes with questions; the panel picks one estimate to re-run live.</p></aside>
@@ -375,10 +375,10 @@ net = benefit - returns - 1_630_000</code></pre>
   <div class="kicker">Checkpoint</div>
   <h2>Which sentence goes in the brief?</h2>
   <div class="quiz" data-type="single" data-lo="LO6">
-    <p class="lead">The simulation gives Manhal a 72% chance of paying back in its first year. Which sentence should the brief use?</p>
+    <p class="lead">The simulation gives the data-sharing platform a 72% chance of paying back in its first year. Which sentence should the brief use?</p>
     <div class="opts">
-      <div class="opt" data-ok>It is likely (72%) that Manhal pays back in its first year</div>
-      <div class="opt" data-why="Turns a probability into a certainty the analysis does not support">Manhal will pay back in its first year</div>
+      <div class="opt" data-ok>It is likely (72%) that the data-sharing platform pays back in its first year</div>
+      <div class="opt" data-why="Turns a probability into a certainty the analysis does not support">The data-sharing platform will pay back in its first year</div>
       <div class="opt" data-why="Uses a statistical term the committee cannot act on">The payback is significant at the 72% level</div>
       <div class="opt" data-why="Gives the number but drops the meaning the course's scale attaches to it">There is a 0.72 probability of payback, other things equal</div>
     </div>
