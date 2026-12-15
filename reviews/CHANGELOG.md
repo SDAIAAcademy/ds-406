@@ -1,5 +1,9 @@
 # Changes
 
+## 2027.2.2 (2026-12-15)
+
+- Day 3, session 4: the notes of `novelty` open with one recall line citing DS-302 for the novelty effect (a lift that fades, read by week since first exposure); the slide is unchanged. DS-302 is already a prerequisite.
+
 ## 2027.2.1 (2026-12-15)
 
 Source: an independent review of the 2027.2.0 alignment.
