@@ -153,7 +153,7 @@ Lab 1.1 · 25 min
 
 Turn the programme charter into a logic model with one estimand per claim, then mark which claims the available data can test.
 
-[D1_1_logic_model.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D1_1_logic_model.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D1_1_logic_model.ipynb)
 
 - [ ] Read the charter and list the claims (4 min)
 - [ ] The logic model, five levels (7 min)
@@ -267,7 +267,7 @@ Lab 1.2 · 25 min
 
 Replace five activity counts with outcome measures, including rework and error cost, and write the measure table with source and owner.
 
-[D1_2_outcome_measures.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D1_2_outcome_measures.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D1_2_outcome_measures.ipynb)
 
 - [ ] The five activity counts on the vendor dashboard (4 min)
 - [ ] Speed: minutes per decision and days to decision (6 min)
@@ -370,7 +370,7 @@ Lab 1.3 · 25 min
 
 Design a blind-rating plan for permit decisions and compute rater agreement on 40 rated cases, then compare the blind ratings with a manager's unblinded ones.
 
-[D1_3_blind_review.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D1_3_blind_review.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D1_3_blind_review.ipynb)
 
 - [ ] The plan: sample, rubric, blinding (6 min)
 - [ ] Percent agreement and kappa on 40 cases (7 min)
@@ -454,7 +454,7 @@ Lab 1.4 · 25 min
 
 Compare self-reported time savings with logged handling times for the same offices, and find where the gap is largest.
 
-[D1_4_perceived_measured.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D1_4_perceived_measured.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D1_4_perceived_measured.ipynb)
 
 - [ ] The survey: minutes saved as reported (4 min)
 - [ ] Measured: each office against not-yet offices (9 min)
@@ -612,7 +612,7 @@ Lab 2.1 · 25 min
 
 Choose the randomisation unit for the data-sharing platform, apply the design effect to eight weeks of applications, and compare what a year-long parallel trial and a half-year waitlist can detect.
 
-[D2_1_design_effect.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_1_design_effect.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_1_design_effect.ipynb)
 
 - [ ] Three candidate units, and what leaks between them (5 min)
 - [ ] The intraclass correlation from eight weeks, with the estimator given (5 min)
@@ -712,7 +712,7 @@ Lab 2.2 · 25 min
 
 Simulate the power of a six-step stepped-wedge plan across 24 offices for the data-sharing platform, and compare it with a parallel trial of 12 offices against 12.
 
-[D2_2_stepped_wedge.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_2_stepped_wedge.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_2_stepped_wedge.ipynb)
 
 - [ ] The schedule: 24 offices, six steps (5 min)
 - [ ] Simulate one trial and estimate the effect (7 min)
@@ -805,7 +805,7 @@ Lab 2.3 · 25 min
 
 Estimate the chatbot's effect among compliers from a randomised encouragement of 20,000 applicants, and compare it with users against non-users.
 
-[D2_3_encouragement.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_3_encouragement.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_3_encouragement.ipynb)
 
 - [ ] Users against non-users (4 min)
 - [ ] Intention to treat (5 min)
@@ -908,7 +908,7 @@ Lab 2.4 · 25 min
 
 Write the primary outcome, analysis, stopping rule, the result that would change the decision and the notice to measured staff, then fingerprint the plan.
 
-[D2_4_measurement_plan.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_4_measurement_plan.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_4_measurement_plan.ipynb)
 
 - [ ] Primary outcome and analysis (6 min)
 - [ ] Stopping rule and the result that changes the decision (6 min)
@@ -1052,7 +1052,7 @@ Lab 3.1 · 25 min
 
 Show how comparing adopters with non-adopters, and pilot offices before and after, overstates the drafting assistant's effect against the known truth.
 
-[D3_1_selection.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_1_selection.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_1_selection.ipynb)
 
 - [ ] Who adopted first (5 min)
 - [ ] Adopters against non-adopters (6 min)
@@ -1171,7 +1171,7 @@ Lab 3.2 · 25 min
 
 Apply DS-303's staggered estimator to the drafting assistant's four waves: audit one wave by hand, aggregate by wave size with a bootstrap interval, read the event study, and write the result in three sentences.
 
-[D3_2_staggered_rollout.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_2_staggered_rollout.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_2_staggered_rollout.ipynb)
 
 - [ ] The training week and the base window (4 min)
 - [ ] One wave by hand, to audit the helper (6 min)
@@ -1264,7 +1264,7 @@ Lab 3.3 · 25 min
 
 Estimate effects by office size, region and citizen group (individual, business and developer applicants) and check whether the average hides harm to one group.
 
-[D3_3_who_gains.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_3_who_gains.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_3_who_gains.ipynb)
 
 - [ ] Minutes by office size and region (6 min)
 - [ ] Minutes and returns by applicant group (7 min)
@@ -1352,7 +1352,7 @@ Lab 3.4 · 25 min
 
 Test whether the effect decays after eight weeks or spills to neighbouring offices, correct the controls, and build the sensitivity table.
 
-[D3_4_fade_spill.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_4_fade_spill.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_4_fade_spill.ipynb)
 
 - [ ] Early against late weeks (6 min)
 - [ ] Spillover to untreated offices in the same region (7 min)
@@ -1502,7 +1502,7 @@ Lab 4.1 · 25 min
 
 Propagate the effect interval through costs and benefits, find the probability of breaking even and the break-even adoption rate.
 
-[D4_1_value_case.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D4_1_value_case.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D4_1_value_case.ipynb)
 
 - [ ] Inputs and their uncertainty (5 min)
 - [ ] One year's net value, simulated (8 min)
@@ -1589,7 +1589,7 @@ Lab 4.2 · 25 min
 
 Design a one-screen view with targets, intervals and a counterfactual line for the executive committee.
 
-[D4_2_programme_view.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D4_2_programme_view.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D4_2_programme_view.ipynb)
 
 - [ ] What the committee decides, and the four numbers (5 min)
 - [ ] Observed against the counterfactual line (8 min)
@@ -1676,7 +1676,7 @@ Lab 4.3 · 25 min
 
 Mark the seeded flaws in a vendor impact report, grade each claim, re-run two claims from the data and write the scaling decision memo.
 
-[D4_3_report_review.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D4_3_report_review.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D4_3_report_review.ipynb)
 
 - [ ] Read the report and mark the flaws (7 min)
 - [ ] Grade each claim (6 min)
@@ -1771,7 +1771,7 @@ Lab 4.4 · 25 min
 
 Draft the two-page brief and rehearse a three-minute version with a partner.
 
-[D4_4_brief.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D4_4_brief.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D4_4_brief.ipynb)
 
 - [ ] The recommendation and its conditions (5 min)
 - [ ] What we know, in numbers with intervals (7 min)

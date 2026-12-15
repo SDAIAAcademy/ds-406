@@ -145,7 +145,7 @@ Lab 2.1 · 25 min
 
 Choose the randomisation unit for the data-sharing platform, apply the design effect to eight weeks of applications, and compare what a year-long parallel trial and a half-year waitlist can detect.
 
-[D2_1_design_effect.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_1_design_effect.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_1_design_effect.ipynb)
 
 - [ ] Three candidate units, and what leaks between them (5 min)
 - [ ] The intraclass correlation from eight weeks, with the estimator given (5 min)
@@ -245,7 +245,7 @@ Lab 2.2 · 25 min
 
 Simulate the power of a six-step stepped-wedge plan across 24 offices for the data-sharing platform, and compare it with a parallel trial of 12 offices against 12.
 
-[D2_2_stepped_wedge.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_2_stepped_wedge.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_2_stepped_wedge.ipynb)
 
 - [ ] The schedule: 24 offices, six steps (5 min)
 - [ ] Simulate one trial and estimate the effect (7 min)
@@ -338,7 +338,7 @@ Lab 2.3 · 25 min
 
 Estimate the chatbot's effect among compliers from a randomised encouragement of 20,000 applicants, and compare it with users against non-users.
 
-[D2_3_encouragement.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_3_encouragement.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_3_encouragement.ipynb)
 
 - [ ] Users against non-users (4 min)
 - [ ] Intention to treat (5 min)
@@ -441,7 +441,7 @@ Lab 2.4 · 25 min
 
 Write the primary outcome, analysis, stopping rule, the result that would change the decision and the notice to measured staff, then fingerprint the plan.
 
-[D2_4_measurement_plan.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_4_measurement_plan.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_4_measurement_plan.ipynb)
 
 - [ ] Primary outcome and analysis (6 min)
 - [ ] Stopping rule and the result that changes the decision (6 min)

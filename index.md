@@ -35,22 +35,22 @@ Slides: https://sdaiaacademy.github.io/ds-406/slides/day1.md
   - Separate inputs, activities, outputs, outcomes and impact in a logic model
   - Write an estimand per claim: population, unit, outcome, contrast and horizon
   - Spot claims that no data could test
-  - [Lab 1.1: Charter to logic model and estimands (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D1_1_logic_model.ipynb)
+  - [Lab 1.1: Charter to logic model and estimands](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D1_1_logic_model.ipynb)
 - **Session 2: Outcomes that matter**
   - Classify a measure as activity, speed, quality or value
   - Compute rework and its cost from case data
   - Write a measure table with source and owner
-  - [Lab 1.2: From activity counts to outcome measures (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D1_2_outcome_measures.ipynb)
+  - [Lab 1.2: From activity counts to outcome measures](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D1_2_outcome_measures.ipynb)
 - **Session 3: Measuring quality by blind review**
   - Design a blind-rating plan: sample, rubric, raters, blinding
   - Compute percent agreement and Cohen's kappa
   - Show what an unblinded rating adds
-  - [Lab 1.3: A blind-rating plan and rater agreement (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D1_3_blind_review.ipynb)
+  - [Lab 1.3: A blind-rating plan and rater agreement](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D1_3_blind_review.ipynb)
 - **Session 4: Perceived versus measured gains**
   - Explain why self-reported savings exceed measured ones
   - Compute each office's measured change against offices not yet using the tool
   - Report both and say which one decides
-  - [Lab 1.4: Self-reports against the logs (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D1_4_perceived_measured.ipynb)
+  - [Lab 1.4: Self-reports against the logs](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D1_4_perceived_measured.ipynb)
 
 ### Day 2: Design before the rollout
 
@@ -60,22 +60,22 @@ Slides: https://sdaiaacademy.github.io/ds-406/slides/day2.md
   - Choose a randomisation unit that contains spillover and matches the rollout
   - Match the rollout's rules to the designs they allow
   - Compute what a waitlist design can detect, given the design effect
-  - [Lab 2.1: A design the data-sharing platform rollout can run (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_1_design_effect.ipynb)
+  - [Lab 2.1: A design the data-sharing platform rollout can run](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_1_design_effect.ipynb)
 - **Session 2: Stepped-wedge rollouts**
   - Lay out a stepped-wedge schedule that meets a rollout deadline
   - Simulate the power of a stepped-wedge plan with office and week effects
   - Compare it with a parallel cluster trial over the same weeks
-  - [Lab 2.2: Power of a six-step stepped wedge (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_2_stepped_wedge.ipynb)
+  - [Lab 2.2: Power of a six-step stepped wedge](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_2_stepped_wedge.ipynb)
 - **Session 3: When use cannot be forced**
   - Explain an encouragement design and who the compliers are
   - Estimate intention to treat, take-up and the complier effect
   - Say why comparing users with non-users misleads
-  - [Lab 2.3: The chatbot's effect among compliers (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_3_encouragement.ipynb)
+  - [Lab 2.3: The chatbot's effect among compliers](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_3_encouragement.ipynb)
 - **Session 4: The measurement plan**
   - Fix the primary outcome, analysis and stopping rule before data
   - State the result that would change the decision
   - Write data terms and the notice to measured staff
-  - [Lab 2.4: The measurement plan for the data-sharing platform (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_4_measurement_plan.ipynb)
+  - [Lab 2.4: The measurement plan for the data-sharing platform](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_4_measurement_plan.ipynb)
 
 ### Day 3: After the rollout
 
@@ -85,22 +85,22 @@ Slides: https://sdaiaacademy.github.io/ds-406/slides/day3.md
   - Explain how keen units adopting first bias a comparison
   - Show the bias of adopter against non-adopter and before-after comparisons
   - Name what an estimator must hold fixed
-  - [Lab 3.1: How the naive comparison overstates (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_1_selection.ipynb)
+  - [Lab 3.1: How the naive comparison overstates](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_1_selection.ipynb)
 - **Session 2: Reading a phased rollout for the committee**
   - Choose the controls, base window, horizon and weights for a phased rollout with a training week
   - Read an event study of a rollout for anticipation, peak and fade
   - Report the staggered estimate with its interval and limits, and the fixed-effects number only as contrast
-  - [Lab 3.2: The drafting assistant's phased rollout, read for the committee (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_2_staggered_rollout.ipynb)
+  - [Lab 3.2: The drafting assistant's phased rollout, read for the committee](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_2_staggered_rollout.ipynb)
 - **Session 3: Who gains and who loses**
   - Estimate effects by office size, region and applicant group
   - Find harm to one group hidden by the average
   - Report subgroup results without fishing
-  - [Lab 3.3: Effects by office and citizen group (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_3_who_gains.ipynb)
+  - [Lab 3.3: Effects by office and citizen group](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_3_who_gains.ipynb)
 - **Session 4: Effects that spill or fade**
   - Test whether an effect fades after the first weeks
   - Test for spillover to untreated neighbouring offices
   - Build a sensitivity table for the main estimate
-  - [Lab 3.4: Fading, spillover and the sensitivity table (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_4_fade_spill.ipynb)
+  - [Lab 3.4: Fading, spillover and the sensitivity table](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_4_fade_spill.ipynb)
 
 ### Day 4: From estimate to decision
 
@@ -110,22 +110,22 @@ Slides: https://sdaiaacademy.github.io/ds-406/slides/day4.md
   - Express a value case as a distribution, not a point
   - Propagate an effect interval through costs and benefits
   - Find the probability of breaking even and the break-even adoption rate
-  - [Lab 4.1: A value case as a distribution (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D4_1_value_case.ipynb)
+  - [Lab 4.1: A value case as a distribution](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D4_1_value_case.ipynb)
 - **Session 2: A programme view for leadership**
   - Choose the few numbers a committee needs to decide
   - Show targets, intervals and a counterfactual line on one screen
   - Avoid views that present activity as success
-  - [Lab 4.2: One screen for the committee (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D4_2_programme_view.ipynb)
+  - [Lab 4.2: One screen for the committee](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D4_2_programme_view.ipynb)
 - **Session 3: Reviewing an impact report**
   - Find the seeded flaws in an impact report
   - Grade each claim as supported, partly supported or unsupported
   - Re-run claims from the data and write the decision memo
-  - [Lab 4.3: Review the vendor's report (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D4_3_report_review.ipynb)
+  - [Lab 4.3: Review the vendor's report](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D4_3_report_review.ipynb)
 - **Session 4: Stop, continue or scale**
   - Write a two-page brief with one recommendation
   - Say uncertainty in plain words
   - Rehearse a three-minute version
-  - [Lab 4.4: The brief and its three-minute version (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D4_4_brief.ipynb)
+  - [Lab 4.4: The brief and its three-minute version](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D4_4_brief.ipynb)
 
 ### Capstone: Capstone: the impact briefing
 
@@ -211,4 +211,4 @@ An impact evaluation and value case for one of three synthetic programmes, or an
 
 SDAIA Academy · Data Science Track · Measuring the Impact of Data and AI Programmes
 
-Course version 2027.2.1 · engine 1.0.4 · built 2026-12-15 · commit 435cfbe
+Course version 2027.2.1 · engine 1.0.5 · built 2026-12-15 · commit 435cfbe
