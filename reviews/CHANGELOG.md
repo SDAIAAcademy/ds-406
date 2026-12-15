@@ -14,6 +14,7 @@ Source: an independent review of the 2027.2.0 alignment.
 - Notes: `att-result` says why a plain resample of offices works here and when to resample within adoption waves instead; `wald` names how exclusion could fail and links the ratio to DS-303's fuzzy discontinuity; `novelty` says which effect a value case uses for offices already live and for offices that start next year.
 - References to DS-303 name topics, not days.
 - Wording: "drafted with the drafting assistant" now reads "drafted by the assistant" in slides, labs, questions and the lab references (text only; no number changed).
+- Questions, after a cold solve by a second reader: `q-d4-partly` defines "partly supported" as evidence free of the flaw pointing the same way, so a blind p-value of 0.05 does not decide the grade.
 
 ## 2027.2.0 (2026-12-15)
 

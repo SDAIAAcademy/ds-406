@@ -253,7 +253,7 @@
     {
       "id": "q-d4-partly",
       "type": "single",
-      "prompt": "Claim R4 of an analytics vendor's impact report says the drafting assistant raised letter quality by 0.8 points on a four-point rubric. The review team checks the evidence.\nSource of the 0.8: the office manager's ratings; the manager knew which letters the tool drafted;\nBlind raters, same 40 letters: +0.5 points, permutation p-value 0.05;\nGrades in use: supported, the claim holds as stated; partly supported, the direction holds but not the size or scope; unsupported, the evidence cannot show it.\nHow should the review grade claim R4?",
+      "prompt": "Claim R4 of an analytics vendor's impact report says the drafting assistant raised letter quality by 0.8 points on a four-point rubric. The review team checks the evidence.\nSource of the 0.8: the office manager's ratings; the manager knew which letters the tool drafted;\nBlind raters, same 40 letters: +0.5 points, permutation p-value 0.05;\nGrades in use: supported, the claim holds as stated; partly supported, evidence free of the flaw points the same way, but not to the stated size or scope; unsupported, the evidence cannot show it.\nHow should the review grade claim R4?",
       "options": [
         "Supported, since both the manager and the blind raters find that quality rose",
         "Unsupported, since the manager knew which letters the drafting assistant drafted",
