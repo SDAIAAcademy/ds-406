@@ -64,7 +64,7 @@ def plan() -> dict:
     # BEGIN SOLUTION
     return {
         "sample": "120 decisions a quarter, drawn at random from signed decisions by the quality unit",
-        "strata": ["office", "applicant group", "drafted with the drafting assistant or by hand"],
+        "strata": ["office", "applicant group", "drafted by the assistant or by hand"],
         "rubric": {1: "wrong decision or missing legal basis", 2: "right decision, reasons incomplete",
                    3: "right decision, complete reasons, minor wording issues", 4: "right, complete and clear to the applicant"},
         "raters": "two trained officers from other offices, never rating their own office",
@@ -157,7 +157,7 @@ U.check(shift > 0.2, "rater B is lenient")
 # ## 4 · Blind against unblinded (6')
 #
 # The vendor quotes the manager's ratings: assistant-drafted letters scored higher. The manager knew which
-# letters were drafted with the drafting assistant.
+# letters were drafted by the assistant.
 #
 # ✏️ **Exercise** · Write `quality_gap(R, col)`: the mean score of assistant-drafted letters minus the
 # mean of hand-written ones, for one rating column. Then compute it for the blind average

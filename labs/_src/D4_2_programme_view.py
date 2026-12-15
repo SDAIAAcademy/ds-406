@@ -50,6 +50,7 @@ ATT = U.reference("d3_2_att")
 G_REW = U.reference("d3_3_group_rework").astype(float)
 IN = U.reference("d4_1_inputs")
 P_BE = U.reference("d4_1_p_be")
+USE_80 = U.reference("d4_1_break_even")[2]  # use at which a year pays back four times in five
 SIM = U.reference("d4_1_sim").astype(float)
 BASE_MIN = float(ow[ow.treated == 0].handling_min.mean())
 
@@ -59,8 +60,9 @@ BASE_MIN = float(ow[ow.treated == 0].handling_min.mean())
 # The committee decides one thing: keep the drafting assistant as it is, keep it with conditions, or stop it. Four
 # numbers bear on that: the effect on officer time with its interval, as a share of the time before;
 # the change in returns for the group that is harmed; the chance that a year pays back; the share of
-# decisions drafted with the drafting assistant against the 90% promised. Drafts generated, logins and satisfaction
-# are activity: they do not go on the screen.
+# decisions drafted by the assistant against the share at which a year pays back four times in five
+# (Lab 4.1). The charter's 90% counts officers using it weekly, a different measure. Drafts generated, logins
+# and satisfaction are activity: they do not go on the screen.
 #
 # ✏️ **Exercise** · Write `four_numbers()`: a dict with `effect` (min, lo, hi and `pct` of
 # `BASE_MIN`), `harm` (points for individual applicants, lo, hi), `p_break_even` and `use`.
@@ -87,7 +89,7 @@ U.keep("d4_2_four", FOUR)
 e, h = FOUR["effect"], FOUR["harm"]
 print(f"officer time: {e['min']:.1f} min per decision ({e['lo']:.1f} to {e['hi']:.1f}), {e['pct']:.0f}% against a target of -40%")
 print(f"returns, individual applicants: {h['points']:+.1f} points ({h['lo']:+.1f} to {h['hi']:+.1f})")
-print(f"chance a year pays back: {FOUR['p_break_even']:.0%}; decisions drafted with the drafting assistant: {FOUR['use']:.0%} (promised 90%)")
+print(f"chance a year pays back: {FOUR['p_break_even']:.0%}; decisions drafted by the assistant: {FOUR['use']:.0%} ({USE_80:.0%} needed)")
 U.check(-15 < e["pct"] < -5, "the effect is about a tenth of officer time")
 
 # %% [markdown]
@@ -206,7 +208,7 @@ def screen():
     cells = [(f"{e['pct']:.0f}%", "officer time per decision\n(target -40%)"),
              (f"{h['points']:+.1f} pts", "returns, individual applicants"),
              (f"{FOUR['p_break_even']:.0%}", "chance a year pays back"),
-             (f"{FOUR['use']:.0%}", "decisions drafted with the drafting assistant\n(promised 90%)")]
+             (f"{FOUR['use']:.0%}", f"decisions drafted by the assistant\n({USE_80:.0%} needed)")]
     for i, (big, small) in enumerate(cells):
         head.text(0.02 + i * 0.25, 0.55, big, fontsize=20, weight="bold", transform=head.transAxes)
         head.text(0.02 + i * 0.25, 0.0, small, fontsize=9, transform=head.transAxes)

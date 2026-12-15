@@ -152,7 +152,7 @@ print(f"design effect {DE:.0f}: {N_year:,.0f} applications are worth {N_year / D
 U.check(DE > 20, "clustering costs most of the sample")
 
 # %% [markdown]
-# 🔍 **Look at** the effective sample: once m is large, it is close to k / ICC, about 24 / 0.12 = 200
+# 🔍 **Look at** the effective sample: once m is large, it is close to k / ICC, 24 / 0.11, about 220,
 # whatever m is. More applications per office barely help; more offices do.
 #
 # For a parallel trial with 12 offices on the data-sharing platform and 12 without, the minimum detectable effect at 80%

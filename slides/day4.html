@@ -45,7 +45,7 @@
     <tr><th>Input</th><th>Value</th><th>Source</th></tr>
     <tr><td>Decisions a year, 24 offices</td><td>140,511</td><td>case system</td></tr>
     <tr><td>Effect, minutes per decision</td><td>400 bootstrap draws, around -5.9</td><td>Lab 3.2</td></tr>
-    <tr><td>Decisions drafted with the drafting assistant</td><td>77%, weeks 8+ after go-live</td><td>Drafting-assistant logs</td></tr>
+    <tr><td>Decisions drafted by the assistant</td><td>77%, weeks 8+ after go-live</td><td>Drafting-assistant logs</td></tr>
     <tr><td>Saved minutes that go to other work</td><td>60% to 100%, most likely 80%</td><td>owner's judgement</td></tr>
     <tr><td>Returns by applicant group</td><td>estimate and interval</td><td>Lab 3.3</td></tr>
     <tr><td>Officer minute; a return</td><td>SAR 2.6; SAR 180</td><td>charter</td></tr>
@@ -60,7 +60,7 @@
   <h2>Draw every uncertain input together, and compute the year many times</h2>
   <pre class="code" data-file="Lab 4.1"><code class="language-python">eff = rng.choice(EFFECT_DRAWS, n)              # minutes, from the bootstrap
 red = rng.triangular(0.6, 0.8, 1.0, n)         # share of time redeployed
-use = rng.normal(0.77, 0.04, n).clip(0, 1)     # share drafted with the drafting assistant
+use = rng.normal(0.77, 0.04, n).clip(0, 1)     # share drafted by the assistant
 benefit = decisions * -eff * (use / 0.77) * red * 2.6
 returns = sum(d_g * rng.normal(est_g, sd_g, n) * 180 for each group g)
 net = benefit - returns - 1_630_000</code></pre>
@@ -83,7 +83,7 @@ net = benefit - returns - 1_630_000</code></pre>
   <div class="kicker">Lab 4.1, step 4</div>
   <h2>At 87% use, a year pays back four times in five</h2>
   <div class="cols cols-3">
-    <div class="stat"><div class="big">77%</div><div class="lbl">decisions drafted with the drafting assistant now</div></div>
+    <div class="stat"><div class="big">77%</div><div class="lbl">decisions drafted by the assistant now</div></div>
     <div class="stat"><div class="big">76%</div><div class="lbl">use at which a year pays back half the time</div></div>
     <div class="stat"><div class="big">87%</div><div class="lbl">use for four years in five</div></div>
   </div>
@@ -148,10 +148,10 @@ net = benefit - returns - 1_630_000</code></pre>
     <div class="stat"><div class="big">-10%</div><div class="lbl">officer time per decision; target -40%</div></div>
     <div class="stat"><div class="big">+2.6</div><div class="lbl">points of returns, individual applicants</div></div>
     <div class="stat"><div class="big">53%</div><div class="lbl">chance a year pays back</div></div>
-    <div class="stat"><div class="big">77%</div><div class="lbl">decisions drafted with the drafting assistant; promised 90%</div></div>
+    <div class="stat"><div class="big">77%</div><div class="lbl">decisions drafted by the assistant; 87% needed</div></div>
   </div>
   <div class="callout note mt"><b>One number each</b> for speed, quality, value and use. A point is one percentage point of the return rate.</div>
-  <aside class="notes"><p>Speed, quality for the harmed group, value and use: one each. Use is the only activity measure on the screen, because the value case depends on it and the committee can act on it.</p></aside>
+  <aside class="notes"><p>Speed, quality for the harmed group, value and use: one each. Use is the only activity measure on the screen, because the value case depends on it and the committee can act on it. 87% is the use at which a year pays back four times in five (Lab 4.1); the charter's 90% counts officers, not decisions.</p></aside>
 </section>
 
 <section class="slide" id="programme-view" data-lo="LO6" data-label="The view" data-read="scaled">
@@ -303,7 +303,7 @@ net = benefit - returns - 1_630_000</code></pre>
   <div class="cols cols-21">
     <ol class="bullets">
       <li>Rewrite the templates for individual applicants within 8 weeks; confirm in the next blind review.</li>
-      <li>Raise decisions drafted with the drafting assistant from 77% to 87% by the end of next quarter.</li>
+      <li>Raise decisions drafted by the assistant from 77% to 87% by the end of next quarter.</li>
       <li>Decide on the last three offices at the next quarterly review, against both targets.</li>
     </ol>
     <div class="stat"><div class="big">Continue</div><div class="lbl">in the 21 offices, with three conditions</div></div>

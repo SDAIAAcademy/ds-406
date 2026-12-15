@@ -116,7 +116,7 @@
   <div class="quiz" data-type="single" data-lo="LO1">
     <p class="lead">The monthly report of the director of permit offices says "officers used the drafting assistant in 31,000 decisions this quarter". Where does that number belong in the drafting assistant's logic model?</p>
     <div class="opts">
-      <div class="opt" data-why="Treats heavy use as proof of change: a decision can be drafted with the drafting assistant and take just as long">An outcome: decisions got faster</div>
+      <div class="opt" data-why="Treats heavy use as proof of change: a decision can be drafted by the assistant and take just as long">An outcome: decisions got faster</div>
       <div class="opt" data-ok>An output: what the programme produced</div>
       <div class="opt" data-why="Confuses the purpose of the authority with a count of tool use">Impact: citizens are better served</div>
       <div class="opt" data-why="Mixes up resources spent with what was done with them">An input: the licences at work</div>
@@ -194,7 +194,7 @@
 )</code></pre>
     <div class="stack">
       <div class="stat"><div class="big">16,813</div><div class="lbl">SAR per 100 decisions, week 1</div></div>
-      <div class="stat"><div class="big">10%</div><div class="lbl">of that cost is rework</div></div>
+      <div class="stat"><div class="big">10%</div><div class="lbl">of the cost is rework, over the year</div></div>
     </div>
   </div>
   <aside class="notes"><p>Prices from the charter: an officer minute at SAR 2.6 fully loaded, a return at about SAR 180 (officer time and the applicant's second visit). Week 52 costs SAR 13,977 per 100 decisions. Rework at a tenth of the cost means a small rise in returns can eat a large part of the time saved; Day 4 does that arithmetic.</p></aside>
@@ -270,7 +270,7 @@
   <table class="t small">
     <tr><th>Part</th><th>In the solution</th></tr>
     <tr><td>Sample</td><td>120 decisions a quarter, at random, drawn by the quality unit</td></tr>
-    <tr><td>Strata</td><td>office, applicant group, drafted with the drafting assistant or by hand</td></tr>
+    <tr><td>Strata</td><td>office, applicant group, drafted by the assistant or by hand</td></tr>
     <tr><td>Rubric</td><td>1 wrong or no legal basis; 2 reasons incomplete; 3 complete, minor wording; 4 right, complete, clear</td></tr>
     <tr><td>Blinding</td><td>office, officer, template footer and draft identifiers removed; one letter style</td></tr>
     <tr><td>Agreement</td><td>weighted kappa every batch; below 0.6 triggers calibration</td></tr>
@@ -297,13 +297,13 @@ kappa = (po - pe) / (1 - pe)</code></pre>
 
 <section class="slide" id="kappa-result" data-lo="LO1" data-label="On 40 cases">
   <div class="kicker">Lab 1.3, full mode</div>
-  <h2>72% agreement is only a kappa of 0.44</h2>
+  <h2>72.5% agreement is only a kappa of 0.44</h2>
   <div class="cols cols-3">
-    <div class="stat"><div class="big">72%</div><div class="lbl">agree on pass or fail</div></div>
+    <div class="stat"><div class="big">72.5%</div><div class="lbl">agree on pass or fail, 29 of 40 letters</div></div>
     <div class="stat"><div class="big">0.44</div><div class="lbl">Cohen's kappa, pass or fail</div></div>
     <div class="stat"><div class="big">0.52</div><div class="lbl">quadratic-weighted kappa, four levels</div></div>
   </div>
-  <p class="small mt">Rater A passes 53% of letters, rater B 70%. Rater B scores 0.35 points higher on average.</p>
+  <p class="small mt">Rater A passes 52.5% of letters, rater B 70%. Rater B scores 0.35 points higher on average.</p>
   <aside class="notes"><p>Most disagreements sit one step above the diagonal: rater B is lenient, not random. The fix is calibration on anchor letters, not more raters. Below the plan's 0.6, this batch would trigger a calibration session.</p></aside>
 </section>
 
@@ -333,7 +333,7 @@ kappa = (po - pe) / (1 - pe)</code></pre>
   <div class="kicker">Checkpoint</div>
   <h2>What does a low kappa tell you first?</h2>
   <div class="quiz" data-type="single" data-lo="LO1">
-    <p class="lead">Your next batch of 120 letters has 78% agreement and a weighted kappa of 0.41. Rater B's mean is 0.4 points above rater A's. What should she do before using the scores?</p>
+    <p class="lead">Your next batch of 120 letters has 78% agreement and a weighted kappa of 0.41. Rater B's mean is 0.4 points above rater A's. What should you do before using the scores?</p>
     <div class="opts">
       <div class="opt" data-ok>Run a calibration session on anchor letters, then rate again</div>
       <div class="opt" data-why="Trusts percent agreement, which ignores the agreement chance alone would give">Use the scores: 78% agreement is high enough</div>

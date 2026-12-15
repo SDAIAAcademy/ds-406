@@ -75,7 +75,7 @@ def recommendation() -> dict:
         "conditions": [
             "Rewrite the drafting assistant's templates for individual applicants within 8 weeks, and confirm in the next "
             "quarterly blind review that their returns are back to the rate before the drafting assistant (10.2%).",
-            f"Raise the share of decisions drafted with the drafting assistant from {IN['use_measured']:.0%} to "
+            f"Raise the share of decisions drafted by the assistant from {IN['use_measured']:.0%} to "
             f"{USE[2]:.0%} by the end of next quarter, measured from the logs.",
             "Decide on the last three offices at the quarterly review in week 13 of next year, against "
             "these two targets, not before.",
@@ -204,7 +204,7 @@ def three_minutes() -> str:
         f"extra returns, is worth about the same. It is {w['a year pays back as it is']} that a year pays back as things "
         f"stand. Once the templates are fixed, it is {w['a year pays back once the templates are fixed']}.\n\n"
         "So the conditions are these. One: rewrite the templates for individual applicants within eight weeks, and "
-        "check their returns in the next blind review. Two: raise the share of decisions drafted with the drafting assistant from "
+        "check their returns in the next blind review. Two: raise the share of decisions drafted by the assistant from "
         f"{IN['use_measured']:.0%} to {USE[2]:.0%} by the end of next quarter; at that level a year pays back four times "
         "in five.\n\n"
         "What we are not saying: we are not saying the vendor's report is wrong about the direction. The drafting assistant helps. "

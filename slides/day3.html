@@ -138,7 +138,7 @@
   </div>
   <p class="small mt">Average the post-adoption effects, weighting waves by size, for one number; by weeks since go-live for the event study.</p>
   <p class="small">DS-303 taught the estimator. Today makes the choices a real rollout forces, and reports them.</p>
-  <aside class="notes"><p>This is the group-time approach of Callaway and Sant'Anna (2021), unconditional, with not-yet-treated offices as controls. DS-303 Day 3 taught it on yearly regions; here the panel is weekly and the base is a window of four weeks, which steadies a noisy single week. Sources: course sources.</p></aside>
+  <aside class="notes"><p>This is the group-time approach of Callaway and Sant'Anna (2021), unconditional, with not-yet-treated offices as controls. DS-303 taught it on a yearly regional panel; here the panel is weekly and the base is a window of four weeks, which steadies a noisy single week. Sources: course sources.</p></aside>
 </section>
 
 <section class="slide" id="training-week" data-lo="LO3" data-label="Training week">
@@ -173,7 +173,7 @@ effect_gt = d_t - d_c       # wave 18, weeks 18-25: -8.28 minutes</code></pre>
     <div class="stat"><div class="big">-7.1</div><div class="lbl">the truth: just outside the interval</div></div>
   </div>
   <p class="small mt">The interval comes from resampling whole offices, the unit that adopted. The truth lies just outside it, because some comparison offices were already touched by their neighbours: Session 4 measures that.</p>
-  <aside class="notes"><p>The interval resamples offices, the cluster, and recomputes everything. The truth lying just outside the interval is the cue for Session 4: the comparison offices are not quite clean. Do not hide this from the room; it is the most useful moment of the day.</p></aside>
+  <aside class="notes"><p>The interval resamples offices, the cluster, and recomputes everything. A plain resample of offices works here because offices of later waves also serve as controls, so almost every draw keeps some; the few draws without them are left out. With only a handful of untreated units and no not-yet controls, resample within adoption waves instead, so that every draw has controls. The truth lying just outside the interval is the cue for Session 4: the comparison offices are not quite clean. Do not hide this from the room; it is the most useful moment of the day.</p></aside>
 </section>
 
 <section class="slide" id="event-study" data-lo="LO3" data-label="Event study" data-read="scaled">
@@ -208,7 +208,7 @@ effect_gt = d_t - d_c       # wave 18, weeks 18-25: -8.28 minutes</code></pre>
     <tr><th>Choice</th><th>Answer for the drafting assistant</th><th>Why</th></tr>
     <tr><td>Controls</td><td>offices not yet treated, nor training</td><td>more offices than never-treated alone</td></tr>
     <tr><td>Base window</td><td>four weeks before the training week</td><td>training slowed officers down</td></tr>
-    <tr><td>Horizon</td><td>only weeks with untreated controls left</td><td>after the last wave, nothing is left to compare</td></tr>
+    <tr><td>Horizon</td><td>only weeks with untreated controls left</td><td>from week 39, only the three not-yet offices remain</td></tr>
     <tr><td>Weights</td><td>waves by their size</td><td>the committee decides for all offices</td></tr>
   </table>
   <div class="callout tip mt"><b>Write them down before you run it.</b> Each one changes the number.</div>
@@ -347,7 +347,7 @@ effect_gt = d_t - d_c       # wave 18, weeks 18-25: -8.28 minutes</code></pre>
     <div class="stat"><div class="big">-6.0</div><div class="lbl">minutes, weeks 8 to 20</div></div>
     <div class="stat"><div class="big">+1.4 to +2.1</div><div class="lbl">95% interval of the change</div></div>
   </div>
-  <aside class="notes"><p>Truth: -8.5 in weeks 0 to 7, -6.5 later. New tools get used on every file at first, then only where they help; the first weeks also get extra attention. The vendor measured weeks 12 to 17 of the pilot: the peak. The value case uses the later weeks.</p></aside>
+  <aside class="notes"><p>Truth: -8.5 in weeks 0 to 7, -6.5 later. New tools get used on every file at first, then only where they help; the first weeks also get extra attention. The vendor measured weeks 12 to 17 of the pilot: the peak. The value case uses the later weeks for offices already past their first eight; for offices that start next year, weight each period by the weeks it covers.</p></aside>
 </section>
 
 <section class="slide" id="spillover-idea" data-lo="LO3" data-label="Spillover">

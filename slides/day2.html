@@ -83,12 +83,12 @@
   <h2>23,000 applications in 24 offices are worth about 220 independent ones</h2>
   <div class="cols cols-2">
     <div class="stack">
-      <div class="stat"><div class="big">105</div><div class="lbl">design effect: 1 + (956 - 1) x 0.11</div></div>
+      <div class="stat"><div class="big">105</div><div class="lbl">design effect: 1 + (956 - 1) x 0.109</div></div>
       <div class="stat"><div class="big">219</div><div class="lbl">effective applications out of 22,932</div></div>
     </div>
     <div class="card c-teal"><h4>Why more files do not help</h4><p class="small mb0">With many applications per office, the effective sample is close to the number of offices over the ICC: 24 / 0.11. More offices help; more files per office barely do.</p></div>
   </div>
-  <aside class="notes"><p>The design effect is DS-205's; recall it, do not re-derive it. The ICC comes from the eight weeks before the data-sharing platform, with the estimator given in the lab. m is 19.9 applications per office per week times 48 weeks. Ask: what would doubling the applications do? Almost nothing. What would doubling the offices do? Roughly double the effective sample. The authority, the case organisation, has 24 offices; that is the budget.</p></aside>
+  <aside class="notes"><p>The design effect is DS-205's; recall it, do not re-derive it. The unrounded ICC, 0.109, gives 105; 0.11 rounded gives 106. The ICC comes from the eight weeks before the data-sharing platform, with the estimator given in the lab. m is 19.9 applications per office per week times 48 weeks. Ask: what would doubling the applications do? Almost nothing. What would doubling the offices do? Roughly double the effective sample. The authority, the case organisation, has 24 offices; that is the budget.</p></aside>
 </section>
 
 <section class="slide" id="mde-means" data-lo="LO2" data-label="What 24 offices detect">
@@ -290,7 +290,7 @@ IV2SLS.from_formula(
       <div class="stat"><div class="big">-8.0</div><div class="lbl">the generator's truth</div></div>
     </div>
   </div>
-  <aside class="notes"><p>Two assumptions: the message acts only through using the chatbot (exclusion), and nobody refuses the chatbot because they were texted (monotonicity). Angrist, Imbens and Rubin (1996) set out the conditions. Sources: course sources. The interval is wide because only 22% complied: dividing by 0.22 multiplies the standard error by about 4.5, so the trial is worth roughly 0.22 squared, about a twentieth, of a trial in which everyone texted used the chatbot.</p></aside>
+  <aside class="notes"><p>Two assumptions: the message acts only through using the chatbot (exclusion), and nobody refuses the chatbot because they were texted (monotonicity). Angrist, Imbens and Rubin (1996) set out the conditions. Exclusion can fail: a text that also reminds applicants of the requirements could cut incomplete applications without the chatbot, so keep the message to the link. DS-303's fuzzy discontinuity used the same ratio at a cut-off; here the instrument is randomised. Sources: course sources. The interval is wide because only 22% complied: dividing by 0.22 multiplies the standard error by about 4.5, so the trial is worth roughly 0.22 squared, about a twentieth, of a trial in which everyone texted used the chatbot.</p></aside>
 </section>
 
 <section class="slide" id="who-compliers" data-lo="LO2" data-label="About whom">
@@ -437,7 +437,7 @@ U.fingerprint(text)     # SHA-256
   <div class="kicker">Tomorrow</div>
   <h2>After the rollout: the drafting assistant happened without a plan</h2>
   <ul class="bullets">
-    <li>Refresh the staggered difference-in-differences estimator and the event study (DS-303, Day 3).</li>
+    <li>Refresh the staggered difference-in-differences estimator and the event study (DS-303, staggered adoption).</li>
     <li>Look at <code>labs/data/offices.csv</code>: who volunteered, and when each office adopted.</li>
     <li>Guess: did the keenest offices gain more or less than the others?</li>
   </ul>

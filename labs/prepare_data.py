@@ -167,7 +167,7 @@ def survey(off: pd.DataFrame, tr: pd.DataFrame, rng: np.random.Generator) -> pd.
 
 
 def ratings(rng: np.random.Generator) -> pd.DataFrame:
-    """40 permit decisions rated on a 1 to 4 rubric by two blind raters, and earlier by a manager who knew which were drafted with the drafting assistant."""
+    """40 permit decisions rated on a 1 to 4 rubric by two blind raters, and earlier by a manager who knew which were drafted by the assistant."""
     drafted = np.array([1] * 20 + [0] * 20)
     rng.shuffle(drafted)
     q = np.clip(np.round(rng.normal(2.7, 0.85, 40)), 1, 4)
