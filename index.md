@@ -1,7 +1,7 @@
 ---
 course: "Measuring the Impact of Data and AI Programmes"
 code: "DS-406"
-version: "2027.1.0"
+version: "2027.2.1"
 language: "en"
 view: "trainee"
 source: "https://sdaiaacademy.github.io/ds-406/index.html"
@@ -15,7 +15,7 @@ Data Science Track · 4 teaching days + capstone day · 26 hours · Level 400
 
 Show whether a data or AI programme worked, how sure you are, and what to do next
 
-Participants evaluate three programmes of the fictional Al-Rawdah Municipal Services Authority: a drafting assistant rolled out in phases to 24 permit offices, a citizen service chatbot and a data-sharing platform. They turn claims into outcome measures, design a trial for a rollout still to come, estimate the effect of one that has happened while correcting for the keenest offices adopting first, carry the uncertainty into a value case, and brief a panel playing the executive committee on whether to stop, continue or scale. DS-302 and DS-303 teach the methods; this course applies them to programmes.
+Participants evaluate three programmes of a fictional municipal services authority (the case organisation): a drafting assistant rolled out in phases to 24 permit offices, a citizen service chatbot and a data-sharing platform. They turn claims into outcome measures, design a trial for a rollout still to come, estimate the effect of one that has happened while correcting for the keenest offices adopting first, carry the uncertainty into a value case, and brief a panel playing the executive committee on whether to stop, continue or scale. DS-302 and DS-303 teach the methods; this course applies them to programmes.
 
 **Who it is for:** Specialists. Data scientists who have completed the level 300 core and practicum, or can show equivalent work: an analysis they led from question to recommendation and defended.
 
@@ -23,7 +23,7 @@ Participants evaluate three programmes of the fictional Al-Rawdah Municipal Serv
 
 ## The case study
 
-**Al-Rawdah Municipal Services Authority.** Al-Rawdah Municipal Services Authority is a fictional municipal authority with 24 permit offices and three programmes: Sayigh, a drafting assistant rolled out in phases with five volunteer offices first; Mujib, a citizen service chatbot tested with a randomised text-message encouragement; and Manhal, a data-sharing platform still to be rolled out. Participants work as its head of programme evaluation on a synthetic 52-week panel of 24 offices and three applicant groups, generated with a fixed seed, with planted selection into adoption, a fading effect, spillover to neighbouring offices and harm to one applicant group, so every estimate can be checked against the truth.
+**A municipal services authority.** The case organisation is a fictional municipal services authority (هيئة للخدمات البلدية) with 24 permit offices and three programmes: a permit-decision drafting assistant rolled out in phases with five volunteer offices first; a citizen service chatbot tested with a randomised text-message encouragement; and a data-sharing platform still to be rolled out. Participants work as its head of programme evaluation on a synthetic 52-week panel of 24 offices and three applicant groups, generated with a fixed seed, with planted selection into adoption, a fading effect, spillover to neighbouring offices and harm to one applicant group, so every estimate can be checked against the truth.
 
 ## The course
 
@@ -56,11 +56,11 @@ Slides: https://sdaiaacademy.github.io/ds-406/slides/day1.md
 
 Slides: https://sdaiaacademy.github.io/ds-406/slides/day2.md
 
-- **Session 1: Units, clusters and design effects**
+- **Session 1: Choosing a design the rollout can run**
   - Choose a randomisation unit that contains spillover and matches the rollout
-  - Estimate the intraclass correlation from data before the rollout
-  - Turn a design effect into an effective sample size
-  - [Lab 2.1: The unit and the design effect for Manhal (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_1_design_effect.ipynb)
+  - Match the rollout's rules to the designs they allow
+  - Compute what a waitlist design can detect, given the design effect
+  - [Lab 2.1: A design the data-sharing platform rollout can run (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_1_design_effect.ipynb)
 - **Session 2: Stepped-wedge rollouts**
   - Lay out a stepped-wedge schedule that meets a rollout deadline
   - Simulate the power of a stepped-wedge plan with office and week effects
@@ -70,12 +70,12 @@ Slides: https://sdaiaacademy.github.io/ds-406/slides/day2.md
   - Explain an encouragement design and who the compliers are
   - Estimate intention to treat, take-up and the complier effect
   - Say why comparing users with non-users misleads
-  - [Lab 2.3: Mujib's effect among compliers (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_3_encouragement.ipynb)
+  - [Lab 2.3: The chatbot's effect among compliers (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_3_encouragement.ipynb)
 - **Session 4: The measurement plan**
   - Fix the primary outcome, analysis and stopping rule before data
   - State the result that would change the decision
   - Write data terms and the notice to measured staff
-  - [Lab 2.4: The measurement plan for Manhal (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_4_measurement_plan.ipynb)
+  - [Lab 2.4: The measurement plan for the data-sharing platform (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_4_measurement_plan.ipynb)
 
 ### Day 3: After the rollout
 
@@ -86,11 +86,11 @@ Slides: https://sdaiaacademy.github.io/ds-406/slides/day3.md
   - Show the bias of adopter against non-adopter and before-after comparisons
   - Name what an estimator must hold fixed
   - [Lab 3.1: How the naive comparison overstates (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_1_selection.ipynb)
-- **Session 2: The phased rollout as evidence**
-  - Estimate group-time effects with not-yet-treated offices as controls
-  - Read an event study for anticipation and pre-trends
-  - Contrast the result with two-way fixed effects
-  - [Lab 3.2: Staggered estimate and event study (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_2_staggered_rollout.ipynb)
+- **Session 2: Reading a phased rollout for the committee**
+  - Choose the controls, base window, horizon and weights for a phased rollout with a training week
+  - Read an event study of a rollout for anticipation, peak and fade
+  - Report the staggered estimate with its interval and limits, and the fixed-effects number only as contrast
+  - [Lab 3.2: The drafting assistant's phased rollout, read for the committee (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_2_staggered_rollout.ipynb)
 - **Session 3: Who gains and who loses**
   - Estimate effects by office size, region and applicant group
   - Find harm to one group hidden by the average
@@ -211,4 +211,4 @@ An impact evaluation and value case for one of three synthetic programmes, or an
 
 SDAIA Academy · Data Science Track · Measuring the Impact of Data and AI Programmes
 
-Course version 2027.1.0 · engine 1.0.4 · built 2026-12-14 · commit c8947cc
+Course version 2027.2.1 · engine 1.0.4 · built 2026-12-15 · commit 435cfbe

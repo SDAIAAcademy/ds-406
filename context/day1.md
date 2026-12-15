@@ -1,7 +1,7 @@
 ---
 course: "Measuring the Impact of Data and AI Programmes"
 code: "DS-406"
-version: "2027.1.0"
+version: "2027.2.1"
 deck: "day1"
 day: 1
 language: "en"
@@ -30,13 +30,13 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 - **Session 3 · Measuring quality by blind review**: Sampled decisions rated without knowing how they were drafted, and how far raters agree
 - **Session 4 · Perceived versus measured gains**: What officers say they saved against what the logs show, office by office
 
-#### [day1#three-programmes] Al-Rawdah runs three programmes and must decide what to scale
+#### [day1#three-programmes] A municipal services authority runs three programmes and must decide what to scale
 
 *The case for four days*
 
-- **Sayigh · صائغ.** Drafts permit decision letters. Rolled out in phases: five volunteer offices in week 10, then weeks 18, 26 and 40. Three offices start next year.
-- **Mujib · مُجيب.** A citizen service chatbot. Applicants cannot be made to use it; a trial texted a link to a random half of 20,000 applicants.
-- **Manhal · منهل.** A data-sharing platform that pulls land and civil defence records. Every office must have it within a year. Not started.
+- **Permit-decision drafting assistant.** Drafts permit decision letters. Rolled out in phases: five volunteer offices in week 10, then weeks 18, 26 and 40. Three offices start next year.
+- **Citizen service chatbot.** Applicants cannot be made to use it; a trial texted a link to a random half of 20,000 applicants.
+- **Data-sharing platform.** Pulls land and civil defence records. Every office must have it within a year. Not started.
 
 24 permit offices in four regions. A synthetic 52-week panel, three applicant groups: individuals, businesses, developers. The generator knows the truth, so every estimate can be checked.
 
@@ -67,12 +67,12 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 *The logic model*
 
 1. **Inputs** licences, hosting, training, review
-2. **Activities** Sayigh drafts; officers edit and sign
+2. **Activities** The drafting assistant drafts; officers edit and sign
 3. **Outputs** drafts, active officers, templates
 4. **Outcomes** minutes per decision, days to decision, returns
 5. **Impact** correct decisions sooner, time for inspections
 
-> **The test.** An outcome is visible without the tool's own logs. If only Sayigh can count it, it is an output.
+> **The test.** An outcome is visible without the tool's own logs. If only the drafting assistant can count it, it is an output.
 
 #### [day1#adoption-framework] The national framework asks for indicators; you turn them into estimands
 
@@ -91,10 +91,10 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 
 | Part | C1, written as an estimand |
 | --- | --- |
-| Population | permit decisions in offices that adopted Sayigh |
+| Population | permit decisions in offices that adopted the drafting assistant |
 | Unit | a decision |
 | Outcome | officer handling minutes |
-| Contrast | with Sayigh against without, same offices and weeks |
+| Contrast | with the drafting assistant against without, same offices and weeks |
 | Horizon | weeks 0 to 26 after adoption |
 | Summary | mean difference in minutes, and as a percentage |
 
@@ -102,7 +102,7 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 
 *Reading a claim as an evaluator*
 
-- **Officer minutes.** Time an officer spends on one decision. Sayigh acts here first.
+- **Officer minutes.** Time an officer spends on one decision. The drafting assistant acts here first.
 - **Citizen days.** Days from complete application to decision. Mostly queue and inspections.
 - **Drafting only.** Minutes spent writing the letter, not reviewing it. Not logged anywhere.
 
@@ -117,14 +117,14 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 | C1 minutes | yes | case management system, by office and week |
 | C2 days | yes | case management system |
 | C3 quality | partly | returns are logged; quality needs a blind review |
-| C4 use | yes, but an output | Sayigh logs |
+| C4 use | yes, but an output | Drafting-assistant logs |
 | C5 money | partly | a value case built on C1 and C3 (Day 4) |
 
 #### [day1#check-logic] Where does it go in the logic model?
 
 *Checkpoint*
 
-**Question:** The monthly report of the director of permit offices says "officers used Sayigh in 31,000 decisions this quarter". Where does that number belong in Sayigh's logic model?
+**Question:** The monthly report of the director of permit offices says "officers used the drafting assistant in 31,000 decisions this quarter". Where does that number belong in the drafting assistant's logic model?
 
 - A. An outcome: decisions got faster
 - B. An output: what the programme produced
@@ -143,7 +143,7 @@ Turn the programme charter into a logic model with one estimand per claim, then 
 - [ ] The logic model, five levels (7 min)
 - [ ] One estimand per claim (9 min)
 - [ ] Which claims can the data test? (5 min)
-- [ ] ✱ Stretch: A logic model for Mujib from its charter paragraph
+- [ ] ✱ Stretch: A logic model for the citizen service chatbot from its charter paragraph
 
 ### Session 2: Outcomes that matter
 
@@ -159,7 +159,7 @@ Turn the programme charter into a logic model with one estimand per claim, then 
 
 *Lab 1.2, step 1*
 
-| Count, whole Authority | Weeks 1 to 26 | Weeks 27 to 52 |
+| Count, whole authority | Weeks 1 to 26 | Weeks 27 to 52 |
 | --- | --- | --- |
 | Drafts generated | 12,434 | 40,396 |
 | Logins | 7,108 | 22,692 |
@@ -190,13 +190,13 @@ A row of the panel is an office, a week and an applicant group. Small offices an
 
 *Lab 1.2, step 3*
 
-| Returned within 30 days | Office-weeks without Sayigh | With Sayigh |
+| Returned within 30 days | Office-weeks without the drafting assistant | With the drafting assistant |
 | --- | --- | --- |
 | Business | 6.4% | 4.3% |
 | Developer | 9.2% | 7.6% |
 | Individual | 10.5% | 13.0% |
 
-> **Not yet an effect.** Offices with Sayigh differ from offices without it. Day 3 estimates the effect properly.
+> **Not yet an effect.** Offices with the drafting assistant differ from offices without it. Day 3 estimates the effect properly.
 
 #### [day1#rework-cost] A returned decision costs money: price it, and quality enters the value case
 
@@ -211,7 +211,7 @@ cost_per_100 = 100 * (
 ```
 
 - **16,813** SAR per 100 decisions, week 1
-- **10%** of that cost is rework
+- **10%** of the cost is rework, over the year
 
 #### [day1#measure-table] Every measure has a claim, a definition, a source and an owner
 
@@ -224,7 +224,7 @@ cost_per_100 = 100 * (
 | Return rate, by group | quality | C3 | case management | quality unit |
 | Blind-rated quality | quality | C3 | blind review | programme evaluation |
 | Cost per 100 decisions | value | C5 | case management, finance | finance directorate |
-| Weekly active officers | activity | C4 | Sayigh logs | vendor, to the data office |
+| Weekly active officers | activity | C4 | Drafting-assistant logs | vendor, to the data office |
 
 #### [day1#goodhart] Target minutes alone and you will get faster wrong decisions
 
@@ -238,7 +238,7 @@ cost_per_100 = 100 * (
 
 *Checkpoint*
 
-**Question:** The deputy chief executive asks for two numbers on Sayigh's claim C1, faster decisions, for the quarterly review. Which pair gives him the claim without rewarding careless speed?
+**Question:** The deputy chief executive asks for two numbers on the drafting assistant's claim C1, faster decisions, for the quarterly review. Which pair gives him the claim without rewarding careless speed?
 
 - A. Drafts generated and minutes per decision
 - B. Survey minutes saved and satisfaction
@@ -278,7 +278,7 @@ Replace five activity counts with outcome measures, including rework and error c
 - Two trained raters score each letter on a four-point rubric.
 - Raters never see how a letter was drafted, or which office wrote it.
 
-- **Why blind.** A rater who knows a letter came from Sayigh rates their expectation of Sayigh along with the letter.
+- **Why blind.** A rater who knows a letter came from the drafting assistant rates their expectation of the drafting assistant along with the letter.
 
 #### [day1#rating-plan] Write the plan before anyone rates a letter
 
@@ -287,7 +287,7 @@ Replace five activity counts with outcome measures, including rework and error c
 | Part | In the solution |
 | --- | --- |
 | Sample | 120 decisions a quarter, at random, drawn by the quality unit |
-| Strata | office, applicant group, drafted with Sayigh or by hand |
+| Strata | office, applicant group, drafted by the assistant or by hand |
 | Rubric | 1 wrong or no legal basis; 2 reasons incomplete; 3 complete, minor wording; 4 right, complete, clear |
 | Blinding | office, officer, template footer and draft identifiers removed; one letter style |
 | Agreement | weighted kappa every batch; below 0.6 triggers calibration |
@@ -308,23 +308,23 @@ kappa = (po - pe) / (1 - pe)
 - Kappa 0 is chance; 1 is perfect agreement.
 - On an ordered scale, weight disagreements by their size.
 
-#### [day1#kappa-result] 72% agreement is only a kappa of 0.44
+#### [day1#kappa-result] 72.5% agreement is only a kappa of 0.44
 
 *Lab 1.3, full mode*
 
-- **72%** agree on pass or fail
+- **72.5%** agree on pass or fail, 29 of 40 letters
 - **0.44** Cohen's kappa, pass or fail
 - **0.52** quadratic-weighted kappa, four levels
 
-Rater A passes 53% of letters, rater B 70%. Rater B scores 0.35 points higher on average.
+Rater A passes 52.5% of letters, rater B 70%. Rater B scores 0.35 points higher on average.
 
-#### [day1#unblinded] The manager who knew rated Sayigh letters higher than the blind raters did
+#### [day1#unblinded] The manager who knew rated assistant-drafted letters higher than the blind raters did
 
 *Lab 1.3, step 4*
 
 | Item | Value |
 | --- | --- |
-| Blind raters, Sayigh minus by hand | +0.50 points |
+| Blind raters, assistant-drafted minus by hand | +0.50 points |
 | Manager, unblinded | +0.80 points |
 
 The same 40 letters. The vendor's report quotes the manager's number.
@@ -341,7 +341,7 @@ The same 40 letters. The vendor's report quotes the manager's number.
 
 *Checkpoint*
 
-**Question:** Your next batch of 120 letters has 78% agreement and a weighted kappa of 0.41. Rater B's mean is 0.4 points above rater A's. What should she do before using the scores?
+**Question:** Your next batch of 120 letters has 78% agreement and a weighted kappa of 0.41. Rater B's mean is 0.4 points above rater A's. What should you do before using the scores?
 
 - A. Run a calibration session on anchor letters, then rate again
 - B. Use the scores: 78% agreement is high enough
@@ -417,7 +417,7 @@ The mean gap is 13.1 minutes in volunteer offices and 9.4 in the others.
 *What to do with the survey*
 
 - **The logs.** Decide C1 and feed the value case.
-- **The survey.** Says how officers experience Sayigh, which predicts whether they keep using it.
+- **The survey.** Says how officers experience the drafting assistant, which predicts whether they keep using it.
 
 > **Never multiply survey minutes by officer cost.** The vendor's value claim on Day 4 does exactly that.
 
@@ -425,7 +425,7 @@ The mean gap is 13.1 minutes in volunteer offices and 9.4 in the others.
 
 *Checkpoint*
 
-**Question:** The citizen channels manager's team surveyed Mujib's users: they say the chatbot saves them a 20-minute call. The contact centre logs show fewer calls from applicants randomly encouraged to use it than from the others. Which belongs in the value case?
+**Question:** The citizen channels manager's team surveyed the chatbot's users: they say the chatbot saves them a 20-minute call. The contact centre logs show fewer calls from applicants randomly encouraged to use it than from the others. Which belongs in the value case?
 
 - A. 20 minutes per user, from the survey
 - B. The mean of the survey and the logs
@@ -454,10 +454,10 @@ Compare self-reported time savings with logged handling times for the same offic
 - **Four kinds of measure.** Activity, speed, quality, value. Speed always travels with quality.
 - **Measured over felt.** Blind ratings and logs decide; surveys describe experience.
 
-#### [day1#next] Design before the rollout: Manhal has not started yet
+#### [day1#next] Design before the rollout: the data-sharing platform has not started yet
 
 *Tomorrow*
 
-- Read the Manhal paragraph in `labs/data/programme_briefs.md`.
+- Read the paragraph on the data-sharing platform in `labs/data/programme_briefs.md`.
 - Refresh power by simulation (DS-302): Day 2 simulates a stepped-wedge trial.
 - Bring one question: what would you want fixed before a rollout starts?

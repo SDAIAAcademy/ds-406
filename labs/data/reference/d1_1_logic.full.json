@@ -6,13 +6,13 @@
   "a blind quality review of sampled decisions"
  ],
  "activities": [
-  "Sayigh drafts decision letters from the application and inspection notes",
+  "The drafting assistant drafts decision letters from the application and inspection notes",
   "officers review, edit and sign each draft",
   "training at go-live"
  ],
  "outputs": [
   "drafts generated",
-  "officers using Sayigh each week",
+  "officers using the drafting assistant each week",
   "templates used"
  ],
  "outcomes": [
@@ -23,6 +23,6 @@
  "impact": [
   "citizens get correct permit decisions sooner",
   "officer time freed for inspections",
-  "net cost per decision to the Authority"
+  "net cost per decision to the authority"
  ]
 }

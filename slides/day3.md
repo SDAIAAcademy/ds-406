@@ -1,7 +1,7 @@
 ---
 course: "Measuring the Impact of Data and AI Programmes"
 code: "DS-406"
-version: "2027.1.0"
+version: "2027.2.1"
 deck: "day3"
 day: 3
 language: "en"
@@ -26,7 +26,7 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 *Today*
 
 - **Session 1 · Selection into adoption**: The keenest offices adopted first, so simple comparisons flatter the tool
-- **Session 2 · The phased rollout as evidence**: Group-time effects with not-yet-treated offices as controls, and the event study
+- **Session 2 · Reading a phased rollout for the committee**: DS-303's staggered estimator applied to a rollout: controls, base window, horizon and weights, and the result in three sentences
 - **Session 3 · Who gains and who loses**: Effects by office and applicant group, and the harm an average can hide
 - **Session 4 · Effects that spill or fade**: Novelty that wears off, neighbours that benefit, and the sensitivity table
 
@@ -34,7 +34,7 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 
 *Review of Day 2*
 
-**Question:** Had the director of permit offices asked you before Sayigh's rollout, with every office to be equipped within a year, which design would you have proposed?
+**Question:** Had the director of permit offices asked you before the drafting assistant's rollout, with every office to be equipped within a year, which design would you have proposed?
 
 - A. Twelve offices now, twelve never
 - B. Volunteers first, the rest when ready
@@ -51,7 +51,7 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 - Show the bias of adopter against non-adopter and before-after comparisons
 - Name what an estimator must hold fixed
 
-#### [day3#rollout-waves] Sayigh reached the offices in four waves, the keenest first
+#### [day3#rollout-waves] The drafting assistant reached the offices in four waves, the keenest first
 
 *What happened*
 
@@ -63,7 +63,7 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 | Fourth | 40 | 4 | by the director |
 | Not yet | - | 3 | next year |
 
-#### [day3#faster-before] The earlier a wave adopted, the faster it already was before Sayigh
+#### [day3#faster-before] The earlier a wave adopted, the faster it already was before the drafting assistant
 
 *Lab 3.1, step 1*
 
@@ -75,25 +75,25 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 | Week 40 | 62.4 min |
 | Not yet | 66.5 min |
 
-Mean handling minutes per decision in weeks 1 to 9, before any office had Sayigh.
+Mean handling minutes per decision in weeks 1 to 9, before any office had the drafting assistant.
 
 #### [day3#naive-cross] Adopters against non-adopters says 13 minutes; the truth is under 8
 
 *Lab 3.1, step 2*
 
-- **-13.3** minutes: office-weeks with Sayigh minus without, weeks 27 to 30
+- **-13.3** minutes: office-weeks with the drafting assistant minus without, weeks 27 to 30
 - **-7.8** the truth for those office-weeks
 - **-5.6** minutes of bias, all selection
 
-#### [day3#before-after] Before and after counts every shared change as Sayigh's
+#### [day3#before-after] Before and after counts every shared change as the drafting assistant's
 
 *Lab 3.1, step 3*
 
 - Pilot offices, weeks 12 to 17 against 1 to 9: **-9.5** minutes.
-- Offices without Sayigh, the same weeks: **-1.3**.
+- Offices without the drafting assistant, the same weeks: **-1.3**.
 - The difference of the two: **-8.3**; the truth: **-9.0**.
 
-- **The drift.** Offices never on Sayigh went from 66.7 minutes in weeks 1 to 4 to 59.6 in weeks 49 to 52: the case system matures for everyone.
+- **The drift.** Offices never on the drafting assistant went from 66.7 minutes in weeks 1 to 4 to 59.6 in weeks 49 to 52: the case system matures for everyone.
 
 #### [day3#two-biases] Hold each office's level and each week's shared change fixed
 
@@ -109,7 +109,7 @@ Mean handling minutes per decision in weeks 1 to 9, before any office had Sayigh
 
 *What remains assumed*
 
-- Differences in differences assume adopters would have moved like not-yet offices without Sayigh.
+- Differences in differences assume adopters would have moved like not-yet offices without the drafting assistant.
 - Flat leads in the event study support it before go-live; nothing tests it after.
 - Keen offices that also improve faster would bias even the best estimator: say so in the brief.
 
@@ -128,7 +128,7 @@ Mean handling minutes per decision in weeks 1 to 9, before any office had Sayigh
 
 Lab 3.1 · 25 min
 
-Show how comparing adopters with non-adopters, and pilot offices before and after, overstates Sayigh's effect against the known truth.
+Show how comparing adopters with non-adopters, and pilot offices before and after, overstates the drafting assistant's effect against the known truth.
 
 [D3_1_selection.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_1_selection.ipynb)
 
@@ -138,25 +138,27 @@ Show how comparing adopters with non-adopters, and pilot offices before and afte
 - [ ] The two biases side by side (7 min)
 - [ ] ✱ Stretch: Match on minutes before the rollout: does it fix it?
 
-### Session 2: The phased rollout as evidence
+### Session 2: Reading a phased rollout for the committee
 
-#### [day3#s2] The phased rollout as evidence
+#### [day3#s2] Reading a phased rollout for the committee
 
 *Session 2*
 
-- Estimate group-time effects with not-yet-treated offices as controls
-- Read an event study for anticipation and pre-trends
-- Contrast the result with two-way fixed effects
+- Choose the controls, base window, horizon and weights for a phased rollout with a training week
+- Read an event study of a rollout for anticipation, peak and fade
+- Report the staggered estimate with its interval and limits, and the fixed-effects number only as contrast
 
 #### [day3#group-time] Compare each wave with the offices not yet treated, week by week
 
-*Recap from DS-303, applied*
+*Recall from DS-303*
 
 1. **Wave g, week t** change from its base window to week t
 2. **Not-yet offices** the same change, same weeks
 3. **Effect (g, t)** one group-time effect
 
 Average the post-adoption effects, weighting waves by size, for one number; by weeks since go-live for the event study.
+
+DS-303 taught the estimator. Today makes the choices a real rollout forces, and reports them.
 
 #### [day3#training-week] Leave the training week out of the base, or every later week looks faster
 
@@ -169,7 +171,7 @@ The activity log shows 1,326 training hours, all in the week before go-live.
 
 #### [day3#one-cohort] One wave by hand matches the helper to the third decimal
 
-*Lab 3.2, step 2*
+*Lab 3.2, step 2: audit the tool*
 
 ```python
 # file: Lab 3.2
@@ -181,13 +183,15 @@ d_c = (m.loc[ctrl, t] - m.loc[ctrl, base].mean(axis=1)).mean()
 effect_gt = d_t - d_c       # wave 18, weeks 18-25: -8.28 minutes
 ```
 
-#### [day3#att-result] Sayigh saves about 6 minutes a decision, a tenth, not the 40% claimed
+#### [day3#att-result] The drafting assistant saves about 6 minutes a decision, a tenth, not the 40% claimed
 
 *Lab 3.2, full mode*
 
 - **-5.9** minutes per decision, all waves
 - **-6.7 to -5.4** 95% interval, 400 resamples of offices
 - **-7.1** the truth: just outside the interval
+
+The interval comes from resampling whole offices, the unit that adopted. The truth lies just outside it, because some comparison offices were already touched by their neighbours: Session 4 measures that.
 
 #### [day3#event-study] Flat before go-live, a peak in the first weeks, then a fade
 
@@ -197,13 +201,36 @@ Figure: Minutes per decision by weeks since go-live, 95% band from resampling of
 
 #### [day3#twfe-contrast] Two-way fixed effects gives another number for reasons you did not choose
 
-*Lab 3.2, step 5*
+*Recall from DS-303 · Lab 3.2, step 5*
 
 **-7.8** minutes, two-way fixed effects (standard error 0.43)
 
 - It uses earlier adopters as controls for later ones.
 - With a fading effect, those comparisons distort the average.
 - Closer to the truth here by luck: two biases offset.
+
+> **For the report.** Give the staggered estimate as the result; put this number in an appendix, with one line on why it is not used.
+
+#### [day3#rollout-choices] Four choices sit behind the one number the committee hears
+
+*What the rollout forces you to decide*
+
+| Choice | Answer for the drafting assistant | Why |
+| --- | --- | --- |
+| Controls | offices not yet treated, nor training | more offices than never-treated alone |
+| Base window | four weeks before the training week | training slowed officers down |
+| Horizon | only weeks with untreated controls left | from week 39, only the three not-yet offices remain |
+| Weights | waves by their size | the committee decides for all offices |
+
+> **Write them down before you run it.** Each one changes the number.
+
+#### [day3#committee-sentence] A number, its interval and its limits, and the fixed-effects figure left out
+
+*The result, in three sentences*
+
+- "The drafting assistant saves about 6 minutes per decision, between 5.4 and 6.7, a tenth of the time, not the 40% claimed. The saving peaks in the first weeks after go-live and then fades. Comparison offices were partly exposed to their neighbours, so the saving may be somewhat larger."
+
+> **What goes wrong.** Quoting -7.8 because it is closer to the claim. It is closer by luck.
 
 #### [day3#check-staggered] Which offices may serve as controls?
 
@@ -216,19 +243,19 @@ Figure: Minutes per decision by weeks since go-live, 95% band from resampling of
 - C. Offices not yet treated, nor training, in week 30
 - D. Only the three offices never treated in the year
 
-#### [day3#lab-3-2] Staggered estimate and event study
+#### [day3#lab-3-2] The drafting assistant's phased rollout, read for the committee
 
 Lab 3.2 · 25 min
 
-Estimate the effect with a staggered-adoption estimator, using offices not yet treated as controls, plot the event study and contrast it with two-way fixed effects.
+Apply DS-303's staggered estimator to the drafting assistant's four waves: audit one wave by hand, aggregate by wave size with a bootstrap interval, read the event study, and write the result in three sentences.
 
 [D3_2_staggered_rollout.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_2_staggered_rollout.ipynb)
 
 - [ ] The training week and the base window (4 min)
-- [ ] One cohort by hand (6 min)
-- [ ] All cohorts, aggregated, with a bootstrap interval (6 min)
-- [ ] The event-study plot (6 min)
-- [ ] Two-way fixed effects for contrast (3 min)
+- [ ] One wave by hand, to audit the helper (6 min)
+- [ ] All waves, weighted by size, with a bootstrap interval (6 min)
+- [ ] The event study: anticipation, peak and fade (6 min)
+- [ ] Fixed effects for contrast, and the result in three sentences (3 min)
 - [ ] ✱ Stretch: Offices never treated in the window as the only controls
 
 ### Session 3: Who gains and who loses
@@ -304,7 +331,7 @@ Staggered estimates on each group's office-weeks; all 24 offices in each.
 
 **Question:** Your table shows the East region gaining the most minutes, and individual applicants getting more returns. Neither result changes the average much. What should the brief say?
 
-- A. Scale fastest in the East, where Sayigh works best
+- A. Scale fastest in the East, where the drafting assistant works best
 - B. Only the average, since subgroups are uncertain
 - C. Neither, after a correction for 13 comparisons
 - D. The harm to individual applicants as a finding; regions as description
@@ -346,10 +373,10 @@ Estimate effects by office size, region and citizen group (individual, business 
 *Spillover*
 
 - Offices of a region share templates and a coordinator.
-- Sayigh's letter templates travel to offices without it.
+- The drafting assistant's letter templates travel to offices without it.
 - The comparison offices get faster: treated minus control is too small.
 
-- **The test.** On untreated office-weeks only, regress minutes on the share of the region's other offices that have Sayigh, with office and week effects.
+- **The test.** On untreated office-weeks only, regress minutes on the share of the region's other offices that have the drafting assistant, with office and week effects.
 
 #### [day3#spillover-result] Correcting the controls for spillover moves the estimate onto the truth
 
@@ -361,7 +388,7 @@ Estimate effects by office size, region and citizen group (individual, business 
 | Spillover-corrected | -7.2 min |
 | Truth | -7.1 min |
 
-Spillover: -1.5 minutes when all neighbours have Sayigh (standard error 0.6; planted: -1.0).
+Spillover: -1.5 minutes when all neighbours have the drafting assistant (standard error 0.6; planted: -1.0).
 
 #### [day3#sensitivity-table] Every reasonable specification saves 5 to 8 minutes, never 40%
 
@@ -381,7 +408,7 @@ Spillover: -1.5 minutes when all neighbours have Sayigh (standard error 0.6; pla
 
 *Putting Day 3 together*
 
-1. Sayigh saves about 6 to 7 minutes a decision, a tenth of officer time on a file.
+1. The drafting assistant saves about 6 to 7 minutes a decision, a tenth of officer time on a file.
 2. The saving is largest in the first weeks and settles near 6 minutes.
 3. Individual applicants' decisions are returned more often, and we can fix it.
 4. The vendor's comparisons overstate it: selection and the novelty window.
@@ -390,7 +417,7 @@ Spillover: -1.5 minutes when all neighbours have Sayigh (standard error 0.6; pla
 
 *Checkpoint*
 
-**Question:** Offices not yet on Sayigh copied its letter templates from neighbouring offices and got faster. What does that do to the staggered estimate that uses them as controls?
+**Question:** Offices not yet on the drafting assistant copied its letter templates from neighbouring offices and got faster. What does that do to the staggered estimate that uses them as controls?
 
 - A. Makes the effect look larger than it is
 - B. Nothing: the estimator removes it
@@ -423,6 +450,6 @@ Test whether the effect decays after eight weeks or spills to neighbouring offic
 
 *Tomorrow*
 
-- Read `labs/data/nasaq_report.md`, the vendor's impact report, once.
-- Choose your capstone programme: Sayigh, Mujib or Manhal.
+- Read `labs/data/vendor_report.md`, the vendor's impact report, once.
+- Choose your capstone programme: the drafting assistant, the citizen service chatbot or the data-sharing platform.
 - Bring your lift sentence.

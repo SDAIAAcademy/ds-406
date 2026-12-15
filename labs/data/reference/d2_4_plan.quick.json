@@ -1,8 +1,8 @@
 [
  {
-  "programme": "Manhal",
+  "programme": "Data-sharing platform",
   "fixed_before": "week 1 of the rollout",
-  "estimand": "Mean difference in days from complete application to decision, with Manhal against without, for applications that need land registry or civil defence records, over the 48 weeks of the rollout, all 24 offices",
+  "estimand": "Mean difference in days from complete application to decision, with the data-sharing platform against without, for applications that need land registry or civil defence records, over the 48 weeks of the rollout, all 24 offices",
   "primary_outcome": "days from complete application to signed decision, per application, averaged per office-week; applications withdrawn are excluded and counted separately",
   "secondary_outcomes": [
    "officer handling minutes per decision",
@@ -10,16 +10,16 @@
    "share of applications where the applicant was asked for a record"
   ],
   "design": "stepped wedge: 4 baseline weeks, then 4 offices switch on in weeks 5, 13, 21, 29, 37 and 45; order drawn at random with seed 406 by the evaluation unit, published before week 1",
-  "analysis": "office-week means regressed on the Manhal flag with office and week effects; standard errors clustered by office; 95% interval with the t distribution on 23 degrees of freedom",
+  "analysis": "office-week means regressed on the data-sharing platform flag with office and week effects; standard errors clustered by office; 95% interval with the t distribution on 23 degrees of freedom",
   "power": "0.85 for a reduction of 0.7 days, by simulation with 1,000 trials (Lab 2.2)",
-  "stopping_rule": "no stop for benefit; the order of offices is fixed. Stop the rollout for harm if, at the quarterly safety look, returns for correction in Manhal offices are 3 points or more above the same weeks in offices without it, for any applicant group",
+  "stopping_rule": "no stop for benefit; the order of offices is fixed. Stop the rollout for harm if, at the quarterly safety look, returns for correction in offices with the data-sharing platform are 3 points or more above the same weeks in offices without it, for any applicant group",
   "decision_rule": {
    "stop": "the whole interval lies above -0.7 days (its lower end is above -0.7): even the best case is smaller than the smallest effect worth acting on",
-   "continue": "any other result, for example an interval that includes both 0 and -0.7 days: keep Manhal, fix the record feeds, measure another quarter",
-   "scale": "the interval lies below 0 and its point estimate is at or below -0.7 days: extend Manhal to the next record sources"
+   "continue": "any other result, for example an interval that includes both 0 and -0.7 days: keep the data-sharing platform, fix the record feeds, measure another quarter",
+   "scale": "the interval lies below 0 and its point estimate is at or below -0.7 days: extend the data-sharing platform to the next record sources"
   },
   "data": {
-   "purpose": "to evaluate whether Manhal shortens the time to a permit decision; not to assess or rank individual officers",
+   "purpose": "to evaluate whether the data-sharing platform shortens the time to a permit decision; not to assess or rank individual officers",
    "minimisation": [
     "office, week, applicant group and timestamps only; no applicant names, ID numbers or addresses",
     "officer identifiers replaced by a key held by the data office; the evaluation team never sees names",
@@ -29,7 +29,7 @@
    "access": "the evaluation unit and the data protection officer; no access for office managers",
    "reporting": "aggregates only, by office-week or larger; no table with fewer than 10 decisions in a cell"
   },
-  "notice": "From the week Manhal starts in your office, the evaluation unit will measure how long permit files that need land registry or civil defence records take, from complete application to decision. The purpose is to learn whether Manhal helps. It will not be used to assess, rank or discipline anyone. We use the dates and times the case system already records, with officer names replaced by a code we cannot read. Results are reported for offices, never for individuals, and the data are deleted 12 months after the committee decides. Questions go to the data protection officer or to the evaluation unit."
+  "notice": "From the week the data-sharing platform starts in your office, the evaluation unit will measure how long permit files that need land registry or civil defence records take, from complete application to decision. The purpose is to learn whether the data-sharing platform helps. It will not be used to assess, rank or discipline anyone. We use the dates and times the case system already records, with officer names replaced by a code we cannot read. Results are reported for offices, never for individuals, and the data are deleted 12 months after the committee decides. Questions go to the data protection officer or to the evaluation unit."
  },
- "582b2727bb347e3edead70959775e43ddba137445eb2fffdce823d6f0f931623"
+ "b62f179ab81e3651bc7d4700e6aa2a076467b0430b0af55be1a1c45cb132434e"
 ]

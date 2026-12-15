@@ -1,6 +1,6 @@
 # Capstone: the impact briefing
 
-You evaluate one programme of Al-Rawdah Municipal Services Authority as its head of programme evaluation would:
+You evaluate one programme of the case organisation, a municipal services authority, as its head of programme evaluation would:
 plan first, then data, then estimate, value case and a brief, and finally a ten-minute briefing to
 a panel playing the executive committee.
 
@@ -8,9 +8,9 @@ a panel playing the executive committee.
 
 | Programme | What you receive | What the committee decides |
 |---|---|---|
-| Sayigh | a new phased rollout to 24 offices: offices, weekly panel by applicant group, activity logs | keep, change or stop the drafting assistant |
-| Mujib | a new SMS encouragement trial of 20,000 applicants | whether to promote the chatbot to every applicant |
-| Manhal | a randomised stepped-wedge rollout in six steps of four offices, one year of days to decision | whether to keep the platform and what it is worth |
+| Drafting assistant | a new phased rollout to 24 offices: offices, weekly panel by applicant group, activity logs | keep, change or stop the drafting assistant |
+| Chatbot | a new SMS encouragement trial of 20,000 applicants | whether to promote the chatbot to every applicant |
+| Data-sharing platform | a randomised stepped-wedge rollout in six steps of four offices, one year of days to decision | whether to keep the data-sharing platform and what it is worth |
 
 An approved, anonymised programme from your employer can replace these. Ask the trainer before Day 4
 ends; you need data with a comparison and a written agreement that the data may be used.
@@ -25,7 +25,7 @@ ends; you need data with a comparison and a written agreement that the data may 
 2. **Release the data** from `labs/` with the seed your trainer gives you:
 
    ```
-   uv run python capstone/starter.py --programme manhal --seed 1234 --plan ../my-capstone/plan.md --out ../my-capstone/data
+   uv run python capstone/starter.py --programme platform --seed 1234 --plan ../my-capstone/plan.md --out ../my-capstone/data
    ```
 
    The starter refuses to write data until the plan has every section, then prints the plan's
@@ -35,8 +35,8 @@ ends; you need data with a comparison and a written agreement that the data may 
 3. **Estimate** in one notebook: the main estimate with a 95% interval from resampling the cluster,
    the naive comparison for contrast, and a sensitivity table of at least four rows.
 4. **Value case**: one year's net value as a distribution, with the probability of breaking even
-   and the input that matters most. Costs and prices come from `labs/data/sayigh_charter.md`
-   (Sayigh) or `labs/data/programme_briefs.md` (Mujib, Manhal); state any further assumption as
+   and the input that matters most. Costs and prices come from `labs/data/drafting_charter.md`
+   (the drafting assistant) or `labs/data/programme_briefs.md` (the chatbot, the data-sharing platform); state any further assumption as
    yours.
 5. **Brief**: at most two pages, opening with one recommendation and its conditions, every number
    with its interval, probabilities in the course's words.

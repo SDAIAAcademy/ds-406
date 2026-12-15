@@ -1,11 +1,11 @@
-"""Helpers for the DS-406 labs: the data of Al-Rawdah Municipal Services Authority and shared tools.
+"""Helpers for the DS-406 labs: the data of the case organisation (a municipal services authority) and shared tools.
 
-    import rawdah as U
+    import municipal as U
     pan = U.panel()               # office x week x applicant group
     ow = U.office_week(pan)       # office x week, decision-weighted
     gt = U.att_gt(ow, U.offices())
 
-Quick mode (RAWDAH_QUICK=1) lowers the number of simulations and resamples, so every solution runs
+Quick mode (DS406_QUICK=1) lowers the number of simulations and resamples, so every solution runs
 in a minute or two on a laptop processor. Numbers on the slides come from full mode.
 """
 
@@ -26,10 +26,10 @@ DATA = LABS / "data"
 REF = DATA / "reference"
 ART = LABS / "artifacts"
 
-QUICK = os.environ.get("RAWDAH_QUICK", "0") == "1"
+QUICK = os.environ.get("DS406_QUICK", "0") == "1"
 MODE = "quick" if QUICK else "full"
-STRICT = os.environ.get("RAWDAH_STRICT", "0") == "1"        # solution runs: a failed check stops the run
-WRITE_REF = os.environ.get("RAWDAH_WRITE_REF", "0") == "1"  # the trainer's run that writes data/reference/
+STRICT = os.environ.get("DS406_STRICT", "0") == "1"        # solution runs: a failed check stops the run
+WRITE_REF = os.environ.get("DS406_WRITE_REF", "0") == "1"  # the trainer's run that writes data/reference/
 NOT_YET = 10_000                                            # adoption week of an office outside the window
 
 MINUTE_SAR = 2.6           # fully loaded cost of an officer minute (the charter)
@@ -42,7 +42,7 @@ def pick(full, quick):
 
 
 def check(ok: bool, what: str) -> bool:
-    """Print a self-check. In a solution run (RAWDAH_STRICT=1) a failed check stops the run."""
+    """Print a self-check. In a solution run (DS406_STRICT=1) a failed check stops the run."""
     print(("✅ " if ok else "❌ ") + what)
     if STRICT and not ok:
         raise AssertionError(what)
@@ -143,7 +143,7 @@ def _csv(name: str) -> pd.DataFrame:
 
 
 def offices() -> pd.DataFrame:
-    """24 permit offices: region, size, officers, whether they volunteered, Sayigh adoption week (empty: not yet)."""
+    """24 permit offices: region, size, officers, whether they volunteered, drafting-assistant adoption week (empty: not yet)."""
     d = _csv("offices.csv").copy()
     d["adopt_week"] = d["adopt_week"].astype("Int64")
     return d
@@ -166,12 +166,12 @@ def ratings() -> pd.DataFrame:
     return _csv("ratings.csv").copy()
 
 
-def manhal_pre() -> pd.DataFrame:
-    return _csv("manhal_pre.csv").copy()
+def platform_pre() -> pd.DataFrame:
+    return _csv("platform_pre.csv").copy()
 
 
-def mujib() -> pd.DataFrame:
-    return _csv("mujib_trial.csv").copy()
+def chatbot_trial() -> pd.DataFrame:
+    return _csv("chatbot_trial.csv").copy()
 
 
 def truth() -> dict:
@@ -293,7 +293,7 @@ def words_for(p: float) -> str:
 
 
 def region_share(ow: pd.DataFrame) -> pd.Series:
-    """For each office-week row: the share of the other offices in the same region that use Sayigh that week."""
+    """For each office-week row: the share of the other offices in the same region that use the drafting assistant that week."""
     t = ow[["office", "region", "week", "treated"]]
     tot = t.groupby(["region", "week"]).treated.transform("sum")
     n = t.groupby(["region", "week"]).office.transform("count")

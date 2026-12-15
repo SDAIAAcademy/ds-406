@@ -1,8 +1,8 @@
 {
  "decision": "continue",
  "conditions": [
-  "Rewrite Sayigh's templates for individual applicants within 8 weeks, and confirm in the next quarterly blind review that their returns are back to the rate before Sayigh (10.2%).",
-  "Raise the share of decisions drafted with Sayigh from 77% to 87% by the end of next quarter, measured from the logs.",
+  "Rewrite the drafting assistant's templates for individual applicants within 8 weeks, and confirm in the next quarterly blind review that their returns are back to the rate before the drafting assistant (10.2%).",
+  "Raise the share of decisions drafted by the assistant from 77% to 87% by the end of next quarter, measured from the logs.",
   "Decide on the last three offices at the quarterly review in week 13 of next year, against these two targets, not before."
  ]
 }

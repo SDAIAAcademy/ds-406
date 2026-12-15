@@ -1,8 +1,8 @@
 {
- "stopping_rule": "no stop for benefit; the order of offices is fixed. Stop the rollout for harm if, at the quarterly safety look, returns for correction in Manhal offices are 3 points or more above the same weeks in offices without it, for any applicant group",
+ "stopping_rule": "no stop for benefit; the order of offices is fixed. Stop the rollout for harm if, at the quarterly safety look, returns for correction in offices with the data-sharing platform are 3 points or more above the same weeks in offices without it, for any applicant group",
  "decision_rule": {
   "stop": "the whole interval lies above -0.7 days (its lower end is above -0.7): even the best case is smaller than the smallest effect worth acting on",
-  "continue": "any other result, for example an interval that includes both 0 and -0.7 days: keep Manhal, fix the record feeds, measure another quarter",
-  "scale": "the interval lies below 0 and its point estimate is at or below -0.7 days: extend Manhal to the next record sources"
+  "continue": "any other result, for example an interval that includes both 0 and -0.7 days: keep the data-sharing platform, fix the record feeds, measure another quarter",
+  "scale": "the interval lies below 0 and its point estimate is at or below -0.7 days: extend the data-sharing platform to the next record sources"
  }
 }

@@ -1,7 +1,7 @@
 ---
 course: "Measuring the Impact of Data and AI Programmes"
 code: "DS-406"
-version: "2027.1.0"
+version: "2027.2.1"
 deck: "day4"
 day: 4
 language: "en"
@@ -34,9 +34,9 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 
 *Review of Day 3*
 
-**Question:** Sayigh saved about 7.8 minutes a decision in its first eight weeks and about 6 afterwards. The vendor measured the pilot's first six weeks. Which effect should a value case for next year use?
+**Question:** The drafting assistant saved about 7.8 minutes a decision in its first eight weeks and about 6 afterwards. The vendor measured the pilot's first six weeks. Which effect should a value case for next year use?
 
-- A. 7.8 minutes, what Sayigh can do
+- A. 7.8 minutes, what the drafting assistant can do
 - B. About 6 minutes, the effect after the first weeks
 - C. 6.9 minutes, the midpoint
 - D. 9.5 minutes, the pilot's own change
@@ -51,13 +51,15 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 - Propagate an effect interval through costs and benefits
 - Find the probability of breaking even and the break-even adoption rate
 
-#### [day4#three-promises] Three numbers for Sayigh's yearly value, and only one has a range
+#### [day4#three-promises] Three numbers for the drafting assistant's yearly value, and only one has a range
 
-*What Sayigh is worth*
+*What the drafting assistant is worth*
 
-- **SAR 6.0 m** the charter's promise, C5
-- **SAR 3.4 m** the vendor's report, R7: 18% of officer time at 24 offices
+- **SAR 6.0 m** the charter's promise, claim C5
+- **SAR 3.4 m** the vendor's report, claim R7: 18% of officer time at 24 offices
 - **SAR 0.0 m** net, typical year; -0.4 to +0.5 m in 90% of simulated years, Lab 4.1
+
+> **In plain words.** SAR m means millions of Saudi riyals. The first two count benefits only, with no costs and no range. Net value subtracts the costs.
 
 #### [day4#value-inputs] Each input has a source, and the uncertain ones have a range
 
@@ -67,11 +69,13 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 | --- | --- | --- |
 | Decisions a year, 24 offices | 140,511 | case system |
 | Effect, minutes per decision | 400 bootstrap draws, around -5.9 | Lab 3.2 |
-| Decisions drafted with Sayigh | 77%, weeks 8+ after go-live | Sayigh logs |
+| Decisions drafted by the assistant | 77%, weeks 8+ after go-live | Drafting-assistant logs |
 | Saved minutes that go to other work | 60% to 100%, most likely 80% | owner's judgement |
 | Returns by applicant group | estimate and interval | Lab 3.3 |
 | Officer minute; a return | SAR 2.6; SAR 180 | charter |
 | Licence, integration, blind review | SAR 1.63 m a year | charter |
+
+> **Why it matters.** A saved minute is worth SAR 2.6 only if it goes to other work.
 
 #### [day4#value-formula] Draw every uncertain input together, and compute the year many times
 
@@ -81,11 +85,13 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 # file: Lab 4.1
 eff = rng.choice(EFFECT_DRAWS, n)              # minutes, from the bootstrap
 red = rng.triangular(0.6, 0.8, 1.0, n)         # share of time redeployed
-use = rng.normal(0.77, 0.04, n).clip(0, 1)     # share drafted with Sayigh
+use = rng.normal(0.77, 0.04, n).clip(0, 1)     # share drafted by the assistant
 benefit = decisions * -eff * (use / 0.77) * red * 2.6
 returns = sum(d_g * rng.normal(est_g, sd_g, n) * 180 for each group g)
 net = benefit - returns - 1_630_000
 ```
+
+> **In plain words.** Each run draws one value for every uncertain input and computes one possible year. Together, the runs form a distribution: the values a year can take, and how often each occurs.
 
 #### [day4#value-distribution] As it is, a year pays back about half the time; fixing one harm makes it very likely
 
@@ -93,11 +99,13 @@ net = benefit - returns - 1_630_000
 
 Figure: 20,000 simulated years. As is: median SAR +0.02 m, P(break even) 53%. Templates fixed: 91%.
 
+**P(break even)**, the probability of breaking even: the share of simulated years whose net value is zero or more.
+
 #### [day4#break-even-use] At 87% use, a year pays back four times in five
 
 *Lab 4.1, step 4*
 
-- **77%** decisions drafted with Sayigh now
+- **77%** decisions drafted by the assistant now
 - **76%** use at which a year pays back half the time
 - **87%** use for four years in five
 
@@ -107,14 +115,16 @@ Figure: 20,000 simulated years. As is: median SAR +0.02 m, P(break even) 53%. Te
 
 *National references*
 
-- **NDMO Data Value Realization.** Each data use case documented with its projected payback period and return on investment.
-- **SDAIA AI Adoption Framework.** Link each initiative to measurable outputs such as work hours saved, and evaluate its return on investment.
+- **NDMO Data Value Realization.** By the National Data Management Office (NDMO). Each data use case documented with its projected payback period and return on investment.
+- **SDAIA AI Adoption Framework.** By the Saudi Data and Artificial Intelligence Authority (SDAIA). Link each initiative to measurable outputs such as work hours saved, and evaluate its return on investment.
+
+> **Two terms.** The payback period is the time until benefits cover the costs. Return on investment is net value divided by costs.
 
 #### [day4#check-value] What should you tell the committee?
 
 *Checkpoint*
 
-**Question:** Mujib's value case gives a median net value of SAR 0.4 million a year, with 30% of simulated years below zero. The deputy chief executive asks whether Mujib pays for itself. What is the best answer?
+**Question:** The citizen service chatbot's value case gives a median net value of SAR 0.4 million a year, with 30% of simulated years below zero. The deputy chief executive asks whether the chatbot pays for itself. What is the best answer?
 
 - A. Yes, it earns SAR 0.4 million a year
 - B. No, it can lose money
@@ -151,9 +161,11 @@ Propagate the effect interval through costs and benefits, find the probability o
 
 - Drafts generated: rises whatever happens to decisions.
 - Logins and satisfaction: from volunteers.
-- Minutes saved, self-reported: more than twice what the logs show.
+- Minutes saved, as officers reported them: more than twice what the logs show.
 
-- **The committee's question.** Keep Sayigh as it is, keep it with conditions, or stop it?
+- **The committee's question.** Keep the drafting assistant as it is, keep it with conditions, or stop it?
+
+> **In plain words.** Activity counts how much the tool is used. It can rise while decisions get no faster and no better.
 
 #### [day4#four-numbers] Four numbers bear on the decision
 
@@ -162,23 +174,29 @@ Propagate the effect interval through costs and benefits, find the probability o
 - **-10%** officer time per decision; target -40%
 - **+2.6** points of returns, individual applicants
 - **53%** chance a year pays back
-- **77%** decisions drafted with Sayigh; promised 90%
+- **77%** decisions drafted by the assistant; 87% needed
+
+> **One number each** for speed, quality, value and use. A point is one percentage point of the return rate.
 
 #### [day4#programme-view] One screen: the counterfactual line, the target, who pays, and the odds
 
 *Lab 4.2, the screen*
 
-Figure: Dashboard of four panels under four headline numbers: observed minutes per decision falling below a dashed line of estimated minutes without Sayigh from week 10 on; the effect at -10% with a short interval far from the -40% target and the -18% vendor claim; returns by group with individual applicants above zero in red; a histogram of net value centred on zero
+Figure: Dashboard of four panels under four headline numbers: observed minutes per decision falling below a dashed line of estimated minutes without the drafting assistant from week 10 on; the effect at -10% with a short interval far from the -40% target and the -18% vendor claim; returns by group with individual applicants above zero in red; a histogram of net value centred on zero
+
+**Counterfactual:** what would have happened without the drafting assistant. The dashed line estimates it.
 
 #### [day4#counterfactual] Draw what would have happened, or the drift is credited to the programme
 
 *Lab 4.2, step 2*
 
 - All offices fell from 58.7 to 47.4 minutes over the year.
-- Without Sayigh: 51.8 by weeks 49 to 52.
-- Sayigh's part: **4.5 minutes**; the rest is the case system maturing.
+- Without the drafting assistant: 51.8 by weeks 49 to 52.
+- The drafting assistant's part: **4.5 minutes**; the rest is the case system maturing.
 
 - **A line, not a sentence.** A trend chart without the counterfactual line invites the before-after reading the committee will make anyway.
+
+**Drift** is the change that every office shared, with or without the drafting assistant.
 
 #### [day4#view-rules] Four rules for the screen
 
@@ -189,15 +207,15 @@ Figure: Dashboard of four panels under four headline numbers: observed minutes p
 - **Value as a distribution.** The chance of paying back in the title.
 - **No activity counts.** Except use, when the decision depends on it.
 
-#### [day4#check-view] What should Manhal's screen show first?
+#### [day4#check-view] What should the data-sharing platform's screen show first?
 
 *Checkpoint*
 
-**Question:** Manhal's first quarterly view must help the committee decide whether to continue its rollout. Which headline belongs at the top?
+**Question:** The data-sharing platform's first quarterly view must help the committee decide whether to continue its rollout. Which headline belongs at the top?
 
-- A. Records pulled through Manhal this quarter
+- A. Records pulled through the data-sharing platform this quarter
 - B. Change in days to decision for files needing other agencies' records, with its interval
-- C. Share of officers who say Manhal saves them time
+- C. Share of officers who say the data-sharing platform saves them time
 - D. Days to decision this quarter against last
 
 #### [day4#lab-4-2] One screen for the committee
@@ -238,6 +256,8 @@ Design a one-screen view with targets, intervals and a counterfactual line for t
 | Unblinded rating | expectation enters the score | Day 1 |
 | Extrapolation | scales a biased point, no costs | Day 4 |
 
+Use it to read a report: tag each claim with one or two flaws from this list.
+
 #### [day4#grades] Two claims partly hold; none holds as stated
 
 *Lab 4.3, step 2*
@@ -252,12 +272,16 @@ Design a one-screen view with targets, intervals and a counterfactual line for t
 | R6 · 43.5 against 58.7 minutes | selection | unsupported |
 | R7 · SAR 3.4 million a year | extrapolation | unsupported |
 
+**Partly:** the direction holds, but not the size or scope. **Unsupported:** the evidence cannot show the claim.
+
 #### [day4#rerun] Re-run from the data, both partly supported claims shrink
 
 *Lab 4.3, step 3*
 
-- **R1 · speed.** Before-after in the pilot: -18%. Minus the change in offices without Sayigh: **-16%**, still in the pilot's first weeks. All offices over the year: about -10%.
-- **R4 · quality.** Manager, who knew: +0.8 points. Blind raters: **+0.5**, on 40 decisions, at the edge of chance.
+- **R1 · speed.** Before-after in the pilot: -18%. Minus the change in offices without the drafting assistant: **-16%**, still in the pilot's first weeks. All offices over the year: about -10%.
+- **R4 · quality.** Manager, who knew: +0.8 points. Blind raters, who did not know: **+0.5**, on 40 decisions, at the edge of chance.
+
+> **Why it matters.** A re-run replaces an argument with a number.
 
 #### [day4#memo] The memo answers the question in its first sentence
 
@@ -268,13 +292,13 @@ Design a one-screen view with targets, intervals and a counterfactual line for t
 3. What the report cannot show, and why, in one paragraph.
 4. What to do instead.
 
-At most 200 words; the lab's model memo has 177.
+At most 200 words; the lab's model memo has 192.
 
 #### [day4#check-report] How would you grade this claim?
 
 *Checkpoint*
 
-**Question:** An internal report on Mujib says: "Applicants who used Mujib had 40% fewer incomplete applications than those who did not." Mujib's use was voluntary. What is the main flaw?
+**Question:** An internal report on the chatbot says: "Applicants who used the chatbot had 40% fewer incomplete applications than those who did not." The chatbot's use was voluntary. What is the main flaw?
 
 - A. Before and after with no comparison
 - B. Self-report as measurement
@@ -310,10 +334,12 @@ Mark the seeded flaws in a vendor impact report, grade each claim, re-run two cl
 *Lab 4.4, step 1*
 
 1. Rewrite the templates for individual applicants within 8 weeks; confirm in the next blind review.
-2. Raise decisions drafted with Sayigh from 77% to 87% by the end of next quarter.
+2. Raise decisions drafted by the assistant from 77% to 87% by the end of next quarter.
 3. Decide on the last three offices at the next quarterly review, against both targets.
 
 **Continue** in the 21 offices, with three conditions
+
+> **In plain words.** One decision now, plus the dates and targets on which it is checked again.
 
 #### [day4#numbers-intervals] Every number in the brief carries its interval, and traces to a cell
 
@@ -331,13 +357,15 @@ Mark the seeded flaws in a vendor impact report, grade each claim, re-run two cl
 
 | Statement | Probability | In words |
 | --- | --- | --- |
-| Sayigh saves officer time | 100% | almost certain |
+| The drafting assistant saves officer time | 100% | almost certain |
 | Individual applicants get more returns | 98% | almost certain |
 | A year pays back once the templates are fixed | 91% | very likely |
 | A year pays back as it is | 53% | about as likely as not |
-| Sayigh saves 40% of officer time | 0% | almost certainly not |
+| The drafting assistant saves 40% of officer time | 0% | almost certainly not |
 
 Scale: almost certain 95%+, very likely 80%+, likely 60%+, about as likely as not 40%+, unlikely 20%+, very unlikely 5%+.
+
+> **Why it matters.** A fixed scale stops "likely" from meaning 55% in one paragraph and 90% in the next.
 
 #### [day4#three-minutes] Three minutes: recommendation, three numbers, how sure, conditions, the ask
 
@@ -349,26 +377,26 @@ Scale: almost certain 95%+, very likely 80%+, likely 60%+, about as likely as no
 4. **Conditions** with dates
 5. **The ask** what to decide today
 
-About 130 words a minute: at most 390 words. The model script has 297.
+About 130 words a minute: at most 390 words. The model script has 307.
 
 #### [day4#capstone-brief] Pick one programme, fix the plan, then receive the data
 
 *The capstone*
 
-- **Sayigh.** A new seed of the phased rollout: estimate, sensitivity, value case.
-- **Mujib.** A new encouragement trial: complier effect and its value.
-- **Manhal.** Design the rollout, then analyse its first year.
+- **Drafting assistant.** A new seed of the phased rollout: estimate, sensitivity, value case.
+- **Chatbot.** A new encouragement trial: complier effect and its value.
+- **Data-sharing platform.** Design the rollout, then analyse its first year.
 
-The starter releases the data only after it finds your plan file, and prints its fingerprint. An anonymised programme from your employer is possible with the trainer's approval.
+The starter releases the data only after it finds your plan file, and prints its fingerprint. The fingerprint changes if the plan changes. An anonymised programme from your employer is possible with the trainer's approval.
 
 #### [day4#check-words] Which sentence goes in the brief?
 
 *Checkpoint*
 
-**Question:** The simulation gives Manhal a 72% chance of paying back in its first year. Which sentence should the brief use?
+**Question:** The simulation gives the data-sharing platform a 72% chance of paying back in its first year. Which sentence should the brief use?
 
-- A. It is likely (72%) that Manhal pays back in its first year
-- B. Manhal will pay back in its first year
+- A. It is likely (72%) that the data-sharing platform pays back in its first year
+- B. The data-sharing platform will pay back in its first year
 - C. The payback is significant at the 72% level
 - D. There is a 0.72 probability of payback, other things equal
 

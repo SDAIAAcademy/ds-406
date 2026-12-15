@@ -1,7 +1,7 @@
 ---
 course: "Measuring the Impact of Data and AI Programmes"
 code: "DS-406"
-version: "2027.1.0"
+version: "2027.2.1"
 scope: "course"
 language: "en"
 view: "trainee"
@@ -12,11 +12,11 @@ source: "https://sdaiaacademy.github.io/ds-406/"
 
 Show whether a data or AI programme worked, how sure you are, and what to do next
 
-Participants evaluate three programmes of the fictional Al-Rawdah Municipal Services Authority: a drafting assistant rolled out in phases to 24 permit offices, a citizen service chatbot and a data-sharing platform. They turn claims into outcome measures, design a trial for a rollout still to come, estimate the effect of one that has happened while correcting for the keenest offices adopting first, carry the uncertainty into a value case, and brief a panel playing the executive committee on whether to stop, continue or scale. DS-302 and DS-303 teach the methods; this course applies them to programmes.
+Participants evaluate three programmes of a fictional municipal services authority (the case organisation): a drafting assistant rolled out in phases to 24 permit offices, a citizen service chatbot and a data-sharing platform. They turn claims into outcome measures, design a trial for a rollout still to come, estimate the effect of one that has happened while correcting for the keenest offices adopting first, carry the uncertainty into a value case, and brief a panel playing the executive committee on whether to stop, continue or scale. DS-302 and DS-303 teach the methods; this course applies them to programmes.
 
 - **Audience:** Specialists. Data scientists who have completed the level 300 core and practicum, or can show equivalent work: an analysis they led from question to recommendation and defended.
 - **Prerequisites:** DS-302 Online Experiments and A/B Testing; DS-303 Causal Inference from Observational Data; Estimates a difference-in-differences model and reads an event-study plot; Runs a power calculation by simulation
-- **Case study:** Al-Rawdah Municipal Services Authority: Al-Rawdah Municipal Services Authority is a fictional municipal authority with 24 permit offices and three programmes: Sayigh, a drafting assistant rolled out in phases with five volunteer offices first; Mujib, a citizen service chatbot tested with a randomised text-message encouragement; and Manhal, a data-sharing platform still to be rolled out. Participants work as its head of programme evaluation on a synthetic 52-week panel of 24 offices and three applicant groups, generated with a fixed seed, with planted selection into adoption, a fading effect, spillover to neighbouring offices and harm to one applicant group, so every estimate can be checked against the truth.
+- **Case study:** A municipal services authority: The case organisation is a fictional municipal services authority (هيئة للخدمات البلدية) with 24 permit offices and three programmes: a permit-decision drafting assistant rolled out in phases with five volunteer offices first; a citizen service chatbot tested with a randomised text-message encouragement; and a data-sharing platform still to be rolled out. Participants work as its head of programme evaluation on a synthetic 52-week panel of 24 offices and three applicant groups, generated with a fixed seed, with planted selection into adoption, a fading effect, spillover to neighbouring offices and harm to one applicant group, so every estimate can be checked against the truth.
 
 ## Outcomes
 
@@ -46,13 +46,13 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 - **Session 3 · Measuring quality by blind review**: Sampled decisions rated without knowing how they were drafted, and how far raters agree
 - **Session 4 · Perceived versus measured gains**: What officers say they saved against what the logs show, office by office
 
-#### [day1#three-programmes] Al-Rawdah runs three programmes and must decide what to scale
+#### [day1#three-programmes] A municipal services authority runs three programmes and must decide what to scale
 
 *The case for four days*
 
-- **Sayigh · صائغ.** Drafts permit decision letters. Rolled out in phases: five volunteer offices in week 10, then weeks 18, 26 and 40. Three offices start next year.
-- **Mujib · مُجيب.** A citizen service chatbot. Applicants cannot be made to use it; a trial texted a link to a random half of 20,000 applicants.
-- **Manhal · منهل.** A data-sharing platform that pulls land and civil defence records. Every office must have it within a year. Not started.
+- **Permit-decision drafting assistant.** Drafts permit decision letters. Rolled out in phases: five volunteer offices in week 10, then weeks 18, 26 and 40. Three offices start next year.
+- **Citizen service chatbot.** Applicants cannot be made to use it; a trial texted a link to a random half of 20,000 applicants.
+- **Data-sharing platform.** Pulls land and civil defence records. Every office must have it within a year. Not started.
 
 24 permit offices in four regions. A synthetic 52-week panel, three applicant groups: individuals, businesses, developers. The generator knows the truth, so every estimate can be checked.
 
@@ -83,12 +83,12 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 *The logic model*
 
 1. **Inputs** licences, hosting, training, review
-2. **Activities** Sayigh drafts; officers edit and sign
+2. **Activities** The drafting assistant drafts; officers edit and sign
 3. **Outputs** drafts, active officers, templates
 4. **Outcomes** minutes per decision, days to decision, returns
 5. **Impact** correct decisions sooner, time for inspections
 
-> **The test.** An outcome is visible without the tool's own logs. If only Sayigh can count it, it is an output.
+> **The test.** An outcome is visible without the tool's own logs. If only the drafting assistant can count it, it is an output.
 
 #### [day1#adoption-framework] The national framework asks for indicators; you turn them into estimands
 
@@ -107,10 +107,10 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 
 | Part | C1, written as an estimand |
 | --- | --- |
-| Population | permit decisions in offices that adopted Sayigh |
+| Population | permit decisions in offices that adopted the drafting assistant |
 | Unit | a decision |
 | Outcome | officer handling minutes |
-| Contrast | with Sayigh against without, same offices and weeks |
+| Contrast | with the drafting assistant against without, same offices and weeks |
 | Horizon | weeks 0 to 26 after adoption |
 | Summary | mean difference in minutes, and as a percentage |
 
@@ -118,7 +118,7 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 
 *Reading a claim as an evaluator*
 
-- **Officer minutes.** Time an officer spends on one decision. Sayigh acts here first.
+- **Officer minutes.** Time an officer spends on one decision. The drafting assistant acts here first.
 - **Citizen days.** Days from complete application to decision. Mostly queue and inspections.
 - **Drafting only.** Minutes spent writing the letter, not reviewing it. Not logged anywhere.
 
@@ -133,14 +133,14 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 | C1 minutes | yes | case management system, by office and week |
 | C2 days | yes | case management system |
 | C3 quality | partly | returns are logged; quality needs a blind review |
-| C4 use | yes, but an output | Sayigh logs |
+| C4 use | yes, but an output | Drafting-assistant logs |
 | C5 money | partly | a value case built on C1 and C3 (Day 4) |
 
 #### [day1#check-logic] Where does it go in the logic model?
 
 *Checkpoint*
 
-**Question:** The monthly report of the director of permit offices says "officers used Sayigh in 31,000 decisions this quarter". Where does that number belong in Sayigh's logic model?
+**Question:** The monthly report of the director of permit offices says "officers used the drafting assistant in 31,000 decisions this quarter". Where does that number belong in the drafting assistant's logic model?
 
 - A. An outcome: decisions got faster
 - B. An output: what the programme produced
@@ -159,7 +159,7 @@ Turn the programme charter into a logic model with one estimand per claim, then 
 - [ ] The logic model, five levels (7 min)
 - [ ] One estimand per claim (9 min)
 - [ ] Which claims can the data test? (5 min)
-- [ ] ✱ Stretch: A logic model for Mujib from its charter paragraph
+- [ ] ✱ Stretch: A logic model for the citizen service chatbot from its charter paragraph
 
 ### Session 2: Outcomes that matter
 
@@ -175,7 +175,7 @@ Turn the programme charter into a logic model with one estimand per claim, then 
 
 *Lab 1.2, step 1*
 
-| Count, whole Authority | Weeks 1 to 26 | Weeks 27 to 52 |
+| Count, whole authority | Weeks 1 to 26 | Weeks 27 to 52 |
 | --- | --- | --- |
 | Drafts generated | 12,434 | 40,396 |
 | Logins | 7,108 | 22,692 |
@@ -206,13 +206,13 @@ A row of the panel is an office, a week and an applicant group. Small offices an
 
 *Lab 1.2, step 3*
 
-| Returned within 30 days | Office-weeks without Sayigh | With Sayigh |
+| Returned within 30 days | Office-weeks without the drafting assistant | With the drafting assistant |
 | --- | --- | --- |
 | Business | 6.4% | 4.3% |
 | Developer | 9.2% | 7.6% |
 | Individual | 10.5% | 13.0% |
 
-> **Not yet an effect.** Offices with Sayigh differ from offices without it. Day 3 estimates the effect properly.
+> **Not yet an effect.** Offices with the drafting assistant differ from offices without it. Day 3 estimates the effect properly.
 
 #### [day1#rework-cost] A returned decision costs money: price it, and quality enters the value case
 
@@ -227,7 +227,7 @@ cost_per_100 = 100 * (
 ```
 
 - **16,813** SAR per 100 decisions, week 1
-- **10%** of that cost is rework
+- **10%** of the cost is rework, over the year
 
 #### [day1#measure-table] Every measure has a claim, a definition, a source and an owner
 
@@ -240,7 +240,7 @@ cost_per_100 = 100 * (
 | Return rate, by group | quality | C3 | case management | quality unit |
 | Blind-rated quality | quality | C3 | blind review | programme evaluation |
 | Cost per 100 decisions | value | C5 | case management, finance | finance directorate |
-| Weekly active officers | activity | C4 | Sayigh logs | vendor, to the data office |
+| Weekly active officers | activity | C4 | Drafting-assistant logs | vendor, to the data office |
 
 #### [day1#goodhart] Target minutes alone and you will get faster wrong decisions
 
@@ -254,7 +254,7 @@ cost_per_100 = 100 * (
 
 *Checkpoint*
 
-**Question:** The deputy chief executive asks for two numbers on Sayigh's claim C1, faster decisions, for the quarterly review. Which pair gives him the claim without rewarding careless speed?
+**Question:** The deputy chief executive asks for two numbers on the drafting assistant's claim C1, faster decisions, for the quarterly review. Which pair gives him the claim without rewarding careless speed?
 
 - A. Drafts generated and minutes per decision
 - B. Survey minutes saved and satisfaction
@@ -294,7 +294,7 @@ Replace five activity counts with outcome measures, including rework and error c
 - Two trained raters score each letter on a four-point rubric.
 - Raters never see how a letter was drafted, or which office wrote it.
 
-- **Why blind.** A rater who knows a letter came from Sayigh rates their expectation of Sayigh along with the letter.
+- **Why blind.** A rater who knows a letter came from the drafting assistant rates their expectation of the drafting assistant along with the letter.
 
 #### [day1#rating-plan] Write the plan before anyone rates a letter
 
@@ -303,7 +303,7 @@ Replace five activity counts with outcome measures, including rework and error c
 | Part | In the solution |
 | --- | --- |
 | Sample | 120 decisions a quarter, at random, drawn by the quality unit |
-| Strata | office, applicant group, drafted with Sayigh or by hand |
+| Strata | office, applicant group, drafted by the assistant or by hand |
 | Rubric | 1 wrong or no legal basis; 2 reasons incomplete; 3 complete, minor wording; 4 right, complete, clear |
 | Blinding | office, officer, template footer and draft identifiers removed; one letter style |
 | Agreement | weighted kappa every batch; below 0.6 triggers calibration |
@@ -324,23 +324,23 @@ kappa = (po - pe) / (1 - pe)
 - Kappa 0 is chance; 1 is perfect agreement.
 - On an ordered scale, weight disagreements by their size.
 
-#### [day1#kappa-result] 72% agreement is only a kappa of 0.44
+#### [day1#kappa-result] 72.5% agreement is only a kappa of 0.44
 
 *Lab 1.3, full mode*
 
-- **72%** agree on pass or fail
+- **72.5%** agree on pass or fail, 29 of 40 letters
 - **0.44** Cohen's kappa, pass or fail
 - **0.52** quadratic-weighted kappa, four levels
 
-Rater A passes 53% of letters, rater B 70%. Rater B scores 0.35 points higher on average.
+Rater A passes 52.5% of letters, rater B 70%. Rater B scores 0.35 points higher on average.
 
-#### [day1#unblinded] The manager who knew rated Sayigh letters higher than the blind raters did
+#### [day1#unblinded] The manager who knew rated assistant-drafted letters higher than the blind raters did
 
 *Lab 1.3, step 4*
 
 | Item | Value |
 | --- | --- |
-| Blind raters, Sayigh minus by hand | +0.50 points |
+| Blind raters, assistant-drafted minus by hand | +0.50 points |
 | Manager, unblinded | +0.80 points |
 
 The same 40 letters. The vendor's report quotes the manager's number.
@@ -357,7 +357,7 @@ The same 40 letters. The vendor's report quotes the manager's number.
 
 *Checkpoint*
 
-**Question:** Your next batch of 120 letters has 78% agreement and a weighted kappa of 0.41. Rater B's mean is 0.4 points above rater A's. What should she do before using the scores?
+**Question:** Your next batch of 120 letters has 78% agreement and a weighted kappa of 0.41. Rater B's mean is 0.4 points above rater A's. What should you do before using the scores?
 
 - A. Run a calibration session on anchor letters, then rate again
 - B. Use the scores: 78% agreement is high enough
@@ -433,7 +433,7 @@ The mean gap is 13.1 minutes in volunteer offices and 9.4 in the others.
 *What to do with the survey*
 
 - **The logs.** Decide C1 and feed the value case.
-- **The survey.** Says how officers experience Sayigh, which predicts whether they keep using it.
+- **The survey.** Says how officers experience the drafting assistant, which predicts whether they keep using it.
 
 > **Never multiply survey minutes by officer cost.** The vendor's value claim on Day 4 does exactly that.
 
@@ -441,7 +441,7 @@ The mean gap is 13.1 minutes in volunteer offices and 9.4 in the others.
 
 *Checkpoint*
 
-**Question:** The citizen channels manager's team surveyed Mujib's users: they say the chatbot saves them a 20-minute call. The contact centre logs show fewer calls from applicants randomly encouraged to use it than from the others. Which belongs in the value case?
+**Question:** The citizen channels manager's team surveyed the chatbot's users: they say the chatbot saves them a 20-minute call. The contact centre logs show fewer calls from applicants randomly encouraged to use it than from the others. Which belongs in the value case?
 
 - A. 20 minutes per user, from the survey
 - B. The mean of the survey and the logs
@@ -470,11 +470,11 @@ Compare self-reported time savings with logged handling times for the same offic
 - **Four kinds of measure.** Activity, speed, quality, value. Speed always travels with quality.
 - **Measured over felt.** Blind ratings and logs decide; surveys describe experience.
 
-#### [day1#next] Design before the rollout: Manhal has not started yet
+#### [day1#next] Design before the rollout: the data-sharing platform has not started yet
 
 *Tomorrow*
 
-- Read the Manhal paragraph in `labs/data/programme_briefs.md`.
+- Read the paragraph on the data-sharing platform in `labs/data/programme_briefs.md`.
 - Refresh power by simulation (DS-302): Day 2 simulates a stepped-wedge trial.
 - Bring one question: what would you want fixed before a rollout starts?
 
@@ -492,7 +492,7 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 
 *Today*
 
-- **Session 1 · Units, clusters and design effects**: Which unit to randomise, and what clustering costs in sample size
+- **Session 1 · Choosing a design the rollout can run**: Which unit to randomise, which designs the one-year rollout rule allows, and what a waitlist can detect
 - **Session 2 · Stepped-wedge rollouts**: When every office gets the tool within a year, randomise the order
 - **Session 3 · When use cannot be forced**: Randomise the invitation, not the use, and estimate the effect among compliers
 - **Session 4 · The measurement plan**: Fix the outcome, the analysis and the decision rule before any data arrive
@@ -501,24 +501,24 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 
 *Review of Day 1*
 
-**Question:** Manhal's owner proposes one success measure: days to decision. You want a second measure beside it, as you did for Sayigh. Which one?
+**Question:** The data-sharing platform's owner proposes one success measure: days to decision. You want a second measure beside it, as you did for the permit-decision drafting assistant. Which one?
 
-- A. Records pulled through Manhal each week
-- B. Officers' rating of Manhal in a survey
+- A. Records pulled through the data-sharing platform each week
+- B. Officers' rating of the data-sharing platform in a survey
 - C. Returns for correction within 30 days, by applicant group
 - D. Officer handling minutes per decision
 
-### Session 1: Units, clusters and design effects
+### Session 1: Choosing a design the rollout can run
 
-#### [day2#s1] Units, clusters and design effects
+#### [day2#s1] Choosing a design the rollout can run
 
 *Session 1*
 
 - Choose a randomisation unit that contains spillover and matches the rollout
-- Estimate the intraclass correlation from data before the rollout
-- Turn a design effect into an effective sample size
+- Match the rollout's rules to the designs they allow
+- Compute what a waitlist design can detect, given the design effect
 
-#### [day2#manhal-brief] Manhal is installed office by office, and every office must have it within a year
+#### [day2#platform-brief] The data-sharing platform is installed office by office, and every office must have it within a year
 
 *The programme still to come*
 
@@ -526,7 +526,7 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 - Applicants no longer bring those records themselves.
 - Claim: decisions on these files arrive sooner.
 
-- **The constraint.** No office may wait more than a year. A design that keeps half the offices without Manhal all year is ruled out before it is drawn.
+- **The constraint.** No office may wait more than a year. A design that keeps half the offices without the data-sharing platform all year is ruled out before it is drawn.
 
 #### [day2#three-units] Randomise the unit the tool is installed in, and that contains its spillover
 
@@ -540,34 +540,32 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 
 > **What goes wrong.** A smaller unit gives more units and a contaminated comparison: the estimate shrinks towards zero.
 
-#### [day2#icc-idea] Applications in one office resemble each other: that share of variance is the ICC
+#### [day2#rollout-rules] The one-year rule leaves four designs, and rules out the classic trial
 
-*The intraclass correlation*
+*The rollout decides first*
 
-```python
-# file: Lab 2.1
-msb, msw = ssb / (k - 1), ssw / (N - k)
-m0 = (N - (n**2).sum() / N) / (k - 1)
-icc = (msb - msw) / (msb + (m0 - 1) * msw)
-```
+| Design | Who waits, and how long | Meets the rule? |
+| --- | --- | --- |
+| Parallel trial for a year | 12 offices, 48 weeks | no |
+| Waitlist: half now, half after 24 weeks | 12 offices, 24 weeks | yes: this session |
+| Stepped wedge | offices in turn, until their step | yes: session 2 |
+| Encouragement | nobody: use is invited, not forced | yes: session 3 |
 
-- Between-office variance over total variance.
-- Estimated from data before the rollout, when no office is treated.
-- The one-way analysis-of-variance estimator handles offices of different sizes.
+> **In plain words.** Ask what the rollout allows before you ask what is most powerful.
 
 #### [day2#icc-result] About a tenth of the variance lies between offices
 
 *Lab 2.1, full mode*
 
-- **0.11** ICC of days to decision, eight weeks before Manhal
+- **0.11** ICC of days to decision, eight weeks before the data-sharing platform
 - **0.06 to 0.14** 95% interval, resampling offices
 - **0.12** the generator's truth
 
 #### [day2#design-effect] 23,000 applications in 24 offices are worth about 220 independent ones
 
-*Lab 2.1, step 3*
+*Recall from DS-205 · Lab 2.1, step 3*
 
-- **105** design effect: 1 + (956 - 1) x 0.11
+- **105** design effect: 1 + (956 - 1) x 0.109
 - **219** effective applications out of 22,932
 
 - **Why more files do not help.** With many applications per office, the effective sample is close to the number of offices over the ICC: 24 / 0.11. More offices help; more files per office barely do.
@@ -583,6 +581,20 @@ icc = (msb - msw) / (msb + (m0 - 1) * msw)
 
 Minimum detectable effect at 80% power and a two-sided 5% test, sigma 6.3 days.
 
+#### [day2#waitlist-half-year] Half a year of waiting detects almost what a full year would
+
+*Lab 2.1, step 4*
+
+| Item | Value |
+| --- | --- |
+| Parallel, 48 weeks | 2.38 days |
+| Waitlist, 24 weeks | 2.39 days |
+| Waitlist, 12 weeks | 2.41 days |
+
+Minimum detectable effect, 12 offices against 12, comparing means.
+
+> **Why.** The effective sample is close to offices over the ICC, whatever the period. The waitlist meets the rule at no real cost, but two days is still too coarse.
+
 #### [day2#check-units] How do you make this trial more sensitive?
 
 *Checkpoint*
@@ -594,18 +606,18 @@ Minimum detectable effect at 80% power and a two-sided 5% test, sigma 6.3 days.
 - C. Use a one-sided test at 5%
 - D. Compare each office with its own weeks before the tool
 
-#### [day2#lab-2-1] The unit and the design effect for Manhal
+#### [day2#lab-2-1] A design the data-sharing platform rollout can run
 
 Lab 2.1 · 25 min
 
-Choose the randomisation unit for Manhal and estimate the design effect from the intraclass correlation of eight weeks of applications.
+Choose the randomisation unit for the data-sharing platform, apply the design effect to eight weeks of applications, and compare what a year-long parallel trial and a half-year waitlist can detect.
 
 [D2_1_design_effect.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_1_design_effect.ipynb)
 
 - [ ] Three candidate units, and what leaks between them (5 min)
-- [ ] The intraclass correlation from eight weeks (8 min)
-- [ ] Design effect and effective sample size (6 min)
-- [ ] What 24 offices can detect (6 min)
+- [ ] The intraclass correlation from eight weeks, with the estimator given (5 min)
+- [ ] Recall: the design effect and what 12 offices against 12 detect (7 min)
+- [ ] Which designs the rollout rule allows, and what a waitlist detects (8 min)
 - [ ] ✱ Stretch: The intraclass correlation from a mixed model
 
 ### Session 2: Stepped-wedge rollouts
@@ -622,7 +634,7 @@ Choose the randomisation unit for Manhal and estimate the design effect from the
 
 *Stepped wedge*
 
-- Four baseline weeks: no office has Manhal.
+- Four baseline weeks: no office has the data-sharing platform.
 - Every eight weeks, four more offices switch on.
 - By week 45 all 24 have it; the order is drawn at random.
 
@@ -632,7 +644,7 @@ Choose the randomisation unit for Manhal and estimate the design effect from the
 
 *Lab 2.2, step 1*
 
-| Step | Starts in week | Offices on Manhal | Weeks on Manhal by week 52 |
+| Step | Starts in week | Offices on the data-sharing platform | Weeks on the data-sharing platform by week 52 |
 | --- | --- | --- | --- |
 | Baseline | 1 | 0 | - |
 | 1 | 5 | 4 | 48 |
@@ -680,14 +692,14 @@ se = sqrt(k / (k - 1) * (score ** 2).sum()) / (xd ** 2).sum()
 *The price of the wedge*
 
 - A trend that differs by step (the first offices also got a new manager) looks like the treatment.
-- An effect that grows with time on Manhal is averaged with short exposures.
+- An effect that grows with time on the data-sharing platform is averaged with short exposures.
 - Late steps carry little information; dropping out of the order breaks the randomisation.
 
 #### [day2#check-wedge] What must the analysis of a stepped wedge include?
 
 *Checkpoint*
 
-**Question:** Halfway through Manhal's wedge, an analyst compares all office-weeks with Manhal against all without and finds a large reduction. What is wrong with that comparison?
+**Question:** Halfway through the data-sharing platform's wedge, an analyst compares all office-weeks with the data-sharing platform against all without and finds a large reduction. What is wrong with that comparison?
 
 - A. Treated weeks are later weeks, so anything that changed over time is mixed in
 - B. It uses too few office-weeks to be precise
@@ -698,7 +710,7 @@ se = sqrt(k / (k - 1) * (score ** 2).sum()) / (xd ** 2).sum()
 
 Lab 2.2 · 25 min
 
-Simulate the power of a six-step stepped-wedge plan across 24 offices for Manhal, and compare it with a parallel trial of 12 offices against 12.
+Simulate the power of a six-step stepped-wedge plan across 24 offices for the data-sharing platform, and compare it with a parallel trial of 12 offices against 12.
 
 [D2_2_stepped_wedge.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_2_stepped_wedge.ipynb)
 
@@ -718,15 +730,15 @@ Simulate the power of a six-step stepped-wedge plan across 24 offices for Manhal
 - Estimate intention to treat, take-up and the complier effect
 - Say why comparing users with non-users misleads
 
-#### [day2#cannot-force] Applicants cannot be made to use Mujib, so randomise the invitation
+#### [day2#cannot-force] Applicants cannot be made to use the citizen service chatbot, so randomise the invitation
 
 *When use cannot be forced*
 
 1. **Randomised** a text message with a link, to half of 20,000 applicants
-2. **Chosen** using Mujib
+2. **Chosen** using the chatbot
 3. **Outcome** application returned as incomplete
 
-> **Two numbers come out.** The effect of the invitation, and the effect of using Mujib on those the invitation moved.
+> **Two numbers come out.** The effect of the invitation, and the effect of using the chatbot on those the invitation moved.
 
 #### [day2#users-nonusers] Users look 15.5 points better than non-users; most of that is who they are
 
@@ -735,17 +747,19 @@ Simulate the power of a six-step stepped-wedge plan across 24 offices for Manhal
 **-15.5** points, incomplete rate of users minus non-users
 
 - Applicants who open a chatbot before applying also read the requirements.
-- That difference exists without Mujib.
+- That difference exists without the chatbot.
 - The comparison is the one Day 3 calls selection into adoption.
 
-#### [day2#itt-first-stage] The message cut incomplete applications by 1.4 points by moving 22% to use Mujib
+#### [day2#itt-first-stage] The message cut incomplete applications by 1.4 points by moving 22% to use the chatbot
 
-*Lab 2.3, steps 2 and 3*
+*Recall from DS-205 · Lab 2.3, steps 2 and 3*
 
 |  | Not texted | Texted | Difference |
 | --- | --- | --- | --- |
-| Used Mujib | 8.1% | 30.3% | +22.2 points |
+| Used the chatbot | 8.1% | 30.3% | +22.2 points |
 | Returned as incomplete | - | - | -1.39 points (se 0.62) |
+
+DS-205 analysed as assigned and divided by take-up. Here take-up is far from complete, so the next slides ask about whom that ratio speaks.
 
 #### [day2#wald] Divide the effect of the invitation by the take-up it caused
 
@@ -755,7 +769,7 @@ Simulate the power of a six-step stepped-wedge plan across 24 offices for Manhal
 # file: Lab 2.3
 cace = itt / first_stage        # -0.0139 / 0.222
 IV2SLS.from_formula(
-  "incomplete ~ 1 + [used_mujib ~ encouraged]", T
+  "incomplete ~ 1 + [used_chatbot ~ encouraged]", T
 ).fit(cov_type="robust")
 ```
 
@@ -772,20 +786,20 @@ IV2SLS.from_formula(
 | Compliers | 22% |
 | Never-takers | 70% |
 
-> **Do not extrapolate.** Making Mujib the default channel would reach never-takers, about whom this trial says nothing.
+> **Do not extrapolate.** Making the chatbot the default channel would reach never-takers, about whom this trial says nothing.
 
 #### [day2#check-encourage] Which number answers the committee?
 
 *Checkpoint*
 
-**Question:** The deputy chief executive asks: "If we text every applicant the Mujib link from next month, how much will incomplete applications fall?" Which estimate answers him?
+**Question:** The deputy chief executive asks: "If we text every applicant the chatbot link from next month, how much will incomplete applications fall?" Which estimate answers him?
 
 - A. The complier effect, -6.3 points
 - B. The intention-to-treat effect, -1.4 points
 - C. Users against non-users, -15.5 points
 - D. The first stage, +22 points of take-up
 
-#### [day2#lab-2-3] Mujib's effect among compliers
+#### [day2#lab-2-3] The chatbot's effect among compliers
 
 Lab 2.3 · 25 min
 
@@ -818,11 +832,13 @@ Estimate the chatbot's effect among compliers from a randomised encouragement of
 - **The analysis.** Otherwise the model is chosen for its answer.
 - **The decision rule.** Otherwise the result is argued into a decision.
 
+Recall from DS-205: this is a pre-registration, written for a programme and its committee.
+
 #### [day2#plan-design] The primary outcome is defined so two analysts compute the same number
 
 *Lab 2.4, step 1*
 
-| Part | Manhal |
+| Part | Data-sharing platform |
 | --- | --- |
 | Primary outcome | days from complete application to signed decision, averaged per office-week; withdrawals counted separately |
 | Secondary | handling minutes; returns by group; share of applicants asked for a record |
@@ -846,7 +862,7 @@ Estimate the chatbot's effect among compliers from a randomised encouragement of
 
 *Lab 2.4, step 3: responsible use*
 
-- **Purpose:** evaluate Manhal; never to rank or assess officers.
+- **Purpose:** evaluate the data-sharing platform; never to rank or assess officers.
 - **Minimisation:** office, week, group, timestamps; officer codes, no names; no free text.
 - **Retention:** the extract is deleted 12 months after the decision.
 - **Reporting:** aggregates only; no cell under 10 decisions.
@@ -857,9 +873,9 @@ Estimate the chatbot's effect among compliers from a randomised encouragement of
 
 *Lab 2.4, step 4*
 
-- "From the week Manhal starts in your office, the evaluation unit will measure how long permit files that need land registry or civil defence records take. The purpose is to learn whether Manhal helps. It will not be used to assess, rank or discipline anyone. Results are reported for offices, never for individuals, and the data are deleted 12 months after the committee decides."
+- "From the week the data-sharing platform starts in your office, the evaluation unit will measure how long permit files that need land registry or civil defence records take. The purpose is to learn whether the data-sharing platform helps. It will not be used to assess, rank or discipline anyone. Results are reported for offices, never for individuals, and the data are deleted 12 months after the committee decides."
 
-From the solution's notice, 102 words in full, with the contact for questions.
+From the solution's notice, 106 words in full, with the contact for questions.
 
 #### [day2#plan-fingerprint] Fingerprint the plan, and record the fingerprint where nobody can edit it
 
@@ -869,8 +885,8 @@ From the solution's notice, 102 words in full, with the contact for questions.
 # file: Lab 2.4
 text = json.dumps(PLAN, sort_keys=True, ensure_ascii=False)
 U.fingerprint(text)     # SHA-256
-# d2e4f29c171cc92724de0e65c7a7d117d0be5c3348dd28707e51cc3a551534ac
-# one changed word: fe8708975675af330f3486c870e2a529f3b42bcad3bc8deed6907d38a96f4701
+# 3fd0deaffffda276dbfc0cc06f4ef488265fd2d116370e6c5ce9acc91c384f5a
+# one changed word: e169db1ea43b1e4f6ec4d255ad13151ee84060f6f9cbc6765cebc65e92eb9f54
 ```
 
 > **The capstone rule.** Your plan is fingerprinted and dated before the starter releases your data.
@@ -879,14 +895,14 @@ U.fingerprint(text)     # SHA-256
 
 *Checkpoint*
 
-**Question:** Six months into Manhal, days to decision show nothing, but officer minutes fell. The owner wants to report minutes as the main result. What protects you?
+**Question:** Six months into the data-sharing platform, days to decision show nothing, but officer minutes fell. The owner wants to report minutes as the main result. What protects you?
 
 - A. The fingerprint, which shows the plan is genuine
 - B. Reporting whichever outcome moved, with an honest note
 - C. The plan's single primary outcome, fixed before the rollout
 - D. A correction for multiple outcomes
 
-#### [day2#lab-2-4] The measurement plan for Manhal
+#### [day2#lab-2-4] The measurement plan for the data-sharing platform
 
 Lab 2.4 · 25 min
 
@@ -899,7 +915,7 @@ Write the primary outcome, analysis, stopping rule, the result that would change
 - [ ] Data terms: purpose, minimisation, retention (6 min)
 - [ ] The notice to staff (4 min)
 - [ ] Fingerprint the plan (3 min)
-- [ ] ✱ Stretch: A plan for Mujib's next encouragement wave
+- [ ] ✱ Stretch: A plan for the chatbot's next encouragement wave
 
 #### [day2#wrap-up] Design before the rollout
 
@@ -909,11 +925,11 @@ Write the primary outcome, analysis, stopping rule, the result that would change
 - **Wedge or encouragement.** Randomise the order when all must get it; the invitation when use cannot be forced.
 - **Fixed in advance.** Outcome, analysis, decision rule, data terms and notice, fingerprinted.
 
-#### [day2#next] After the rollout: Sayigh happened without a plan
+#### [day2#next] After the rollout: the drafting assistant happened without a plan
 
 *Tomorrow*
 
-- Refresh the staggered difference-in-differences estimator and the event study (DS-303, Day 3).
+- Refresh the staggered difference-in-differences estimator and the event study (DS-303, staggered adoption).
 - Look at `labs/data/offices.csv`: who volunteered, and when each office adopted.
 - Guess: did the keenest offices gain more or less than the others?
 
@@ -932,7 +948,7 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 *Today*
 
 - **Session 1 · Selection into adoption**: The keenest offices adopted first, so simple comparisons flatter the tool
-- **Session 2 · The phased rollout as evidence**: Group-time effects with not-yet-treated offices as controls, and the event study
+- **Session 2 · Reading a phased rollout for the committee**: DS-303's staggered estimator applied to a rollout: controls, base window, horizon and weights, and the result in three sentences
 - **Session 3 · Who gains and who loses**: Effects by office and applicant group, and the harm an average can hide
 - **Session 4 · Effects that spill or fade**: Novelty that wears off, neighbours that benefit, and the sensitivity table
 
@@ -940,7 +956,7 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 
 *Review of Day 2*
 
-**Question:** Had the director of permit offices asked you before Sayigh's rollout, with every office to be equipped within a year, which design would you have proposed?
+**Question:** Had the director of permit offices asked you before the drafting assistant's rollout, with every office to be equipped within a year, which design would you have proposed?
 
 - A. Twelve offices now, twelve never
 - B. Volunteers first, the rest when ready
@@ -957,7 +973,7 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 - Show the bias of adopter against non-adopter and before-after comparisons
 - Name what an estimator must hold fixed
 
-#### [day3#rollout-waves] Sayigh reached the offices in four waves, the keenest first
+#### [day3#rollout-waves] The drafting assistant reached the offices in four waves, the keenest first
 
 *What happened*
 
@@ -969,7 +985,7 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 | Fourth | 40 | 4 | by the director |
 | Not yet | - | 3 | next year |
 
-#### [day3#faster-before] The earlier a wave adopted, the faster it already was before Sayigh
+#### [day3#faster-before] The earlier a wave adopted, the faster it already was before the drafting assistant
 
 *Lab 3.1, step 1*
 
@@ -981,25 +997,25 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 | Week 40 | 62.4 min |
 | Not yet | 66.5 min |
 
-Mean handling minutes per decision in weeks 1 to 9, before any office had Sayigh.
+Mean handling minutes per decision in weeks 1 to 9, before any office had the drafting assistant.
 
 #### [day3#naive-cross] Adopters against non-adopters says 13 minutes; the truth is under 8
 
 *Lab 3.1, step 2*
 
-- **-13.3** minutes: office-weeks with Sayigh minus without, weeks 27 to 30
+- **-13.3** minutes: office-weeks with the drafting assistant minus without, weeks 27 to 30
 - **-7.8** the truth for those office-weeks
 - **-5.6** minutes of bias, all selection
 
-#### [day3#before-after] Before and after counts every shared change as Sayigh's
+#### [day3#before-after] Before and after counts every shared change as the drafting assistant's
 
 *Lab 3.1, step 3*
 
 - Pilot offices, weeks 12 to 17 against 1 to 9: **-9.5** minutes.
-- Offices without Sayigh, the same weeks: **-1.3**.
+- Offices without the drafting assistant, the same weeks: **-1.3**.
 - The difference of the two: **-8.3**; the truth: **-9.0**.
 
-- **The drift.** Offices never on Sayigh went from 66.7 minutes in weeks 1 to 4 to 59.6 in weeks 49 to 52: the case system matures for everyone.
+- **The drift.** Offices never on the drafting assistant went from 66.7 minutes in weeks 1 to 4 to 59.6 in weeks 49 to 52: the case system matures for everyone.
 
 #### [day3#two-biases] Hold each office's level and each week's shared change fixed
 
@@ -1015,7 +1031,7 @@ Mean handling minutes per decision in weeks 1 to 9, before any office had Sayigh
 
 *What remains assumed*
 
-- Differences in differences assume adopters would have moved like not-yet offices without Sayigh.
+- Differences in differences assume adopters would have moved like not-yet offices without the drafting assistant.
 - Flat leads in the event study support it before go-live; nothing tests it after.
 - Keen offices that also improve faster would bias even the best estimator: say so in the brief.
 
@@ -1034,7 +1050,7 @@ Mean handling minutes per decision in weeks 1 to 9, before any office had Sayigh
 
 Lab 3.1 · 25 min
 
-Show how comparing adopters with non-adopters, and pilot offices before and after, overstates Sayigh's effect against the known truth.
+Show how comparing adopters with non-adopters, and pilot offices before and after, overstates the drafting assistant's effect against the known truth.
 
 [D3_1_selection.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_1_selection.ipynb)
 
@@ -1044,25 +1060,27 @@ Show how comparing adopters with non-adopters, and pilot offices before and afte
 - [ ] The two biases side by side (7 min)
 - [ ] ✱ Stretch: Match on minutes before the rollout: does it fix it?
 
-### Session 2: The phased rollout as evidence
+### Session 2: Reading a phased rollout for the committee
 
-#### [day3#s2] The phased rollout as evidence
+#### [day3#s2] Reading a phased rollout for the committee
 
 *Session 2*
 
-- Estimate group-time effects with not-yet-treated offices as controls
-- Read an event study for anticipation and pre-trends
-- Contrast the result with two-way fixed effects
+- Choose the controls, base window, horizon and weights for a phased rollout with a training week
+- Read an event study of a rollout for anticipation, peak and fade
+- Report the staggered estimate with its interval and limits, and the fixed-effects number only as contrast
 
 #### [day3#group-time] Compare each wave with the offices not yet treated, week by week
 
-*Recap from DS-303, applied*
+*Recall from DS-303*
 
 1. **Wave g, week t** change from its base window to week t
 2. **Not-yet offices** the same change, same weeks
 3. **Effect (g, t)** one group-time effect
 
 Average the post-adoption effects, weighting waves by size, for one number; by weeks since go-live for the event study.
+
+DS-303 taught the estimator. Today makes the choices a real rollout forces, and reports them.
 
 #### [day3#training-week] Leave the training week out of the base, or every later week looks faster
 
@@ -1075,7 +1093,7 @@ The activity log shows 1,326 training hours, all in the week before go-live.
 
 #### [day3#one-cohort] One wave by hand matches the helper to the third decimal
 
-*Lab 3.2, step 2*
+*Lab 3.2, step 2: audit the tool*
 
 ```python
 # file: Lab 3.2
@@ -1087,13 +1105,15 @@ d_c = (m.loc[ctrl, t] - m.loc[ctrl, base].mean(axis=1)).mean()
 effect_gt = d_t - d_c       # wave 18, weeks 18-25: -8.28 minutes
 ```
 
-#### [day3#att-result] Sayigh saves about 6 minutes a decision, a tenth, not the 40% claimed
+#### [day3#att-result] The drafting assistant saves about 6 minutes a decision, a tenth, not the 40% claimed
 
 *Lab 3.2, full mode*
 
 - **-5.9** minutes per decision, all waves
 - **-6.7 to -5.4** 95% interval, 400 resamples of offices
 - **-7.1** the truth: just outside the interval
+
+The interval comes from resampling whole offices, the unit that adopted. The truth lies just outside it, because some comparison offices were already touched by their neighbours: Session 4 measures that.
 
 #### [day3#event-study] Flat before go-live, a peak in the first weeks, then a fade
 
@@ -1103,13 +1123,36 @@ Figure: Minutes per decision by weeks since go-live, 95% band from resampling of
 
 #### [day3#twfe-contrast] Two-way fixed effects gives another number for reasons you did not choose
 
-*Lab 3.2, step 5*
+*Recall from DS-303 · Lab 3.2, step 5*
 
 **-7.8** minutes, two-way fixed effects (standard error 0.43)
 
 - It uses earlier adopters as controls for later ones.
 - With a fading effect, those comparisons distort the average.
 - Closer to the truth here by luck: two biases offset.
+
+> **For the report.** Give the staggered estimate as the result; put this number in an appendix, with one line on why it is not used.
+
+#### [day3#rollout-choices] Four choices sit behind the one number the committee hears
+
+*What the rollout forces you to decide*
+
+| Choice | Answer for the drafting assistant | Why |
+| --- | --- | --- |
+| Controls | offices not yet treated, nor training | more offices than never-treated alone |
+| Base window | four weeks before the training week | training slowed officers down |
+| Horizon | only weeks with untreated controls left | from week 39, only the three not-yet offices remain |
+| Weights | waves by their size | the committee decides for all offices |
+
+> **Write them down before you run it.** Each one changes the number.
+
+#### [day3#committee-sentence] A number, its interval and its limits, and the fixed-effects figure left out
+
+*The result, in three sentences*
+
+- "The drafting assistant saves about 6 minutes per decision, between 5.4 and 6.7, a tenth of the time, not the 40% claimed. The saving peaks in the first weeks after go-live and then fades. Comparison offices were partly exposed to their neighbours, so the saving may be somewhat larger."
+
+> **What goes wrong.** Quoting -7.8 because it is closer to the claim. It is closer by luck.
 
 #### [day3#check-staggered] Which offices may serve as controls?
 
@@ -1122,19 +1165,19 @@ Figure: Minutes per decision by weeks since go-live, 95% band from resampling of
 - C. Offices not yet treated, nor training, in week 30
 - D. Only the three offices never treated in the year
 
-#### [day3#lab-3-2] Staggered estimate and event study
+#### [day3#lab-3-2] The drafting assistant's phased rollout, read for the committee
 
 Lab 3.2 · 25 min
 
-Estimate the effect with a staggered-adoption estimator, using offices not yet treated as controls, plot the event study and contrast it with two-way fixed effects.
+Apply DS-303's staggered estimator to the drafting assistant's four waves: audit one wave by hand, aggregate by wave size with a bootstrap interval, read the event study, and write the result in three sentences.
 
 [D3_2_staggered_rollout.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_2_staggered_rollout.ipynb)
 
 - [ ] The training week and the base window (4 min)
-- [ ] One cohort by hand (6 min)
-- [ ] All cohorts, aggregated, with a bootstrap interval (6 min)
-- [ ] The event-study plot (6 min)
-- [ ] Two-way fixed effects for contrast (3 min)
+- [ ] One wave by hand, to audit the helper (6 min)
+- [ ] All waves, weighted by size, with a bootstrap interval (6 min)
+- [ ] The event study: anticipation, peak and fade (6 min)
+- [ ] Fixed effects for contrast, and the result in three sentences (3 min)
 - [ ] ✱ Stretch: Offices never treated in the window as the only controls
 
 ### Session 3: Who gains and who loses
@@ -1210,7 +1253,7 @@ Staggered estimates on each group's office-weeks; all 24 offices in each.
 
 **Question:** Your table shows the East region gaining the most minutes, and individual applicants getting more returns. Neither result changes the average much. What should the brief say?
 
-- A. Scale fastest in the East, where Sayigh works best
+- A. Scale fastest in the East, where the drafting assistant works best
 - B. Only the average, since subgroups are uncertain
 - C. Neither, after a correction for 13 comparisons
 - D. The harm to individual applicants as a finding; regions as description
@@ -1252,10 +1295,10 @@ Estimate effects by office size, region and citizen group (individual, business 
 *Spillover*
 
 - Offices of a region share templates and a coordinator.
-- Sayigh's letter templates travel to offices without it.
+- The drafting assistant's letter templates travel to offices without it.
 - The comparison offices get faster: treated minus control is too small.
 
-- **The test.** On untreated office-weeks only, regress minutes on the share of the region's other offices that have Sayigh, with office and week effects.
+- **The test.** On untreated office-weeks only, regress minutes on the share of the region's other offices that have the drafting assistant, with office and week effects.
 
 #### [day3#spillover-result] Correcting the controls for spillover moves the estimate onto the truth
 
@@ -1267,7 +1310,7 @@ Estimate effects by office size, region and citizen group (individual, business 
 | Spillover-corrected | -7.2 min |
 | Truth | -7.1 min |
 
-Spillover: -1.5 minutes when all neighbours have Sayigh (standard error 0.6; planted: -1.0).
+Spillover: -1.5 minutes when all neighbours have the drafting assistant (standard error 0.6; planted: -1.0).
 
 #### [day3#sensitivity-table] Every reasonable specification saves 5 to 8 minutes, never 40%
 
@@ -1287,7 +1330,7 @@ Spillover: -1.5 minutes when all neighbours have Sayigh (standard error 0.6; pla
 
 *Putting Day 3 together*
 
-1. Sayigh saves about 6 to 7 minutes a decision, a tenth of officer time on a file.
+1. The drafting assistant saves about 6 to 7 minutes a decision, a tenth of officer time on a file.
 2. The saving is largest in the first weeks and settles near 6 minutes.
 3. Individual applicants' decisions are returned more often, and we can fix it.
 4. The vendor's comparisons overstate it: selection and the novelty window.
@@ -1296,7 +1339,7 @@ Spillover: -1.5 minutes when all neighbours have Sayigh (standard error 0.6; pla
 
 *Checkpoint*
 
-**Question:** Offices not yet on Sayigh copied its letter templates from neighbouring offices and got faster. What does that do to the staggered estimate that uses them as controls?
+**Question:** Offices not yet on the drafting assistant copied its letter templates from neighbouring offices and got faster. What does that do to the staggered estimate that uses them as controls?
 
 - A. Makes the effect look larger than it is
 - B. Nothing: the estimator removes it
@@ -1329,8 +1372,8 @@ Test whether the effect decays after eight weeks or spills to neighbouring offic
 
 *Tomorrow*
 
-- Read `labs/data/nasaq_report.md`, the vendor's impact report, once.
-- Choose your capstone programme: Sayigh, Mujib or Manhal.
+- Read `labs/data/vendor_report.md`, the vendor's impact report, once.
+- Choose your capstone programme: the drafting assistant, the citizen service chatbot or the data-sharing platform.
 - Bring your lift sentence.
 
 ## Day 4: From estimate to decision
@@ -1356,9 +1399,9 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 
 *Review of Day 3*
 
-**Question:** Sayigh saved about 7.8 minutes a decision in its first eight weeks and about 6 afterwards. The vendor measured the pilot's first six weeks. Which effect should a value case for next year use?
+**Question:** The drafting assistant saved about 7.8 minutes a decision in its first eight weeks and about 6 afterwards. The vendor measured the pilot's first six weeks. Which effect should a value case for next year use?
 
-- A. 7.8 minutes, what Sayigh can do
+- A. 7.8 minutes, what the drafting assistant can do
 - B. About 6 minutes, the effect after the first weeks
 - C. 6.9 minutes, the midpoint
 - D. 9.5 minutes, the pilot's own change
@@ -1373,13 +1416,15 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 - Propagate an effect interval through costs and benefits
 - Find the probability of breaking even and the break-even adoption rate
 
-#### [day4#three-promises] Three numbers for Sayigh's yearly value, and only one has a range
+#### [day4#three-promises] Three numbers for the drafting assistant's yearly value, and only one has a range
 
-*What Sayigh is worth*
+*What the drafting assistant is worth*
 
-- **SAR 6.0 m** the charter's promise, C5
-- **SAR 3.4 m** the vendor's report, R7: 18% of officer time at 24 offices
+- **SAR 6.0 m** the charter's promise, claim C5
+- **SAR 3.4 m** the vendor's report, claim R7: 18% of officer time at 24 offices
 - **SAR 0.0 m** net, typical year; -0.4 to +0.5 m in 90% of simulated years, Lab 4.1
+
+> **In plain words.** SAR m means millions of Saudi riyals. The first two count benefits only, with no costs and no range. Net value subtracts the costs.
 
 #### [day4#value-inputs] Each input has a source, and the uncertain ones have a range
 
@@ -1389,11 +1434,13 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 | --- | --- | --- |
 | Decisions a year, 24 offices | 140,511 | case system |
 | Effect, minutes per decision | 400 bootstrap draws, around -5.9 | Lab 3.2 |
-| Decisions drafted with Sayigh | 77%, weeks 8+ after go-live | Sayigh logs |
+| Decisions drafted by the assistant | 77%, weeks 8+ after go-live | Drafting-assistant logs |
 | Saved minutes that go to other work | 60% to 100%, most likely 80% | owner's judgement |
 | Returns by applicant group | estimate and interval | Lab 3.3 |
 | Officer minute; a return | SAR 2.6; SAR 180 | charter |
 | Licence, integration, blind review | SAR 1.63 m a year | charter |
+
+> **Why it matters.** A saved minute is worth SAR 2.6 only if it goes to other work.
 
 #### [day4#value-formula] Draw every uncertain input together, and compute the year many times
 
@@ -1403,11 +1450,13 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 # file: Lab 4.1
 eff = rng.choice(EFFECT_DRAWS, n)              # minutes, from the bootstrap
 red = rng.triangular(0.6, 0.8, 1.0, n)         # share of time redeployed
-use = rng.normal(0.77, 0.04, n).clip(0, 1)     # share drafted with Sayigh
+use = rng.normal(0.77, 0.04, n).clip(0, 1)     # share drafted by the assistant
 benefit = decisions * -eff * (use / 0.77) * red * 2.6
 returns = sum(d_g * rng.normal(est_g, sd_g, n) * 180 for each group g)
 net = benefit - returns - 1_630_000
 ```
+
+> **In plain words.** Each run draws one value for every uncertain input and computes one possible year. Together, the runs form a distribution: the values a year can take, and how often each occurs.
 
 #### [day4#value-distribution] As it is, a year pays back about half the time; fixing one harm makes it very likely
 
@@ -1415,11 +1464,13 @@ net = benefit - returns - 1_630_000
 
 Figure: 20,000 simulated years. As is: median SAR +0.02 m, P(break even) 53%. Templates fixed: 91%.
 
+**P(break even)**, the probability of breaking even: the share of simulated years whose net value is zero or more.
+
 #### [day4#break-even-use] At 87% use, a year pays back four times in five
 
 *Lab 4.1, step 4*
 
-- **77%** decisions drafted with Sayigh now
+- **77%** decisions drafted by the assistant now
 - **76%** use at which a year pays back half the time
 - **87%** use for four years in five
 
@@ -1429,14 +1480,16 @@ Figure: 20,000 simulated years. As is: median SAR +0.02 m, P(break even) 53%. Te
 
 *National references*
 
-- **NDMO Data Value Realization.** Each data use case documented with its projected payback period and return on investment.
-- **SDAIA AI Adoption Framework.** Link each initiative to measurable outputs such as work hours saved, and evaluate its return on investment.
+- **NDMO Data Value Realization.** By the National Data Management Office (NDMO). Each data use case documented with its projected payback period and return on investment.
+- **SDAIA AI Adoption Framework.** By the Saudi Data and Artificial Intelligence Authority (SDAIA). Link each initiative to measurable outputs such as work hours saved, and evaluate its return on investment.
+
+> **Two terms.** The payback period is the time until benefits cover the costs. Return on investment is net value divided by costs.
 
 #### [day4#check-value] What should you tell the committee?
 
 *Checkpoint*
 
-**Question:** Mujib's value case gives a median net value of SAR 0.4 million a year, with 30% of simulated years below zero. The deputy chief executive asks whether Mujib pays for itself. What is the best answer?
+**Question:** The citizen service chatbot's value case gives a median net value of SAR 0.4 million a year, with 30% of simulated years below zero. The deputy chief executive asks whether the chatbot pays for itself. What is the best answer?
 
 - A. Yes, it earns SAR 0.4 million a year
 - B. No, it can lose money
@@ -1473,9 +1526,11 @@ Propagate the effect interval through costs and benefits, find the probability o
 
 - Drafts generated: rises whatever happens to decisions.
 - Logins and satisfaction: from volunteers.
-- Minutes saved, self-reported: more than twice what the logs show.
+- Minutes saved, as officers reported them: more than twice what the logs show.
 
-- **The committee's question.** Keep Sayigh as it is, keep it with conditions, or stop it?
+- **The committee's question.** Keep the drafting assistant as it is, keep it with conditions, or stop it?
+
+> **In plain words.** Activity counts how much the tool is used. It can rise while decisions get no faster and no better.
 
 #### [day4#four-numbers] Four numbers bear on the decision
 
@@ -1484,23 +1539,29 @@ Propagate the effect interval through costs and benefits, find the probability o
 - **-10%** officer time per decision; target -40%
 - **+2.6** points of returns, individual applicants
 - **53%** chance a year pays back
-- **77%** decisions drafted with Sayigh; promised 90%
+- **77%** decisions drafted by the assistant; 87% needed
+
+> **One number each** for speed, quality, value and use. A point is one percentage point of the return rate.
 
 #### [day4#programme-view] One screen: the counterfactual line, the target, who pays, and the odds
 
 *Lab 4.2, the screen*
 
-Figure: Dashboard of four panels under four headline numbers: observed minutes per decision falling below a dashed line of estimated minutes without Sayigh from week 10 on; the effect at -10% with a short interval far from the -40% target and the -18% vendor claim; returns by group with individual applicants above zero in red; a histogram of net value centred on zero
+Figure: Dashboard of four panels under four headline numbers: observed minutes per decision falling below a dashed line of estimated minutes without the drafting assistant from week 10 on; the effect at -10% with a short interval far from the -40% target and the -18% vendor claim; returns by group with individual applicants above zero in red; a histogram of net value centred on zero
+
+**Counterfactual:** what would have happened without the drafting assistant. The dashed line estimates it.
 
 #### [day4#counterfactual] Draw what would have happened, or the drift is credited to the programme
 
 *Lab 4.2, step 2*
 
 - All offices fell from 58.7 to 47.4 minutes over the year.
-- Without Sayigh: 51.8 by weeks 49 to 52.
-- Sayigh's part: **4.5 minutes**; the rest is the case system maturing.
+- Without the drafting assistant: 51.8 by weeks 49 to 52.
+- The drafting assistant's part: **4.5 minutes**; the rest is the case system maturing.
 
 - **A line, not a sentence.** A trend chart without the counterfactual line invites the before-after reading the committee will make anyway.
+
+**Drift** is the change that every office shared, with or without the drafting assistant.
 
 #### [day4#view-rules] Four rules for the screen
 
@@ -1511,15 +1572,15 @@ Figure: Dashboard of four panels under four headline numbers: observed minutes p
 - **Value as a distribution.** The chance of paying back in the title.
 - **No activity counts.** Except use, when the decision depends on it.
 
-#### [day4#check-view] What should Manhal's screen show first?
+#### [day4#check-view] What should the data-sharing platform's screen show first?
 
 *Checkpoint*
 
-**Question:** Manhal's first quarterly view must help the committee decide whether to continue its rollout. Which headline belongs at the top?
+**Question:** The data-sharing platform's first quarterly view must help the committee decide whether to continue its rollout. Which headline belongs at the top?
 
-- A. Records pulled through Manhal this quarter
+- A. Records pulled through the data-sharing platform this quarter
 - B. Change in days to decision for files needing other agencies' records, with its interval
-- C. Share of officers who say Manhal saves them time
+- C. Share of officers who say the data-sharing platform saves them time
 - D. Days to decision this quarter against last
 
 #### [day4#lab-4-2] One screen for the committee
@@ -1560,6 +1621,8 @@ Design a one-screen view with targets, intervals and a counterfactual line for t
 | Unblinded rating | expectation enters the score | Day 1 |
 | Extrapolation | scales a biased point, no costs | Day 4 |
 
+Use it to read a report: tag each claim with one or two flaws from this list.
+
 #### [day4#grades] Two claims partly hold; none holds as stated
 
 *Lab 4.3, step 2*
@@ -1574,12 +1637,16 @@ Design a one-screen view with targets, intervals and a counterfactual line for t
 | R6 · 43.5 against 58.7 minutes | selection | unsupported |
 | R7 · SAR 3.4 million a year | extrapolation | unsupported |
 
+**Partly:** the direction holds, but not the size or scope. **Unsupported:** the evidence cannot show the claim.
+
 #### [day4#rerun] Re-run from the data, both partly supported claims shrink
 
 *Lab 4.3, step 3*
 
-- **R1 · speed.** Before-after in the pilot: -18%. Minus the change in offices without Sayigh: **-16%**, still in the pilot's first weeks. All offices over the year: about -10%.
-- **R4 · quality.** Manager, who knew: +0.8 points. Blind raters: **+0.5**, on 40 decisions, at the edge of chance.
+- **R1 · speed.** Before-after in the pilot: -18%. Minus the change in offices without the drafting assistant: **-16%**, still in the pilot's first weeks. All offices over the year: about -10%.
+- **R4 · quality.** Manager, who knew: +0.8 points. Blind raters, who did not know: **+0.5**, on 40 decisions, at the edge of chance.
+
+> **Why it matters.** A re-run replaces an argument with a number.
 
 #### [day4#memo] The memo answers the question in its first sentence
 
@@ -1590,13 +1657,13 @@ Design a one-screen view with targets, intervals and a counterfactual line for t
 3. What the report cannot show, and why, in one paragraph.
 4. What to do instead.
 
-At most 200 words; the lab's model memo has 177.
+At most 200 words; the lab's model memo has 192.
 
 #### [day4#check-report] How would you grade this claim?
 
 *Checkpoint*
 
-**Question:** An internal report on Mujib says: "Applicants who used Mujib had 40% fewer incomplete applications than those who did not." Mujib's use was voluntary. What is the main flaw?
+**Question:** An internal report on the chatbot says: "Applicants who used the chatbot had 40% fewer incomplete applications than those who did not." The chatbot's use was voluntary. What is the main flaw?
 
 - A. Before and after with no comparison
 - B. Self-report as measurement
@@ -1632,10 +1699,12 @@ Mark the seeded flaws in a vendor impact report, grade each claim, re-run two cl
 *Lab 4.4, step 1*
 
 1. Rewrite the templates for individual applicants within 8 weeks; confirm in the next blind review.
-2. Raise decisions drafted with Sayigh from 77% to 87% by the end of next quarter.
+2. Raise decisions drafted by the assistant from 77% to 87% by the end of next quarter.
 3. Decide on the last three offices at the next quarterly review, against both targets.
 
 **Continue** in the 21 offices, with three conditions
+
+> **In plain words.** One decision now, plus the dates and targets on which it is checked again.
 
 #### [day4#numbers-intervals] Every number in the brief carries its interval, and traces to a cell
 
@@ -1653,13 +1722,15 @@ Mark the seeded flaws in a vendor impact report, grade each claim, re-run two cl
 
 | Statement | Probability | In words |
 | --- | --- | --- |
-| Sayigh saves officer time | 100% | almost certain |
+| The drafting assistant saves officer time | 100% | almost certain |
 | Individual applicants get more returns | 98% | almost certain |
 | A year pays back once the templates are fixed | 91% | very likely |
 | A year pays back as it is | 53% | about as likely as not |
-| Sayigh saves 40% of officer time | 0% | almost certainly not |
+| The drafting assistant saves 40% of officer time | 0% | almost certainly not |
 
 Scale: almost certain 95%+, very likely 80%+, likely 60%+, about as likely as not 40%+, unlikely 20%+, very unlikely 5%+.
+
+> **Why it matters.** A fixed scale stops "likely" from meaning 55% in one paragraph and 90% in the next.
 
 #### [day4#three-minutes] Three minutes: recommendation, three numbers, how sure, conditions, the ask
 
@@ -1671,26 +1742,26 @@ Scale: almost certain 95%+, very likely 80%+, likely 60%+, about as likely as no
 4. **Conditions** with dates
 5. **The ask** what to decide today
 
-About 130 words a minute: at most 390 words. The model script has 297.
+About 130 words a minute: at most 390 words. The model script has 307.
 
 #### [day4#capstone-brief] Pick one programme, fix the plan, then receive the data
 
 *The capstone*
 
-- **Sayigh.** A new seed of the phased rollout: estimate, sensitivity, value case.
-- **Mujib.** A new encouragement trial: complier effect and its value.
-- **Manhal.** Design the rollout, then analyse its first year.
+- **Drafting assistant.** A new seed of the phased rollout: estimate, sensitivity, value case.
+- **Chatbot.** A new encouragement trial: complier effect and its value.
+- **Data-sharing platform.** Design the rollout, then analyse its first year.
 
-The starter releases the data only after it finds your plan file, and prints its fingerprint. An anonymised programme from your employer is possible with the trainer's approval.
+The starter releases the data only after it finds your plan file, and prints its fingerprint. The fingerprint changes if the plan changes. An anonymised programme from your employer is possible with the trainer's approval.
 
 #### [day4#check-words] Which sentence goes in the brief?
 
 *Checkpoint*
 
-**Question:** The simulation gives Manhal a 72% chance of paying back in its first year. Which sentence should the brief use?
+**Question:** The simulation gives the data-sharing platform a 72% chance of paying back in its first year. Which sentence should the brief use?
 
-- A. It is likely (72%) that Manhal pays back in its first year
-- B. Manhal will pay back in its first year
+- A. It is likely (72%) that the data-sharing platform pays back in its first year
+- B. The data-sharing platform will pay back in its first year
 - C. The payback is significant at the 72% level
 - D. There is a 0.72 probability of payback, other things equal
 

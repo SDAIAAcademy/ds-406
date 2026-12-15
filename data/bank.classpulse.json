@@ -34,7 +34,7 @@
     {
       "id": "check-logic-q1",
       "type": "single",
-      "prompt": "The monthly report of the director of permit offices says \"officers used Sayigh in 31,000 decisions this quarter\". Where does that number belong in Sayigh's logic model?",
+      "prompt": "The monthly report of the director of permit offices says \"officers used the drafting assistant in 31,000 decisions this quarter\". Where does that number belong in the drafting assistant's logic model?",
       "options": [
         "An outcome: decisions got faster",
         "An output: what the programme produced",
@@ -55,22 +55,22 @@
       "displayMode": "full",
       "explanation": "A count of use is produced by the programme and visible only in its logs; it says nothing about time, quality or cost.",
       "misconceptions": [
-        "Treats heavy use as proof of change: a decision can be drafted with Sayigh and take just as long",
+        "Treats heavy use as proof of change: a decision can be drafted by the assistant and take just as long",
         "",
-        "Confuses the purpose of the Authority with a count of tool use",
+        "Confuses the purpose of the authority with a count of tool use",
         "Mixes up resources spent with what was done with them"
       ],
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
       "slide": 11
     },
     {
       "id": "check-measures-q1",
       "type": "single",
-      "prompt": "The deputy chief executive asks for two numbers on Sayigh's claim C1, faster decisions, for the quarterly review. Which pair gives him the claim without rewarding careless speed?",
+      "prompt": "The deputy chief executive asks for two numbers on the drafting assistant's claim C1, faster decisions, for the quarterly review. Which pair gives him the claim without rewarding careless speed?",
       "options": [
         "Drafts generated and minutes per decision",
         "Survey minutes saved and satisfaction",
@@ -99,14 +99,14 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
       "slide": 21
     },
     {
       "id": "check-blind-q1",
       "type": "single",
-      "prompt": "Your next batch of 120 letters has 78% agreement and a weighted kappa of 0.41. Rater B's mean is 0.4 points above rater A's. What should she do before using the scores?",
+      "prompt": "Your next batch of 120 letters has 78% agreement and a weighted kappa of 0.41. Rater B's mean is 0.4 points above rater A's. What should you do before using the scores?",
       "options": [
         "Run a calibration session on anchor letters, then rate again",
         "Use the scores: 78% agreement is high enough",
@@ -135,14 +135,14 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
       "slide": 30
     },
     {
       "id": "check-perceived-q1",
       "type": "single",
-      "prompt": "The citizen channels manager's team surveyed Mujib's users: they say the chatbot saves them a 20-minute call. The contact centre logs show fewer calls from applicants randomly encouraged to use it than from the others. Which belongs in the value case?",
+      "prompt": "The citizen channels manager's team surveyed the chatbot's users: they say the chatbot saves them a 20-minute call. The contact centre logs show fewer calls from applicants randomly encouraged to use it than from the others. Which belongs in the value case?",
       "options": [
         "20 minutes per user, from the survey",
         "The mean of the survey and the logs",
@@ -171,17 +171,17 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
       "slide": 38
     },
     {
       "id": "review-day1-q1",
       "type": "single",
-      "prompt": "Manhal's owner proposes one success measure: days to decision. You want a second measure beside it, as you did for Sayigh. Which one?",
+      "prompt": "The data-sharing platform's owner proposes one success measure: days to decision. You want a second measure beside it, as you did for the permit-decision drafting assistant. Which one?",
       "options": [
-        "Records pulled through Manhal each week",
-        "Officers' rating of Manhal in a survey",
+        "Records pulled through the data-sharing platform each week",
+        "Officers' rating of the data-sharing platform in a survey",
         "Returns for correction within 30 days, by applicant group",
         "Officer handling minutes per decision"
       ],
@@ -207,8 +207,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
       "slide": 3
     },
     {
@@ -243,14 +243,14 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000,
-      "slide": 11
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 12
     },
     {
       "id": "check-wedge-q1",
       "type": "single",
-      "prompt": "Halfway through Manhal's wedge, an analyst compares all office-weeks with Manhal against all without and finds a large reduction. What is wrong with that comparison?",
+      "prompt": "Halfway through the data-sharing platform's wedge, an analyst compares all office-weeks with the data-sharing platform against all without and finds a large reduction. What is wrong with that comparison?",
       "options": [
         "Treated weeks are later weeks, so anything that changed over time is mixed in",
         "It uses too few office-weeks to be precise",
@@ -279,14 +279,14 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000,
-      "slide": 20
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 21
     },
     {
       "id": "check-encourage-q1",
       "type": "single",
-      "prompt": "The deputy chief executive asks: \"If we text every applicant the Mujib link from next month, how much will incomplete applications fall?\" Which estimate answers him?",
+      "prompt": "The deputy chief executive asks: \"If we text every applicant the chatbot link from next month, how much will incomplete applications fall?\" Which estimate answers him?",
       "options": [
         "The complier effect, -6.3 points",
         "The intention-to-treat effect, -1.4 points",
@@ -315,14 +315,14 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000,
-      "slide": 28
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 29
     },
     {
       "id": "check-plan-q1",
       "type": "single",
-      "prompt": "Six months into Manhal, days to decision show nothing, but officer minutes fell. The owner wants to report minutes as the main result. What protects you?",
+      "prompt": "Six months into the data-sharing platform, days to decision show nothing, but officer minutes fell. The owner wants to report minutes as the main result. What protects you?",
       "options": [
         "The fingerprint, which shows the plan is genuine",
         "Reporting whichever outcome moved, with an honest note",
@@ -351,14 +351,14 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000,
-      "slide": 37
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 38
     },
     {
       "id": "review-day2-q1",
       "type": "single",
-      "prompt": "Had the director of permit offices asked you before Sayigh's rollout, with every office to be equipped within a year, which design would you have proposed?",
+      "prompt": "Had the director of permit offices asked you before the drafting assistant's rollout, with every office to be equipped within a year, which design would you have proposed?",
       "options": [
         "Twelve offices now, twelve never",
         "Volunteers first, the rest when ready",
@@ -387,8 +387,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
       "slide": 3
     },
     {
@@ -423,8 +423,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
       "slide": 11
     },
     {
@@ -451,7 +451,7 @@
       "displayMode": "full",
       "explanation": "A control must be untreated at both ends of the comparison; the week-40 wave and the three not-yet offices are, the earlier waves are not.",
       "misconceptions": [
-        "Uses offices already on Sayigh, whose own changing effect contaminates the comparison",
+        "Uses offices already on the drafting assistant, whose own changing effect contaminates the comparison",
         "Includes the pilot and week-18 offices, which are treated in week 30",
         "",
         "Throws away valid not-yet controls and leaves only three offices"
@@ -459,16 +459,16 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000,
-      "slide": 20
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 22
     },
     {
       "id": "check-subgroups-q1",
       "type": "single",
       "prompt": "Your table shows the East region gaining the most minutes, and individual applicants getting more returns. Neither result changes the average much. What should the brief say?",
       "options": [
-        "Scale fastest in the East, where Sayigh works best",
+        "Scale fastest in the East, where the drafting assistant works best",
         "Only the average, since subgroups are uncertain",
         "Neither, after a correction for 13 comparisons",
         "The harm to individual applicants as a finding; regions as description"
@@ -495,14 +495,14 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000,
-      "slide": 28
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 30
     },
     {
       "id": "check-spill-q1",
       "type": "single",
-      "prompt": "Offices not yet on Sayigh copied its letter templates from neighbouring offices and got faster. What does that do to the staggered estimate that uses them as controls?",
+      "prompt": "Offices not yet on the drafting assistant copied its letter templates from neighbouring offices and got faster. What does that do to the staggered estimate that uses them as controls?",
       "options": [
         "Makes the effect look larger than it is",
         "Nothing: the estimator removes it",
@@ -531,16 +531,16 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000,
-      "slide": 36
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 38
     },
     {
       "id": "review-day3-q1",
       "type": "single",
-      "prompt": "Sayigh saved about 7.8 minutes a decision in its first eight weeks and about 6 afterwards. The vendor measured the pilot's first six weeks. Which effect should a value case for next year use?",
+      "prompt": "The drafting assistant saved about 7.8 minutes a decision in its first eight weeks and about 6 afterwards. The vendor measured the pilot's first six weeks. Which effect should a value case for next year use?",
       "options": [
-        "7.8 minutes, what Sayigh can do",
+        "7.8 minutes, what the drafting assistant can do",
         "About 6 minutes, the effect after the first weeks",
         "6.9 minutes, the midpoint",
         "9.5 minutes, the pilot's own change"
@@ -567,14 +567,14 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
       "slide": 3
     },
     {
       "id": "check-value-q1",
       "type": "single",
-      "prompt": "Mujib's value case gives a median net value of SAR 0.4 million a year, with 30% of simulated years below zero. The deputy chief executive asks whether Mujib pays for itself. What is the best answer?",
+      "prompt": "The citizen service chatbot's value case gives a median net value of SAR 0.4 million a year, with 30% of simulated years below zero. The deputy chief executive asks whether the chatbot pays for itself. What is the best answer?",
       "options": [
         "Yes, it earns SAR 0.4 million a year",
         "No, it can lose money",
@@ -603,18 +603,18 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
       "slide": 11
     },
     {
       "id": "check-view-q1",
       "type": "single",
-      "prompt": "Manhal's first quarterly view must help the committee decide whether to continue its rollout. Which headline belongs at the top?",
+      "prompt": "The data-sharing platform's first quarterly view must help the committee decide whether to continue its rollout. Which headline belongs at the top?",
       "options": [
-        "Records pulled through Manhal this quarter",
+        "Records pulled through the data-sharing platform this quarter",
         "Change in days to decision for files needing other agencies' records, with its interval",
-        "Share of officers who say Manhal saves them time",
+        "Share of officers who say the data-sharing platform saves them time",
         "Days to decision this quarter against last"
       ],
       "key": {
@@ -634,19 +634,19 @@
         "Shows activity, which grows with the rollout whatever happens to decisions",
         "",
         "Uses a perceived gain from staff, not a measured one",
-        "Shows the fall in all offices, which mixes Manhal with drift"
+        "Shows the fall in all offices, which mixes the data-sharing platform with drift"
       ],
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
       "slide": 19
     },
     {
       "id": "check-report-q1",
       "type": "single",
-      "prompt": "An internal report on Mujib says: \"Applicants who used Mujib had 40% fewer incomplete applications than those who did not.\" Mujib's use was voluntary. What is the main flaw?",
+      "prompt": "An internal report on the chatbot says: \"Applicants who used the chatbot had 40% fewer incomplete applications than those who did not.\" The chatbot's use was voluntary. What is the main flaw?",
       "options": [
         "Before and after with no comparison",
         "Self-report as measurement",
@@ -675,17 +675,17 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
       "slide": 26
     },
     {
       "id": "check-words-q1",
       "type": "single",
-      "prompt": "The simulation gives Manhal a 72% chance of paying back in its first year. Which sentence should the brief use?",
+      "prompt": "The simulation gives the data-sharing platform a 72% chance of paying back in its first year. Which sentence should the brief use?",
       "options": [
-        "It is likely (72%) that Manhal pays back in its first year",
-        "Manhal will pay back in its first year",
+        "It is likely (72%) that the data-sharing platform pays back in its first year",
+        "The data-sharing platform will pay back in its first year",
         "The payback is significant at the 72% level",
         "There is a 0.72 probability of payback, other things equal"
       ],
@@ -711,19 +711,19 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
       "slide": 34
     },
     {
       "id": "q-d1-estimand-horizon",
       "type": "single",
-      "prompt": "The director of permit offices wants Sayigh's claim C1 written as an estimand. Her draft reads: officer minutes per decision, with Sayigh against without, mean difference. Which part is still missing and matters most for Sayigh?",
+      "prompt": "The director of permit offices drafts claim C1 as an estimand for the committee's quarterly review.\nPopulation: permit decisions in the 21 offices that adopted the drafting assistant;\nUnit: one decision;\nOutcome: officer handling minutes;\nContrast: with the drafting assistant against without, same offices and weeks;\nSummary: mean difference in minutes and as a percentage.\nLab 3.4 later finds a saving of 7.8 minutes in weeks 0 to 7 after go-live and 6.0 minutes in the weeks after.\nWhich part must the estimand add before any estimate is made?",
       "options": [
-        "The statistical test to be used",
-        "The horizon: which weeks after adoption the difference covers",
-        "The name of the vendor that supplies the tool",
-        "The number of drafts generated per office"
+        "The statistical test and its significance level, fixed before the data arrive",
+        "The horizon: which weeks after go-live the mean difference covers, such as weeks 0 to 26",
+        "The number of drafts generated in each office, so that use becomes part of the estimand",
+        "The vendor's own definition of time saved, so the result can be set against its report"
       ],
       "key": {
         "indices": [
@@ -735,100 +735,31 @@
       ],
       "weight": 1,
       "scored": true,
-      "timer": 30,
+      "timer": 90,
       "displayMode": "full",
-      "explanation": "An effect that fades after the first weeks gives different answers over different horizons, so the estimand must say which weeks it covers.",
+      "explanation": "The saving changes with time, so the answer depends on the weeks covered: weeks 0 to 7 alone give 7.8 minutes, while weeks 0 to 26, if the later saving holds, give about (8 × 7.8 + 19 × 6.0) / 27 = 176.4 / 27 ≈ 6.5 minutes. The estimand must name the horizon. The test is chosen after the estimand, drafts are an output, and the vendor's reading is the vague claim the estimand replaces.",
       "misconceptions": [
-        "Puts the method before the question: the test is chosen after the estimand",
+        "Puts the method before the question: the test is chosen after the estimand is fixed",
         "",
-        "Confuses who supplies the tool with what is being estimated",
-        "Treats an output count as part of the effect being estimated"
+        "Treats an output count as part of the effect being estimated",
+        "Lets the supplier's chosen reading define the claim, the vague-claim trap the estimand closes"
       ],
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000
-    },
-    {
-      "id": "q-d1-output-outcome",
-      "type": "single",
-      "prompt": "Mujib's dashboard shows 48,000 chatbot conversations in a quarter. The citizen channels manager wants to report it as the programme's main result. In a logic model, what is it?",
-      "options": [
-        "An outcome: applicants were helped",
-        "Impact: the Authority serves citizens better",
-        "An output: what the programme produced",
-        "An input: the resources the chatbot used"
-      ],
-      "key": {
-        "indices": [
-          2
-        ]
-      },
-      "lo": [
-        "LO1"
-      ],
-      "weight": 1,
-      "scored": true,
-      "timer": 30,
-      "displayMode": "full",
-      "explanation": "A count of conversations is produced by the programme and visible only in its logs; it says nothing about incomplete applications or calls.",
-      "misconceptions": [
-        "Takes use as proof that something changed for applicants",
-        "Jumps from a count of use to the Authority's purpose",
-        "",
-        "Mixes up what was spent with what was done"
-      ],
-      "liveContext": false,
-      "basis": "best",
-      "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000
-    },
-    {
-      "id": "q-d1-speed-quality",
-      "type": "single",
-      "prompt": "After a quarter, officer minutes per decision fell by 9 in one office and the return rate for individual applicants rose from 10% to 14%. Which conclusion does the measure table support?",
-      "options": [
-        "The office improved: speed is the claim that matters",
-        "Report both: part of the speed may have been bought with errors for one group",
-        "Ignore the returns: they are a small share of decisions",
-        "Drop the speed measure until quality is measured blind"
-      ],
-      "key": {
-        "indices": [
-          1
-        ]
-      },
-      "lo": [
-        "LO1"
-      ],
-      "weight": 1,
-      "scored": true,
-      "timer": 30,
-      "displayMode": "full",
-      "explanation": "Speed and quality are reported together; a rise in returns for one group can cancel part of the time saved and is a harm in itself.",
-      "misconceptions": [
-        "Reads one kind of measure alone and rewards fast wrong decisions",
-        "",
-        "Treats a share as negligible without pricing it: each return costs money and a citizen's time",
-        "Throws away a valid measure instead of adding the missing one"
-      ],
-      "liveContext": false,
-      "basis": "best",
-      "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 8
     },
     {
       "id": "q-d1-kappa-chance",
       "type": "single",
-      "prompt": "Two raters both pass 90% of the letters they rate and agree on 84% of them. What does a kappa near zero tell you?",
+      "prompt": "Two blind raters score 100 permit letters from a new office as pass or fail.\nRater A passes 90 letters; rater B passes 90 letters;\nBoth pass 82 letters; both fail 2 letters;\nThey agree on 84 of the 100 letters.\nThe office manager says that 84% agreement shows the raters are well calibrated.\nWhat does Cohen's kappa for this batch show?",
       "options": [
-        "The raters agree no more than two raters passing 90% at random would",
-        "The raters are well calibrated because they agree on most letters",
-        "The rubric has too many levels to be useful",
-        "The letters are all of the same quality"
+        "Kappa is about 0.11: they agree little more than two raters passing 90% at random would",
+        "Kappa is about 0.84: they agree on most letters, so the raters are well calibrated",
+        "Kappa is about 0.02: they disagree on almost every letter that they both rate",
+        "Kappa is about 0.68: they agree well, since 84% is far above the 50% of a coin"
       ],
       "key": {
         "indices": [
@@ -840,30 +771,31 @@
       ],
       "weight": 1,
       "scored": true,
-      "timer": 30,
+      "timer": 90,
       "displayMode": "full",
-      "explanation": "With pass rates of 90%, chance alone gives 82% agreement, so 84% is barely above it; kappa measures agreement beyond chance.",
+      "explanation": "Chance agreement: 0.90 × 0.90 + 0.10 × 0.10 = 0.82. Kappa = (0.84 - 0.82) / (1 - 0.82) = 0.02 / 0.18 ≈ 0.11. Raters who both pass almost everything agree often by chance, so 84% is barely above chance. 0.84 is raw agreement, 0.02 forgets to divide by 1 - 0.82, and 0.68 uses 50% as chance.",
       "misconceptions": [
         "",
-        "Trusts percent agreement, which ignores the agreement chance alone gives",
-        "Blames the rubric for a pass-or-fail result that has only two levels",
-        "Reads low agreement as proof that there is nothing to tell apart"
+        "Reads raw percent agreement as kappa, counting agreement that chance alone would give",
+        "Stops at observed minus chance agreement, forgets to divide, and reads a kappa near zero as disagreement",
+        "Takes chance agreement as 50%, ignoring that both raters pass nine letters in ten"
       ],
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 26
     },
     {
       "id": "q-d1-unblinded",
       "type": "single",
-      "prompt": "A manager rates 40 letters and finds Sayigh's letters 0.8 points better; she knew which letters Sayigh drafted. Two blind raters find 0.5 points on the same letters. What should the report say about quality?",
+      "prompt": "The citizen channels manager wants evidence that the chatbot's new answer templates give clearer answers. Sixty answers are rated on a four-point rubric.\nBlind raters, who do not know which template wrote each answer: new templates 0.3 points higher;\nThe team lead who wrote the new templates, rating the same answers unblinded: 0.9 points higher;\nBlind raters' weighted kappa: 0.72.\nThe manager plans to quote 0.9 points to the committee.\nWhich figure should the report use?",
       "options": [
-        "Sayigh improves quality by 0.8 points",
-        "Sayigh improves quality by the average, 0.65 points",
-        "Quality cannot be judged from ratings at all",
-        "Use the blind ratings; the manager's ratings may carry her expectation"
+        "0.9 points, since the team lead knows best what a clear answer looks like",
+        "0.6 points, the average of the team lead's and the blind raters' figures",
+        "Neither figure, since ratings of clarity always depend on who does the rating",
+        "0.3 points, since only raters who did not know the template can support the claim"
       ],
       "key": {
         "indices": [
@@ -875,100 +807,31 @@
       ],
       "weight": 1,
       "scored": true,
-      "timer": 30,
+      "timer": 90,
       "displayMode": "full",
-      "explanation": "A rater who knows how a letter was drafted rates her expectation along with the letter; only the blind ratings can support the claim.",
+      "explanation": "The team lead knew which answers used the new templates and wrote them, so expectation and investment enter the score. The blind raters did not know, and their kappa of 0.72 is above the course's 0.6 threshold, so their 0.3 points is the measure. Averaging gives (0.9 + 0.3) / 2 = 0.6 and keeps half the bias.",
       "misconceptions": [
-        "Takes the most favourable number without asking how it was produced",
-        "Averages a biased measurement with an unbiased one, keeping half the bias",
-        "Discards a sound method because one rater was not blind",
+        "Takes the most favourable number without asking how it was produced, and by whom",
+        "Averages a biased measurement with an unbiased one, which keeps half the bias",
+        "Discards a sound method: blind raters with a kappa of 0.72 agree well beyond chance",
         ""
       ],
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000
-    },
-    {
-      "id": "q-d1-survey-vs-logs",
-      "type": "single",
-      "prompt": "Officers in the volunteer offices report saving 20 minutes per decision; the logs, compared with offices not yet using Sayigh, show about 8. Which statement is right?",
-      "options": [
-        "The survey is right: officers know their own work best",
-        "The logs measure time; the survey measures how officers experience the tool",
-        "The true saving is about 14 minutes, between the two",
-        "Neither can be used until a third source agrees"
-      ],
-      "key": {
-        "indices": [
-          1
-        ]
-      },
-      "lo": [
-        "LO1"
-      ],
-      "weight": 1,
-      "scored": true,
-      "timer": 30,
-      "displayMode": "full",
-      "explanation": "Self-reports run above measured time, most of all among keen adopters; they describe experience, while the logs against a comparison group measure the change.",
-      "misconceptions": [
-        "Assumes people can judge their own time saved, which published trials contradict",
-        "",
-        "Averages a belief with a measurement",
-        "Waits for agreement instead of judging how each number was produced"
-      ],
-      "liveContext": false,
-      "basis": "best",
-      "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 28
     },
     {
       "id": "q-d2-design-effect",
       "type": "single",
-      "prompt": "A trial of a new records tool randomises 30 offices. Each office handles 400 relevant files during the trial and the intraclass correlation is 0.05. About how many independent files is the trial worth?",
+      "prompt": "A regional authority plans a trial of a records tool in 30 offices, 15 with the tool and 15 without.\nFiles per office during the trial: 400;\nTotal files: 12,000;\nIntraclass correlation (ICC) of days to decision: 0.05.\nThe finance team's power note treats every file as independent and calls the trial very large.\nAbout how many independent files is the trial worth?",
       "options": [
-        "12,000: every file counts",
-        "About 570",
-        "30: only offices count",
-        "About 6,000: half the files"
-      ],
-      "key": {
-        "indices": [
-          1
-        ]
-      },
-      "lo": [
-        "LO2"
-      ],
-      "weight": 1,
-      "scored": true,
-      "timer": 30,
-      "displayMode": "full",
-      "explanation": "The design effect is 1 + 399 x 0.05, about 21, so 12,000 files are worth about 12,000 / 21, roughly 570 independent files.",
-      "misconceptions": [
-        "Ignores clustering, which promises a far more sensitive trial than the design gives",
-        "",
-        "Overcorrects: files within an office still add some information when the ICC is below 1",
-        "Guesses a fixed discount instead of computing the design effect from the ICC"
-      ],
-      "liveContext": false,
-      "basis": "best",
-      "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000
-    },
-    {
-      "id": "q-d2-wedge-when",
-      "type": "single",
-      "prompt": "A ministry must give a new case tool to all 18 of its branches within nine months and wants a credible estimate of its effect. Which design fits best?",
-      "options": [
-        "Nine branches get it now, nine never",
-        "Branches volunteer, and volunteers go first",
-        "A stepped wedge: the order of branches drawn at random, all treated by month nine",
-        "Give it to all branches at once and compare before with after"
+        "About 12,000, since every file is a separate decision with its own outcome",
+        "About 6,000, since half of the files carry information once offices are counted",
+        "About 570, since a design effect of about 21 divides the 12,000 files",
+        "About 30, since only the offices count once files are grouped in offices"
       ],
       "key": {
         "indices": [
@@ -980,232 +843,31 @@
       ],
       "weight": 1,
       "scored": true,
-      "timer": 30,
+      "timer": 90,
       "displayMode": "full",
-      "explanation": "A stepped wedge randomises the order, meets the deadline and gives each branch its own before and after with branches not yet treated as comparison.",
+      "explanation": "Design effect = 1 + (400 - 1) × 0.05 = 1 + 19.95 ≈ 21. The trial is worth 12,000 / 21 ≈ 570 independent files. With this many files per office, the effective sample is close to the number of offices over the ICC, 30 / 0.05 = 600: more files per office add little, more offices add a lot.",
       "misconceptions": [
-        "Breaks the rule that every branch must have the tool within nine months",
-        "Lets the keenest branches go first, which brings back selection into adoption",
+        "Ignores clustering, which promises a far more sensitive trial than the design gives",
+        "Guesses a fixed discount instead of computing the design effect from the ICC",
         "",
-        "Leaves no comparison group, so anything that changed in those months looks like the tool"
+        "Overcorrects: files within an office still add information when the ICC is below 1"
       ],
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000
-    },
-    {
-      "id": "q-d2-wedge-time",
-      "type": "tf",
-      "prompt": "In a stepped-wedge trial, week effects can be left out of the analysis because the order of offices was randomised.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "key": {
-        "indices": [
-          1
-        ]
-      },
-      "lo": [
-        "LO2"
-      ],
-      "weight": 1,
-      "scored": true,
-      "timer": 30,
-      "displayMode": "full",
-      "explanation": "The share of treated offices rises with time, so anything that changes over time is mixed into the treatment unless the model includes week effects.",
-      "misconceptions": [
-        "Assumes randomising the order also randomises the calendar",
-        ""
-      ],
-      "liveContext": false,
-      "basis": "best",
-      "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000
-    },
-    {
-      "id": "q-d2-complier",
-      "type": "single",
-      "prompt": "A text message invites a random half of applicants to use a chatbot. Use is 10% without the message and 40% with it; incomplete applications fall by 1.5 points among those texted. What is the effect of using the chatbot among compliers?",
-      "options": [
-        "-1.5 points",
-        "-3.75 points",
-        "-15 points",
-        "-5 points"
-      ],
-      "key": {
-        "indices": [
-          3
-        ]
-      },
-      "lo": [
-        "LO2"
-      ],
-      "weight": 1,
-      "scored": true,
-      "timer": 30,
-      "displayMode": "full",
-      "explanation": "The complier effect is the intention-to-treat effect divided by the take-up the message caused: -1.5 / 0.30 = -5 points.",
-      "misconceptions": [
-        "Reports the effect of the invitation as the effect of use",
-        "Divides by the take-up among those texted (40%) instead of the difference the message caused",
-        "Divides by the take-up without the message (10%)",
-        ""
-      ],
-      "liveContext": false,
-      "basis": "best",
-      "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000
-    },
-    {
-      "id": "q-d2-decision-rule",
-      "type": "single",
-      "prompt": "Which decision rule belongs in a measurement plan written before a rollout?",
-      "options": [
-        "Scale if the result is positive and the owner is satisfied",
-        "Scale if the 95% interval lies below zero and the estimate is at or beyond the smallest effect worth acting on",
-        "Decide after seeing which outcomes improved",
-        "Scale if the p-value of any outcome is below 0.05"
-      ],
-      "key": {
-        "indices": [
-          1
-        ]
-      },
-      "lo": [
-        "LO2"
-      ],
-      "weight": 1,
-      "scored": true,
-      "timer": 30,
-      "displayMode": "full",
-      "explanation": "A useful rule is stated in terms of the interval and a pre-agreed threshold, so the result cannot be argued into a decision afterwards.",
-      "misconceptions": [
-        "Leaves the decision to judgement after the data, which the plan exists to prevent",
-        "",
-        "Lets the data choose the outcome: the forking path the plan closes",
-        "Allows any of many outcomes to decide, which makes a chance success likely"
-      ],
-      "liveContext": false,
-      "basis": "best",
-      "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 9
     },
     {
       "id": "q-d3-selection",
       "type": "single",
-      "prompt": "A records tool reached volunteer branches first. Six months later, branches with the tool close files 20% faster than branches without it. Before the rollout, the volunteer branches were already 15% faster. What does the 20% mainly measure?",
+      "prompt": "A licensing department's dashboard compares branches with a records tool and branches without it.\nWeeks 1 to 8, before the tool: volunteer branches 50 minutes per file; other branches 59 minutes;\nSix months after go-live: volunteer branches 40 minutes; other branches 55 minutes;\nOnly the volunteer branches have the tool.\nThe dashboard reports that branches with the tool close files 15 minutes faster.\nWhat does the 15 minutes mainly measure?",
       "options": [
-        "The effect of the tool",
-        "Mostly the gap that existed before the tool, plus some effect",
-        "Nothing: the comparison is meaningless",
-        "The effect of the tool on the slowest branches"
-      ],
-      "key": {
-        "indices": [
-          1
-        ]
-      },
-      "lo": [
-        "LO3"
-      ],
-      "weight": 1,
-      "scored": true,
-      "timer": 30,
-      "displayMode": "full",
-      "explanation": "Branches that chose the tool were faster beforehand, so the comparison mixes that earlier gap with whatever the tool did.",
-      "misconceptions": [
-        "Ignores selection into adoption",
-        "",
-        "Overcorrects: the comparison still contains the effect, mixed with the earlier gap",
-        "Assigns the result to branches that did not adopt"
-      ],
-      "liveContext": false,
-      "basis": "best",
-      "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000
-    },
-    {
-      "id": "q-d3-controls",
-      "type": "single",
-      "prompt": "A tool went live in three waves: weeks 10, 20 and 30. To estimate the week-20 wave's effect in week 24, which branches are valid controls?",
-      "options": [
-        "The week-10 wave",
-        "Both other waves",
-        "The week-30 wave, untreated and not yet training in week 24",
-        "None: each wave can only be compared with itself"
-      ],
-      "key": {
-        "indices": [
-          2
-        ]
-      },
-      "lo": [
-        "LO3"
-      ],
-      "weight": 1,
-      "scored": true,
-      "timer": 30,
-      "displayMode": "full",
-      "explanation": "A control must be untreated at both ends of the comparison; the week-10 wave is treated and its own effect is changing.",
-      "misconceptions": [
-        "Uses already-treated branches as controls, the forbidden comparison inside two-way fixed effects",
-        "Includes the already-treated wave alongside the valid one",
-        "",
-        "Confuses before-after with a difference in differences"
-      ],
-      "liveContext": false,
-      "basis": "best",
-      "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000
-    },
-    {
-      "id": "q-d3-training-week",
-      "type": "tf",
-      "prompt": "If branches spend the week before go-live in training and work more slowly that week, using that week as the base of the comparison makes the tool's effect look larger than it is.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "key": {
-        "indices": [
-          0
-        ]
-      },
-      "lo": [
-        "LO3"
-      ],
-      "weight": 1,
-      "scored": true,
-      "timer": 30,
-      "displayMode": "full",
-      "explanation": "A slow base week makes every later week look faster by comparison, which is credited to the tool.",
-      "misconceptions": [
-        "",
-        "Thinks a base week cannot bias the estimate because it lies before go-live"
-      ],
-      "liveContext": false,
-      "basis": "best",
-      "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000
-    },
-    {
-      "id": "q-d3-subgroup",
-      "type": "single",
-      "prompt": "An evaluation planned in advance to report effects by applicant group. It finds no change in returns on average, but 2.6 more points of returns for individual applicants (95% interval 0.1 to 5.2). How should the report treat it?",
-      "options": [
-        "Leave it out: the average shows no harm",
-        "Report it only after correcting for every subgroup looked at",
-        "Report it as noise, since the interval nearly touches zero",
-        "Report it as a likely harm to one group, and plan a check of it"
+        "The tool's effect, 15 minutes, since both groups are measured in the same months",
+        "Nothing useful, since branches that chose the tool cannot be compared with others",
+        "The tool's effect on the slower branches, which will gain 15 minutes when they adopt",
+        "Mostly the 9-minute gap that existed before the tool, plus about 6 minutes of effect"
       ],
       "key": {
         "indices": [
@@ -1217,30 +879,31 @@
       ],
       "weight": 1,
       "scored": true,
-      "timer": 30,
+      "timer": 90,
       "displayMode": "full",
-      "explanation": "A planned subgroup with a material effect, especially a harm, is a finding; the honest wording reflects its interval.",
+      "explanation": "Before the tool the volunteers were already 59 - 50 = 9 minutes faster. They changed by 40 - 50 = -10 minutes and the others by 55 - 59 = -4 minutes, so a difference in differences gives about -6 minutes. The 15-minute gap is the 9-minute head start plus about 6 minutes of effect, if both groups would have moved alike without the tool.",
       "misconceptions": [
-        "Lets an average hide harm to one group",
-        "Applies a correction meant for unplanned searches to a planned comparison",
-        "Treats an interval that excludes zero as no evidence",
+        "Ignores selection into adoption: the volunteer branches were faster before the tool",
+        "Overcorrects: the changes of both groups still give an estimate if their paths were parallel",
+        "Assigns the result to branches that did not adopt and were never measured with the tool",
         ""
       ],
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 6
     },
     {
-      "id": "q-d3-spillover",
+      "id": "q-d3-training-week",
       "type": "single",
-      "prompt": "Branches still waiting for a tool copy its templates from neighbouring branches that have it. What does this do to a staggered estimate that uses the waiting branches as controls?",
+      "prompt": "An analyst estimates a tool's effect for one wave of offices that went live in week 20.\nOfficers trained in week 19 and handled files more slowly that week.\nThe wave's mean minutes per file: weeks 15 to 18, 60.0; week 19, 63.0; weeks 20 to 27, 54.0;\nThe not-yet offices did not change over weeks 15 to 27.\nThe analyst proposes week 19 alone as the base of the comparison.\nWhat does that base do to the estimate?",
       "options": [
-        "Makes the effect look smaller than it is",
-        "Makes the effect look larger than it is",
-        "Nothing, because the estimator compares changes",
-        "Only widens the interval"
+        "It makes the saving 3 minutes too large, -9 instead of -6, as the base week was slow",
+        "It makes the saving look 3 minutes smaller, because the training week already sped officers up",
+        "It changes nothing, because week 19 lies before go-live, like weeks 15 to 18",
+        "It changes nothing, because the not-yet offices are compared over the same weeks"
       ],
       "key": {
         "indices": [
@@ -1252,30 +915,31 @@
       ],
       "weight": 1,
       "scored": true,
-      "timer": 30,
+      "timer": 90,
       "displayMode": "full",
-      "explanation": "The controls improve because of the tool, so the difference between treated branches and controls understates the effect.",
+      "explanation": "With weeks 15 to 18 as the base, the change is 54.0 - 60.0 = -6.0 minutes. With the slow training week as the base, it is 54.0 - 63.0 = -9.0 minutes. The not-yet offices did not change, so the extra 3 minutes is the training week's slowness credited to the tool. The base window should end before the training week.",
       "misconceptions": [
         "",
-        "Gets the direction wrong: the controls' improvement is subtracted",
-        "Assumes comparing changes removes anything that happens to the controls",
-        "Confuses a bias with noise"
+        "Gets the direction wrong: a slow base week makes every later week look faster",
+        "Thinks any week before go-live is a clean base, though training already changed it",
+        "Thinks the comparison offices protect against a bad base, when the bias sits in the wave's own base"
       ],
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 15
     },
     {
       "id": "q-d3-novelty",
       "type": "single",
-      "prompt": "A tool's effect is 8 minutes in its first eight weeks and 6 minutes afterwards. Which figure belongs in a value case for its first full year?",
+      "prompt": "A department will switch on a drafting tool in 10 new offices at the start of next year.\nEarlier offices, weeks 0 to 7 after go-live: 8.0 minutes saved per decision;\nEarlier offices, week 8 onward: 6.0 minutes saved per decision;\nWorking weeks in the year: 48;\nDecisions in the 10 offices: 600 a week; an officer minute costs SAR 2.6.\nWhich saving per decision belongs in the value case for these offices' first year?",
       "options": [
-        "8 minutes: the best weeks show what it can do",
-        "7 minutes: the midpoint",
-        "Mostly the later 6 minutes, weighted by how many weeks each period covers",
-        "Neither: effects that change cannot be valued"
+        "8.0 minutes, the first weeks, since they show what the tool can do at its best",
+        "7.0 minutes, the midpoint of the two periods, since both are part of the year",
+        "About 6.3 minutes, the two periods weighted by their 8 and 40 weeks in the year",
+        "6.0 minutes, the later effect, since the first weeks are a novelty to leave out"
       ],
       "key": {
         "indices": [
@@ -1287,98 +951,31 @@
       ],
       "weight": 1,
       "scored": true,
-      "timer": 30,
+      "timer": 90,
       "displayMode": "full",
-      "explanation": "A year is mostly later weeks; valuing it at the novelty-period effect overstates the year.",
+      "explanation": "Each new office spends 8 of its 48 weeks in the first period and 40 after it: (8 × 8.0 + 40 × 6.0) / 48 = 304 / 48 ≈ 6.3 minutes. The year is then worth about 600 × 48 × 6.3 × 2.6 ≈ SAR 0.47 million before costs. 8.0 values the year at its peak, 7.0 treats the periods as equally long, and 6.0 ignores weeks these offices will have.",
       "misconceptions": [
-        "Values the year at the novelty peak",
-        "Averages the two periods as if they were equally long",
+        "Values the whole year at the novelty peak, the mistake of the vendor's report",
+        "Averages the two periods as if they lasted equally long",
         "",
-        "Gives up on valuation instead of weighting the periods"
+        "Drops the first eight weeks, which these new offices will live through next year"
       ],
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 33
     },
     {
       "id": "q-d4-sunk-cost",
       "type": "single",
-      "prompt": "A committee must decide whether to keep a records tool next year. It cost SAR 400,000 to install last year and SAR 600,000 a year to run. Which costs belong in next year's value case?",
+      "prompt": "The executive committee decides whether to keep a records tool for next year.\nInstallation last year: SAR 400,000, already paid;\nOfficer training last year: SAR 150,000, already paid;\nLicence and support next year: SAR 600,000;\nBlind quality review next year: SAR 80,000.\nThe finance directorate's draft counts every riyal the tool has cost.\nWhich cost belongs in next year's value case?",
       "options": [
-        "SAR 1,000,000: everything the tool has cost",
-        "SAR 600,000: the running cost of next year",
-        "SAR 400,000: the installation, to recover it",
-        "SAR 800,000: the running cost plus half the installation"
-      ],
-      "key": {
-        "indices": [
-          1
-        ]
-      },
-      "lo": [
-        "LO4"
-      ],
-      "weight": 1,
-      "scored": true,
-      "timer": 30,
-      "displayMode": "full",
-      "explanation": "The installation is spent whatever the committee decides; only costs that depend on next year's decision count.",
-      "misconceptions": [
-        "Counts a sunk cost, which no decision now can recover",
-        "",
-        "Treats recovering past spending as a reason to continue",
-        "Spreads a sunk cost over years as if it were still to be paid"
-      ],
-      "liveContext": false,
-      "basis": "best",
-      "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000
-    },
-    {
-      "id": "q-d4-distribution",
-      "type": "single",
-      "prompt": "A value case gives a median net value of SAR 0.4 million a year, and 35% of simulated years below zero. How should it be reported?",
-      "options": [
-        "The programme earns SAR 0.4 million a year",
-        "The programme may lose money, so it fails",
-        "About two years in three pay back, at a typical SAR 0.4 million",
-        "The result is inconclusive until no simulated year loses money"
-      ],
-      "key": {
-        "indices": [
-          2
-        ]
-      },
-      "lo": [
-        "LO4"
-      ],
-      "weight": 1,
-      "scored": true,
-      "timer": 30,
-      "displayMode": "full",
-      "explanation": "The chance of breaking even, with the typical value, carries the uncertainty a single number hides.",
-      "misconceptions": [
-        "Reports the median as certain",
-        "Treats any chance of loss as failure",
-        "",
-        "Demands certainty no value case can give"
-      ],
-      "liveContext": false,
-      "basis": "best",
-      "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000
-    },
-    {
-      "id": "q-d4-effect-input",
-      "type": "tf",
-      "prompt": "In a value case simulated many times, drawing the effect from the bootstrap draws of its estimate carries the effect's uncertainty into the value.",
-      "options": [
-        "True",
-        "False"
+        "SAR 680,000, the licence, support and blind review that keeping the tool brings",
+        "SAR 1,230,000, everything the tool has cost since its installation began",
+        "SAR 1,080,000, next year's costs plus last year's installation, to recover it",
+        "SAR 600,000, the licence and support only, since review is not a cost of the tool"
       ],
       "key": {
         "indices": [
@@ -1390,63 +987,31 @@
       ],
       "weight": 1,
       "scored": true,
-      "timer": 30,
+      "timer": 90,
       "displayMode": "full",
-      "explanation": "Each simulated year uses a plausible effect, so the spread of the value reflects how uncertain the effect is.",
+      "explanation": "Installation and training were paid last year whatever the committee decides now, so they are sunk. Keeping the tool brings the licence and support (SAR 600,000) and the blind review (SAR 80,000): SAR 680,000. Counting all spending gives SAR 1,230,000; adding the installation to recover it gives SAR 1,080,000; dropping the review leaves out a cost the tool requires.",
       "misconceptions": [
         "",
-        "Thinks a value case should use the point estimate and add uncertainty only for costs"
+        "Counts sunk costs, which no decision taken now can recover",
+        "Treats recovering past spending as a reason to keep paying for the tool",
+        "Leaves out the blind review, which the decision to keep the tool also brings"
       ],
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000
-    },
-    {
-      "id": "q-d4-before-after-claim",
-      "type": "single",
-      "prompt": "A report says a scheduling tool cut waiting times by 20%: from 15 days in the six months before it to 12 days in the six months after, in the four branches that asked for it. Which two flaws apply?",
-      "options": [
-        "Self-report and activity as outcome",
-        "Before and after with no comparison, and a self-selected group",
-        "Unblinded rating and extrapolation",
-        "None: waiting times come from the system"
-      ],
-      "key": {
-        "indices": [
-          1
-        ]
-      },
-      "lo": [
-        "LO5"
-      ],
-      "weight": 1,
-      "scored": true,
-      "timer": 30,
-      "displayMode": "full",
-      "explanation": "Waiting times may have fallen everywhere, and branches that asked for the tool may differ from the others.",
-      "misconceptions": [
-        "Names survey flaws for a measure taken from the system",
-        "",
-        "Names flaws of ratings and scaling the claim does not involve",
-        "Thinks a system measure guarantees a sound comparison"
-      ],
-      "liveContext": false,
-      "basis": "best",
-      "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 6
     },
     {
       "id": "q-d4-partly",
       "type": "single",
-      "prompt": "A vendor claims a 0.8-point gain in quality from managers' ratings. Blind raters find 0.5 points on 40 cases. How should the claim be graded?",
+      "prompt": "Claim R4 of an analytics vendor's impact report says the drafting assistant raised letter quality by 0.8 points on a four-point rubric. The review team checks the evidence.\nSource of the 0.8: the office manager's ratings; the manager knew which letters the tool drafted;\nBlind raters, same 40 letters: +0.5 points, permutation p-value 0.05;\nGrades in use: supported, the claim holds as stated; partly supported, evidence free of the flaw points the same way, but not to the stated size or scope; unsupported, the evidence cannot show it.\nHow should the review grade claim R4?",
       "options": [
-        "Supported: both show a gain",
-        "Unsupported: the managers knew which cases used the tool",
-        "Partly supported: the direction holds, the size does not",
-        "Cannot be graded without a larger sample"
+        "Supported, since both the manager and the blind raters find that quality rose",
+        "Unsupported, since the manager knew which letters the drafting assistant drafted",
+        "Partly supported, since the direction holds on blind ratings but the size does not",
+        "Not graded yet, since 40 letters are too few to grade any claim about quality"
       ],
       "key": {
         "indices": [
@@ -1458,30 +1023,31 @@
       ],
       "weight": 1,
       "scored": true,
-      "timer": 30,
+      "timer": 90,
       "displayMode": "full",
-      "explanation": "The blind ratings agree on the direction but give a smaller gain, at the edge of chance on 40 cases.",
+      "explanation": "The 0.8 comes from a rater who knew the drafting, so its size is not supported. The blind raters, on the same letters, find 0.5 points in the same direction, at the edge of chance (p = 0.05). The direction holds and the size does not: partly supported. A next batch of 120 blind-rated letters would settle the size.",
       "misconceptions": [
-        "Accepts the size because the direction agrees",
-        "Discards the claim entirely, ignoring that blind raters also see a gain",
+        "Accepts the claimed size because the direction agrees",
+        "Discards the whole claim, ignoring that the blind raters also see a gain",
         "",
-        "Refuses a grade the evidence already allows"
+        "Refuses a grade that the evidence already allows"
       ],
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 23
     },
     {
       "id": "q-d4-memo-order",
       "type": "single",
-      "prompt": "Your memo on a vendor report goes to the deputy chief executive. What should its first sentence say?",
+      "prompt": "You have reviewed an analytics vendor's impact report on the drafting assistant. The deputy chief executive decides next week whether to scale it to all 24 offices, and reads memos from the top until the answer appears.\nYour findings: none of the 7 claims holds as stated; 2 are partly supported;\nRe-run speed saving: about 10%, not the 18% claimed;\nMemo limit: 200 words.\nWhat should the memo's first sentence say?",
       "options": [
-        "How the review was done",
-        "Whether the report supports the decision it recommends",
-        "A summary of the vendor's seven claims",
-        "Thanks to the vendor for the report"
+        "How the review was done: the flaw catalogue, the re-runs and the data that were used",
+        "Whether the report supports scaling: it does not yet, since no claim holds as stated",
+        "A summary of the vendor's seven claims, in the order the report presents them",
+        "The re-run speed saving of about 10%, against the 18% that the report claims"
       ],
       "key": {
         "indices": [
@@ -1493,34 +1059,35 @@
       ],
       "weight": 1,
       "scored": true,
-      "timer": 30,
+      "timer": 90,
       "displayMode": "full",
-      "explanation": "An executive reads from the top until they stop; the answer to the question asked comes first.",
+      "explanation": "The reader's question is whether to scale, and memos are read from the top until the answer appears, so the first sentence gives it: the report does not support scaling yet. The re-run numbers (about 10% against 18%) follow as evidence, and the method comes last. A summary of the claims repeats the report instead of answering it.",
       "misconceptions": [
-        "Leads with method, which the reader may never reach the end of",
+        "Leads with the method, which the reader may never reach the end of",
         "",
-        "Repeats the report instead of answering about it",
-        "Spends the first line on courtesy instead of the answer"
+        "Repeats the report instead of answering the question about it",
+        "Leads with evidence before the answer, so the reader must work out the decision"
       ],
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 25
     },
     {
       "id": "q-d4-one-rec",
       "type": "single",
-      "prompt": "Which closing best serves an executive committee deciding on a programme?",
+      "prompt": "The executive committee meets today to decide on the citizen service chatbot. Your evidence:\nComplier effect: 6.3 fewer incomplete applications per 100 (95% interval 0.8 to 11.7);\nChance that a year pays back as it is: 64%;\nChance after a 6-week fix to the Arabic answer templates: 83%;\nThe deputy chief executive asks for one recommendation that can be checked later.\nWhich closing best serves the committee?",
       "options": [
-        "Three options with their pros and cons, for the committee to choose",
-        "Continue, with two conditions checked at the next quarterly review",
-        "More research is needed before any decision",
-        "Scale, since the effect is positive"
+        "Three options, keep, fix or stop, each with its risks, for the committee to choose",
+        "More research before any decision, since the interval for the effect is still wide",
+        "Scale the chatbot now and skip the template fix, since the effect is already positive",
+        "Continue, with the template fix done in 6 weeks and payback checked at the next quarterly review"
       ],
       "key": {
         "indices": [
-          1
+          3
         ]
       },
       "lo": [
@@ -1528,65 +1095,67 @@
       ],
       "weight": 1,
       "scored": true,
-      "timer": 30,
+      "timer": 90,
       "displayMode": "full",
-      "explanation": "One recommendation with dated conditions gives a decision now and the terms on which it is revisited.",
+      "explanation": "One recommendation with dated conditions gives a decision today and the terms on which it is checked again. The effect's interval excludes zero, and payback is likely (64%) now and very likely (83%) after the fix, so continuing with the fix as a condition fits. Options without a choice hand the judgement back; more research delays a decision the evidence allows; scaling without the fix gives up the condition that makes payback very likely.",
       "misconceptions": [
-        "Hands the analyst's judgement to the committee",
-        "",
-        "Avoids a decision the evidence already supports",
-        "Ignores the size, harm and value findings behind the sign of the effect"
+        "Hands the analyst's judgement to the committee instead of recommending",
+        "Avoids a decision the evidence supports: the interval excludes zero",
+        "Drops the condition that turns a likely payback (64%) into a very likely one (83%)",
+        ""
       ],
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 29
     },
     {
-      "id": "q-d4-words",
+      "id": "q-d1-x-records-pulled",
       "type": "single",
-      "prompt": "On the course's scale, how should a brief describe an 85% chance that a programme pays back?",
+      "prompt": "The data-sharing platform's first quarterly report counts 46,300 land and civil defence records pulled through the platform. At which level of the data-sharing platform's logic model does this count belong?",
       "options": [
-        "Almost certain",
-        "Very likely",
-        "Likely",
-        "Significant"
+        "An input, because the records are resources that officers need in order to reach their decisions",
+        "An activity, because pulling records is the daily work that officers now do on the platform",
+        "An output, because the programme produces it and only the platform's own logs can count it",
+        "An outcome, because each record pulled saves an applicant a separate trip to another agency office"
       ],
       "key": {
         "indices": [
-          1
+          2
         ]
       },
       "lo": [
-        "LO6"
+        "LO1"
       ],
       "weight": 1,
       "scored": true,
-      "timer": 30,
+      "timer": 90,
       "displayMode": "full",
-      "explanation": "Very likely covers 80% to just below 95% on the scale; the number goes beside the words.",
+      "explanation": "Pulling records is the activity; the number of records pulled is what that activity produced, and only the data-sharing platform's own logs can count it, so it is an output. An outcome would be visible without the tool's logs, such as days to decision on files that need these records.",
       "misconceptions": [
-        "Rounds up to the top of the scale, which starts at 95%",
+        "Places something the programme produces among the resources it spends",
+        "Confuses the work done, pulling records, with the count of what that work produced",
         "",
-        "Uses the band below, which ends at 80%",
-        "Uses a statistical term the committee cannot act on"
+        "Reads a count of use as a change that people outside the programme could observe"
       ],
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 6
     },
     {
-      "id": "q-d4-counterfactual-line",
+      "id": "q-d1-x-rework-price",
       "type": "single",
-      "prompt": "A programme view shows handling time across all offices falling from 59 to 47 minutes over the year. What should be added so the committee does not credit the whole fall to the programme?",
+      "prompt": "Prices from the measure table, and one office's figures for the drafting assistant.\nOfficer time: SAR 2.4 a minute.\nReturn for correction within 30 days: SAR 210 each.\nBefore the drafting assistant: 60 minutes per decision; 8% of decisions returned.\nAfter the drafting assistant: 52 minutes per decision; 14% of decisions returned.\nThe office's report says that the drafting assistant made it 8 minutes faster per decision.\nBy how much did the office's cost per 100 decisions change?",
       "options": [
-        "The number of drafts generated each week",
-        "A line of the estimated minutes without the programme",
-        "The target as a horizontal line",
-        "A larger font for the 47"
+        "SAR -1,920, the 8 minutes saved priced at SAR 2.4 a minute over 100 decisions",
+        "SAR -660, the minutes saved less the cost of 6 extra returns per 100 decisions",
+        "SAR +1,020, the minutes saved less the cost of all 14 returns per 100 decisions",
+        "SAR +1,260, the cost of 6 extra returns per 100 decisions, with time left out"
       ],
       "key": {
         "indices": [
@@ -1594,25 +1163,675 @@
         ]
       },
       "lo": [
-        "LO6",
+        "LO1"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 90,
+      "displayMode": "full",
+      "explanation": "Before: 100 × (60 × 2.4 + 0.08 × 210) = 14,400 + 1,680 = SAR 16,080. After: 100 × (52 × 2.4 + 0.14 × 210) = 12,480 + 2,940 = SAR 15,420. Change: 15,420 - 16,080 = SAR -660. The 8 minutes are worth SAR 1,920, but 6 extra returns per 100 decisions cost SAR 1,260, so rework eats most of the speed gain.",
+      "misconceptions": [
+        "Counts only the speed gain and leaves the cost of rework out of the value",
+        "",
+        "Prices every return after the drafting assistant as new, forgetting the 8% that were returned before",
+        "Counts only the extra rework and forgets that officer time was also saved"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 18
+    },
+    {
+      "id": "q-d1-x-kappa-pass-rates",
+      "type": "single",
+      "prompt": "Two blind raters score 200 permit letters as pass or fail and agree on 85% of them. Rater A passes 85% and rater B passes 80%. The plan calls for calibration below a kappa of 0.6. What is Cohen's kappa?",
+      "options": [
+        "0.14, so agreement is barely above chance and the rubric must be rewritten",
+        "0.48, below the 0.6 trigger, so raters calibrate on anchor letters first",
+        "0.70, above the 0.6 trigger, so the letter scores can be used as they stand",
+        "0.85, above the 0.6 trigger, so the letter scores can be used as they stand"
+      ],
+      "key": {
+        "indices": [
+          1
+        ]
+      },
+      "lo": [
+        "LO1"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 90,
+      "displayMode": "full",
+      "explanation": "Chance agreement: 0.85 × 0.80 + 0.15 × 0.20 = 0.68 + 0.03 = 0.71. Kappa = (0.85 - 0.71) / (1 - 0.71) = 0.14 / 0.29 ≈ 0.48. That is below 0.6, so the plan calls for a calibration session on anchor letters before the scores are used.",
+      "misconceptions": [
+        "Stops at observed minus chance agreement and forgets to divide by one minus chance",
+        "",
+        "Takes chance agreement as 50%, ignoring that both raters pass most letters",
+        "Reads raw percent agreement as kappa, counting agreement that chance alone would give"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 26
+    },
+    {
+      "id": "q-d1-x-survey-gap",
+      "type": "single",
+      "prompt": "The drafting assistant's officer survey and the case logs after a full year.\nVolunteer offices: 21 minutes saved per decision reported; 7 minutes measured.\nOther 16 adopting offices: 15 minutes reported; 6 minutes measured.\nAll 21 adopting offices: 16 minutes reported; 6 minutes measured.\nMeasured: each office's change minus the change in offices not yet on the drafting assistant.\nThe vendor wants claim C1, less officer time per decision, judged on the survey figure.\nWhich figure should decide claim C1?",
+      "options": [
+        "About 6 minutes, from the logs; the survey shows how officers experience the tool",
+        "About 11 minutes, the midpoint of the survey and the logs across all adopting offices",
+        "About 16 minutes, from the survey, since officers know their own work best",
+        "About 21 minutes, from the volunteer offices, since they have used the tool longest"
+      ],
+      "key": {
+        "indices": [
+          0
+        ]
+      },
+      "lo": [
+        "LO1"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 90,
+      "displayMode": "full",
+      "explanation": "The logs compare each office's change with offices not yet on the drafting assistant, so they measure time saved: (5 × 7 + 16 × 6) / 21 = 131 / 21 ≈ 6.2 minutes. Self-reports run high (16 against 6), most of all in the volunteer offices (21 against 7). Report both numbers, but the logs decide C1; the survey describes how officers experience the tool.",
+      "misconceptions": [
+        "",
+        "Splits the difference between a belief and a measurement as if both measured time",
+        "Trusts self-reports, which run high because drafting vanished while editing did not feel like work",
+        "Takes the keenest offices' self-report, where investment in the tool inflates answers most"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 37
+    },
+    {
+      "id": "q-d2-x-paired-order",
+      "type": "single",
+      "prompt": "A city's licensing department will install a case-triage tool in all 20 of its branches. Every branch must have the tool within 10 months. The installation team can train at most 4 branches in any one month. The branches work in 10 pairs, and each pair shares one senior reviewer who handles both queues. Six branches have volunteered to go first. About 900 files a month reach a decision across the branches, and days to decision are logged for each one. The deputy director needs an estimate of the tool's effect that an outside review panel will accept. Which design should the evaluation lead propose?",
+      "options": [
+        "Randomise 10 branches to start in month 1 and keep the other 10 waiting until month 11",
+        "Let the six volunteers start first, then the others, and compare each branch before and after",
+        "Randomise the order of the 20 branches, 4 a month, so that all start within 5 months",
+        "Randomise the order of the 10 branch pairs, 2 a month, so that all start within 5 months"
+      ],
+      "key": {
+        "indices": [
+          3
+        ]
+      },
+      "lo": [
+        "LO2"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 90,
+      "displayMode": "full",
+      "explanation": "Randomising the order meets the deadline and gives each unit its own before and after. The unit must contain the spillover: paired branches share a reviewer, so the 10 pairs are randomised, not single branches. A capacity of 4 branches a month is 2 pairs a month, so 10 / 2 = 5 months, inside the 10-month limit. The parallel trial breaks both limits: 10 branches in month 1, and the rest only in month 11.",
+      "misconceptions": [
+        "Uses a parallel trial without checking the 10-month deadline and the training capacity of 4 a month",
+        "Lets keen branches go first, so their head start and the shared drift are counted as the tool's effect",
+        "Randomises single branches although paired branches share a reviewer, so the comparison leaks",
+        ""
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 7
+    },
+    {
+      "id": "q-d2-x-detectable-effect",
+      "type": "single",
+      "prompt": "Planning note for the data-sharing platform, which every office must have within 12 months.\nMinimum detectable effect if all applications were independent: 0.25 days.\nEach design effect below is relative to that figure.\nDesign A, 12 offices start now and 12 in month 14, raw days: design effect 49.\nDesign B, Design A adjusted for each office's own baseline: design effect 9.\nDesign C, randomised order in six steps, office and week effects: design effect 4.\nSmallest effect the committee would act on: 0.9 days.\nWhich design should the evaluation lead propose?",
+      "options": [
+        "Design A, because 0.25 days is far below the 0.9 days the committee would act on",
+        "Design B, because it detects 0.75 days and keeps a clean parallel comparison",
+        "Design C, because it detects 0.5 days and all offices have the data-sharing platform within the year",
+        "None of them, because even Design C can detect only effects of 1.0 day or more"
+      ],
+      "key": {
+        "indices": [
+          2
+        ]
+      },
+      "lo": [
+        "LO2"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 90,
+      "displayMode": "full",
+      "explanation": "The minimum detectable effect grows with the square root of the design effect. A: 0.25 × √49 = 1.75 days. B: 0.25 × √9 = 0.75 days. C: 0.25 × √4 = 0.5 days. B and C can detect 0.9 days, but B keeps 12 offices waiting until month 14, which breaks the 12-month rule. Only C meets both conditions.",
+      "misconceptions": [
+        "Ignores clustering: thousands of applications in 24 offices act like far fewer independent ones",
+        "Gets the detectable effect right but ignores the 12-month rule that Design B breaks",
+        "",
+        "Multiplies the minimum detectable effect by the design effect instead of by its square root"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 11
+    },
+    {
+      "id": "q-d2-x-wedge-analysis",
+      "type": "multi",
+      "prompt": "The data-sharing platform's stepped wedge switches on four offices every seven weeks, in a random order, until all 24 have it. Over the same year, days to decision fall in every office as the case system matures. About 26,000 applications will be logged during the rollout. The analyst is now writing the analysis section of the measurement plan. Which two choices belong in it? (Choose TWO.)",
+      "options": [
+        "Week effects, because office-weeks with the data-sharing platform fall later in the year than those without it",
+        "A plain comparison of all office-weeks with and without the data-sharing platform, since the order was random",
+        "Standard errors clustered by office, with a t distribution on 23 degrees of freedom",
+        "Standard errors that treat the 26,000 applications as independent of one another"
+      ],
+      "key": {
+        "indices": [
+          0,
+          2
+        ]
+      },
+      "lo": [
+        "LO2"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 90,
+      "displayMode": "full",
+      "explanation": "In a stepped wedge, treated weeks are later weeks, so without week effects the drift of the case system would be credited to the data-sharing platform. Offices are the randomised unit, so errors are clustered by office; with only 24 clusters, the t distribution on 24 - 1 = 23 degrees of freedom is safer than the normal.",
+      "misconceptions": [
+        "",
+        "Believes a random order makes time irrelevant, though the share of treated offices rises with time",
+        "",
+        "Treats applications as independent although files in one office resemble each other"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 17
+    },
+    {
+      "id": "q-d2-x-complier-incomplete",
+      "type": "single",
+      "prompt": "The chatbot's encouragement trial: 24,000 applicants, half texted a link at random.\nNot texted: 5% used the chatbot; 22.0% of applications returned as incomplete.\nTexted: 29% used the chatbot; 20.2% returned as incomplete.\nUsers of the chatbot, both groups together: 6.6% incomplete.\nNon-users, both groups together: 24.1% incomplete.\nWhat is the best estimate of the chatbot's effect on incomplete applications among compliers?",
+      "options": [
+        "A fall of 1.8 points, the difference between texted and not-texted applicants",
+        "A fall of 6.2 points, the 1.8-point difference divided by the 29% take-up when texted",
+        "A fall of 7.5 points, the 1.8-point difference divided by the 24-point rise in use",
+        "A fall of 17.5 points, the difference between users and non-users of the chatbot"
+      ],
+      "key": {
+        "indices": [
+          2
+        ]
+      },
+      "lo": [
+        "LO2"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 90,
+      "displayMode": "full",
+      "explanation": "Effect of the text (intention to treat): 20.2 - 22.0 = -1.8 points. Take-up it caused: 29% - 5% = 24 points. Complier effect: -1.8 / 0.24 = -7.5 points, a fall of 7.5. The 24.1 - 6.6 = 17.5-point gap between users and non-users mixes the effect with who chooses to use a chatbot.",
+      "misconceptions": [
+        "Reports the effect of the invitation, averaged over many applicants who never used the chatbot",
+        "Divides by take-up in the texted group and forgets the 5% who used the chatbot anyway",
+        "",
+        "Compares users with non-users, who differ in care and reading before they ever apply"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 27
+    },
+    {
+      "id": "q-d2-x-text-everyone",
+      "type": "single",
+      "prompt": "A housing-support office tested an online eligibility checker. A text with the link went to a random half of applicants. Use of the checker rose from 5% without the text to 35% with it. Rejected applications fell by 1.2 points among those texted. Users had 13 points fewer rejections than non-users. Next year the office will text all 40,000 applicants. How many fewer rejected applications should it expect?",
+      "options": [
+        "About 480, the effect of the text on everyone texted, times 40,000 applicants",
+        "About 560, the complier effect applied to the 35% expected to use the checker",
+        "About 1,600, as if the text made all 40,000 applicants use the checker",
+        "About 5,200, the gap between users and non-users applied to all 40,000 applicants"
+      ],
+      "key": {
+        "indices": [
+          0
+        ]
+      },
+      "lo": [
+        "LO2"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 90,
+      "displayMode": "full",
+      "explanation": "The decision is to text everyone, so the effect averaged over all texted applicants answers it: 0.012 × 40,000 = 480. The same number comes through the compliers: they are 35% - 5% = 30% of applicants, their effect is 1.2 / 0.30 = 4.0 points, and 0.30 × 0.04 × 40,000 = 480.",
+      "misconceptions": [
+        "",
+        "Applies the complier effect to always-takers too, who would use the checker without the text",
+        "Assumes the text makes every applicant use the checker, when 65% still will not",
+        "Uses users against non-users, which mixes the effect with who chooses to use the checker"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 26
+    },
+    {
+      "id": "q-d2-x-continue-rule",
+      "type": "single",
+      "prompt": "The data-sharing platform's measurement plan was fixed and fingerprinted before week 1, and the data protection officer signed it under the Personal Data Protection Law. Its decision rule for days to decision has three parts. Scale if the 95% interval lies wholly below 0 and the estimate is at or below -0.8. Stop if the interval lies wholly above -0.8, and continue in every other case. The result is -0.6 days, with a 95% interval of -1.1 to -0.1. What does the plan say to do?",
+      "options": [
+        "Continue, because the estimate misses -0.8 but the interval still reaches beyond it",
+        "Re-analyse with officer minutes, the secondary outcome, to see whether it moved more",
+        "Scale, because the whole 95% interval lies below zero, so the effect is real",
+        "Stop, because the estimate of -0.6 days is smaller than the 0.8 days worth acting on"
+      ],
+      "key": {
+        "indices": [
+          0
+        ]
+      },
+      "lo": [
+        "LO2"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 90,
+      "displayMode": "full",
+      "explanation": "Scale needs two things: the interval wholly below 0 (-1.1 to -0.1, yes) and the estimate at or below -0.8 (-0.6, no). Stop needs the whole interval above -0.8, but its lower end is -1.1. Neither condition holds, so the fixed rule says continue.",
+      "misconceptions": [
+        "",
+        "Switches to whichever outcome moved, which is what a fixed primary outcome prevents",
+        "Treats an interval that excludes zero as enough, ignoring the smallest effect worth acting on",
+        "Compares only the point estimate with the threshold and ignores the interval's lower end"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 34
+    },
+    {
+      "id": "q-d3-x-early-branches",
+      "type": "single",
+      "prompt": "A licensing department gave a new checking tool to its eight keenest branches in week 20. Its twelve other branches stay without the tool until next year. In weeks 1 to 8, files took 52 minutes in the early branches and 61 in the others. In weeks 30 to 34, they took 44 and 58 minutes. What is the best estimate of the tool's effect in the early branches?",
+      "options": [
+        "-14 minutes, the early branches against the other branches in weeks 30 to 34",
+        "-11 minutes, the weeks 30 to 34 gap less the other branches' 3-minute change",
+        "-8 minutes, the early branches' own change from weeks 1 to 8 to weeks 30 to 34",
+        "-5 minutes, the early branches' change less the other branches' change"
+      ],
+      "key": {
+        "indices": [
+          3
+        ]
+      },
+      "lo": [
+        "LO3"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 90,
+      "displayMode": "full",
+      "explanation": "Early branches changed 44 - 52 = -8 minutes. The other branches changed 58 - 61 = -3 minutes over the same weeks. The difference, -8 - (-3) = -5 minutes, holds each group's level and the shared drift fixed. The -14 gap adds the 52 - 61 = -9 minutes by which the keen branches were already faster.",
+      "misconceptions": [
+        "Compares adopters with non-adopters, which credits the early branches' head start to the tool",
+        "Removes the shared drift but keeps the 9-minute gap that existed before the tool",
+        "Uses before and after only, which credits the drift shared by all branches to the tool",
+        ""
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 9
+    },
+    {
+      "id": "q-d3-x-coaching-trend",
+      "type": "single",
+      "prompt": "The drafting assistant's five volunteer offices adopted first, in week 10. The evaluation compares each wave's change in minutes per decision with the change in offices not yet on the drafting assistant. The event study shows flat leads for the 10 weeks before go-live. After the brief is drafted, the director of permit offices adds one fact. In the month of go-live, the volunteer offices also began weekly coaching for officers, which the other offices did not have. Coaching of this kind makes officers faster over several months. The committee meets in 2 weeks and wants one number for the drafting assistant's effect. What does the coaching do to the estimate for the volunteer offices?",
+      "options": [
+        "It makes the effect look larger, since coaching speeds up the volunteers on top of the drafting assistant",
+        "It makes the effect look smaller, since the coaching takes officer time away from decisions",
+        "It changes nothing, since comparing changes removes every difference between the two groups of offices",
+        "It changes nothing, since flat leads before go-live prove that the paths stay parallel after"
+      ],
+      "key": {
+        "indices": [
+          0
+        ]
+      },
+      "lo": [
+        "LO3"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 90,
+      "displayMode": "full",
+      "explanation": "Comparing each wave's change with not-yet offices holds levels and shared weekly changes fixed, but it assumes the volunteers would have moved like the others without the drafting assistant. Coaching that began at go-live makes them faster for another reason, so its gain is credited to the drafting assistant and the estimate is too large. Flat leads cannot reveal this, because the coaching started only at go-live.",
+      "misconceptions": [
+        "",
+        "Reads coaching as a cost in time, although the stem says it makes officers faster",
+        "Thinks comparing changes removes differences in trends, when it removes only fixed levels",
+        "Takes flat leads as proof for the weeks after go-live, which no data can test"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 10
+    },
+    {
+      "id": "q-d3-x-horizon-limit",
+      "type": "single",
+      "prompt": "A tool reached a department's offices in four waves, with go-live in weeks 12, 20, 28 and 36. Each wave trains in the week before its go-live, and no office stays untreated. The panel runs to week 52. The analyst compares each wave with offices not yet treated and not in training. For the week-12 wave, what is the longest horizon after go-live that this design supports?",
+      "options": [
+        "6 weeks, the last week before the week-20 wave begins its training week",
+        "22 weeks, the last week before the week-36 wave begins its training week",
+        "23 weeks, the last week before the week-36 wave goes live in its offices",
+        "40 weeks, to the end of the panel, using the earlier waves as controls"
+      ],
+      "key": {
+        "indices": [
+          1
+        ]
+      },
+      "lo": [
+        "LO3"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 90,
+      "displayMode": "full",
+      "explanation": "A control must be untreated and not training in the week compared. The week-36 wave trains in week 35, so week 34 is the last week with a clean control. For the week-12 wave, that is 34 - 12 = 22 weeks after go-live. Later horizons would need offices already treated as controls.",
+      "misconceptions": [
+        "Thinks every later wave must stay in the control group, so stops when the first one leaves",
+        "",
+        "Forgets that a wave in its training week is already changed by the tool",
+        "Uses earlier-treated waves as controls, the comparison that distorts two-way fixed effects"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 20
+    },
+    {
+      "id": "q-d3-x-returns-by-group",
+      "type": "single",
+      "prompt": "Planned estimates of a drafting tool's effect on returns within 30 days, by applicant group.\nBusiness, 40% of decisions: -2.5 points (95% interval -3.9 to -1.1).\nDeveloper, 20% of decisions: -1.0 points (95% interval -3.6 to +1.6).\nIndividual, 40% of decisions: +2.0 points (95% interval +0.4 to +3.6).\nThe programme owner wants the brief to give one average for returns.\nWhich statement should the brief make about returns?",
+      "options": [
+        "Returns fell 0.4 points on average, so the tool does no harm to decision quality",
+        "Returns fell most for businesses, so the tool should reach business-heavy offices first",
+        "Only the average goes in, since group results need a correction for multiple comparisons",
+        "Returns fell 0.4 points on average, but rose 2.0 points for individual applicants"
+      ],
+      "key": {
+        "indices": [
+          3
+        ]
+      },
+      "lo": [
+        "LO3"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 90,
+      "displayMode": "full",
+      "explanation": "Weighted by share of decisions: 0.4 × (-2.5) + 0.2 × (-1.0) + 0.4 × (+2.0) = -1.0 - 0.2 + 0.8 = -0.4 points. The average looks harmless, but the individual group's interval (+0.4 to +3.6) lies wholly above zero. The groups were planned, so the harm is reported as a finding beside the average.",
+      "misconceptions": [
+        "Lets a weighted average hide a planned group whose interval lies wholly on the side of harm",
+        "Turns one group's gain into a rollout rule, while the harm to another group goes unreported",
+        "Treats planned subgroups like a fishing trip; planned groups are reported as findings",
+        ""
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 28
+    },
+    {
+      "id": "q-d3-x-neighbour-templates",
+      "type": "single",
+      "prompt": "Offices not yet on the drafting assistant copy its letter templates from neighbouring offices in their region. A spillover test on untreated office-weeks finds them 2.0 minutes faster per decision when all their neighbours have the drafting assistant. In the control office-weeks, 40% of neighbours had the drafting assistant on average. The staggered estimate with those controls is -5.0 minutes. What is the best estimate of the drafting assistant's effect?",
+      "options": [
+        "About -7.0 minutes, adding back the full 2.0 minutes of a fully treated neighbourhood",
+        "About -5.8 minutes, adding back the 0.8 minutes the controls gained from neighbours",
+        "About -5.0 minutes, since comparing changes removes anything the controls share",
+        "About -4.2 minutes, taking the 0.8 minutes of spillover off the estimate"
+      ],
+      "key": {
+        "indices": [
+          1
+        ]
+      },
+      "lo": [
+        "LO3"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 90,
+      "displayMode": "full",
+      "explanation": "Spillover made the controls faster by 0.4 × 2.0 = 0.8 minutes, so treated minus control is too small. Adding it back: -5.0 - 0.8 = -5.8 minutes. Spillover to untreated neighbours biases the estimate toward zero.",
+      "misconceptions": [
+        "Applies the full spillover, although only 40% of the controls' neighbours had the drafting assistant",
+        "",
+        "Thinks the estimator removes spillover, but the controls were changed by the treatment",
+        "Gets the direction wrong: faster controls make the treated-minus-control gap too small"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 35
+    },
+    {
+      "id": "q-d4-x-break-even-use",
+      "type": "single",
+      "prompt": "Value case for the drafting assistant next year.\nDecisions a year: 150,000.\nSaving per decision drafted by the assistant: 6 minutes; officer minute: SAR 2.5.\nShare of saved time put to other work: 80%.\nExtra returns: 1 per 100 drafted decisions, at SAR 200 each.\nLicence, integration and blind review: SAR 1.2 million a year.\nDecisions drafted by the assistant today: 72%.\nAt what share of decisions drafted by the assistant does a year break even?",
+      "options": [
+        "53%, below today's 72%, so a year already pays back at the current level of use",
+        "62%, below today's 72%, so a year already pays back at the current level of use",
+        "67%, below today's 72%, so a year already pays back at the current level of use",
+        "80%, above today's 72%, so a year pays back only if the level of use rises"
+      ],
+      "key": {
+        "indices": [
+          3
+        ]
+      },
+      "lo": [
         "LO4"
       ],
       "weight": 1,
       "scored": true,
-      "timer": 30,
+      "timer": 90,
       "displayMode": "full",
-      "explanation": "The counterfactual line separates the programme's part from the drift every office shared.",
+      "explanation": "Per drafted decision: 6 × 2.5 × 0.8 = SAR 12.0 of time, less 200 / 100 = SAR 2.0 of returns, so SAR 10.0 net. A year needs 1,200,000 / 10 = 120,000 drafted decisions, and 120,000 / 150,000 = 80%. Today's 72% falls short, so a use target is the lever.",
       "misconceptions": [
-        "Adds activity, which says nothing about what caused the fall",
-        "",
-        "Adds the target, which does not show how much of the fall is the programme's",
-        "Changes emphasis without adding evidence"
+        "Values every saved minute as money and also leaves out the cost of the extra returns",
+        "Counts the returns but values every saved minute, though only 80% goes to other work",
+        "Applies the 80% but forgets the SAR 2 of extra returns on each drafted decision",
+        ""
       ],
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797268744000,
-      "updatedAt": 1797268744000
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 9
+    },
+    {
+      "id": "q-d4-x-payback-odds",
+      "type": "single",
+      "prompt": "A licensing department values a checking tool for next year. It handles 100,000 files a year, and an officer minute costs SAR 2.5. Of the time saved, 80% goes to other work. The tool costs SAR 0.9 million a year. The estimated saving is 6.0 minutes per file, with a standard error of 1.5 minutes and a roughly normal shape. What is the probability that next year breaks even?",
+      "options": [
+        "About 16%, since the break-even saving of 4.5 minutes is one standard error below 6.0",
+        "About 84%, since the break-even saving of 4.5 minutes is one standard error below 6.0",
+        "About 95%, since the break-even saving of 3.6 minutes is 1.6 standard errors below 6.0",
+        "About 100%, since a saving of 6.0 minutes already earns SAR 0.3 million above the cost"
+      ],
+      "key": {
+        "indices": [
+          1
+        ]
+      },
+      "lo": [
+        "LO4"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 90,
+      "displayMode": "full",
+      "explanation": "Each minute of saving is worth 100,000 × 2.5 × 0.8 = SAR 200,000 a year. Break-even needs 900,000 / 200,000 = 4.5 minutes. That is (4.5 - 6.0) / 1.5 = -1.0 standard error from the estimate, and a normal value lies above -1 standard error about 84% of the time.",
+      "misconceptions": [
+        "Reads the wrong tail: the year breaks even when the saving is above 4.5 minutes",
+        "",
+        "Values every saved minute, though only 80% of the time goes to other work",
+        "Uses the point estimate as if it were certain and ignores its standard error"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 8
+    },
+    {
+      "id": "q-d4-x-headline-gap",
+      "type": "single",
+      "prompt": "Draft headline panel for the executive committee, all 24 offices.\nMinutes per decision, weeks 1 to 4: 64.0.\nMinutes per decision, weeks 49 to 52: 51.0.\nEstimated minutes without the drafting assistant, weeks 49 to 52: 56.5 (95% interval 55.0 to 58.0).\nCharter target: 40% less officer time per decision.\nDrafts generated this year: 48,000.\nWhich headline should the screen show?",
+      "options": [
+        "Officer time fell 20%, from 64.0 to 51.0 minutes, halfway to the 40% target",
+        "The drafting assistant saved 7.5 minutes a decision, most of the 13-minute fall over the year",
+        "The drafting assistant saved 5.5 minutes a decision (4.0 to 7.0), about 10%, against a 40% target",
+        "The drafting assistant produced 48,000 drafts this year, while decisions got 13 minutes faster overall"
+      ],
+      "key": {
+        "indices": [
+          2
+        ]
+      },
+      "lo": [
+        "LO6"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 90,
+      "displayMode": "full",
+      "explanation": "Without the drafting assistant, offices would have reached 56.5 minutes. The drafting assistant's part is 56.5 - 51.0 = 5.5 minutes, with an interval of 55.0 - 51.0 = 4.0 to 58.0 - 51.0 = 7.0. As a share: 5.5 / 56.5 ≈ 10%, a quarter of the 40% target. The other 64.0 - 56.5 = 7.5 minutes is drift shared by all offices.",
+      "misconceptions": [
+        "Credits the whole fall to the drafting assistant, including the drift every office shared as the case system matured",
+        "Swaps the parts: the 7.5-minute fall down to the line without the drafting assistant is drift, not effect",
+        "",
+        "Puts an activity count in the headline beside a change that is not the drafting assistant's alone"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 17
+    },
+    {
+      "id": "q-d4-x-report-flaws",
+      "type": "multi",
+      "prompt": "A vendor sends a city's building-inspection department an impact report on its inspection-scheduling tool. The department's director must decide next month whether to buy the tool for all 24 district offices. The pilot ran for nine months in the six offices that asked for the tool. Inspections per inspector rose from 40 to 52 a month in those offices. Over the same months, the other 18 offices rose from 41 to 44, and the report credits the tool with the difference of 9. The report's second claim reads: 92% of inspectors say the tool saves them an hour a day. Which two flaws should the review record? (Choose TWO.)",
+      "options": [
+        "Before and after with no comparison: changes shared by all offices are counted as effect",
+        "Self-selected pilot: offices that asked for the tool may differ from those that did not",
+        "Novelty window: only the first weeks after go-live were measured, which are the best weeks",
+        "Self-report as measurement: the hour a day comes from a survey, not from the logs"
+      ],
+      "key": {
+        "indices": [
+          1,
+          3
+        ]
+      },
+      "lo": [
+        "LO5"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 90,
+      "displayMode": "full",
+      "explanation": "The report does use a comparison: (52 - 40) - (44 - 41) = 12 - 3 = 9 inspections, so the before-and-after flaw does not apply, and nine months is well past the novelty window. But the six offices chose the tool, so their keenness may explain part of the 9. The hour a day is a self-report, and self-reports run well above logged savings.",
+      "misconceptions": [
+        "Misses that the report subtracts the other offices' change over the same months",
+        "",
+        "Misses that the pilot ran for nine months, well past the first weeks after go-live",
+        ""
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 22
+    },
+    {
+      "id": "q-d4-x-closing-sentence",
+      "type": "single",
+      "prompt": "You brief the executive committee on the drafting assistant in three minutes. The deputy chief executive wants one recommendation that can be repeated to the board. The value simulation gives a 58% chance that a year pays back as it is. Once the templates for individual applicants are fixed, the chance rises to 86%, and the fix takes 8 weeks. The drafting assistant now saves about 6 minutes per decision in its 21 offices. Today the committee decides whether to keep it in those offices. The course's scale is: almost certain 95%+, very likely 80%+, likely 60%+, about as likely as not 40%+, unlikely 20%+. Which closing sentence should the brief use?",
+      "options": [
+        "Continue in the 21 offices: payback is about as likely as not (58%), very likely (86%) after the 8-week fix",
+        "Continue in the 21 offices: payback is likely at 58% today, and is almost certain at 86% after the 8-week fix",
+        "Scale to all 24 offices now, since a typical simulated year of the drafting assistant ends with net value above zero",
+        "Stop, continue or scale: each of the three paths has risks, and the committee should weigh them today"
+      ],
+      "key": {
+        "indices": [
+          0
+        ]
+      },
+      "lo": [
+        "LO6"
+      ],
+      "weight": 1,
+      "scored": true,
+      "timer": 90,
+      "displayMode": "full",
+      "explanation": "On the fixed scale, 58% falls in 'about as likely as not' (40% to 60%) and 86% in 'very likely' (80% to 95%). The sentence gives one recommendation, the condition with its date, and both chances in words with the numbers beside them.",
+      "misconceptions": [
+        "",
+        "Uses words that overstate: 58% is about as likely as not, and 86% is very likely",
+        "Gives a typical value as a promise and recommends more than the evidence supports",
+        "Hands the decision back as options instead of one recommendation with a condition"
+      ],
+      "liveContext": false,
+      "basis": "best",
+      "confidence": true,
+      "createdAt": 1797329974000,
+      "updatedAt": 1797329974000,
+      "slide": 31
     }
   ]
 }

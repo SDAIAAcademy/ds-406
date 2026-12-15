@@ -1,5 +1,5 @@
 {
- "purpose": "to evaluate whether Manhal shortens the time to a permit decision; not to assess or rank individual officers",
+ "purpose": "to evaluate whether the data-sharing platform shortens the time to a permit decision; not to assess or rank individual officers",
  "minimisation": [
   "office, week, applicant group and timestamps only; no applicant names, ID numbers or addresses",
   "officer identifiers replaced by a key held by the data office; the evaluation team never sees names",

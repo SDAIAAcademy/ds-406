@@ -2,9 +2,9 @@
   "v": 1,
   "engine": "1.0.4",
   "build": {
-    "at": "2026-12-14T17:19:04Z",
-    "version": "2027.1.0",
-    "commit": "c8947cc"
+    "at": "2026-12-15T10:19:34Z",
+    "version": "2027.2.1",
+    "commit": "435cfbe"
   },
   "lang": "en",
   "dir": "ltr",
@@ -15,10 +15,10 @@
   "course": {
     "id": "ds-406",
     "code": "DS-406",
-    "version": "2027.1.0",
+    "version": "2027.2.1",
     "title": "Measuring the Impact of Data and AI Programmes",
     "tagline": "Show whether a data or AI programme worked, how sure you are, and what to do next",
-    "description": "Participants evaluate three programmes of the fictional Al-Rawdah Municipal Services Authority: a drafting assistant rolled out in phases to 24 permit offices, a citizen service chatbot and a data-sharing platform. They turn claims into outcome measures, design a trial for a rollout still to come, estimate the effect of one that has happened while correcting for the keenest offices adopting first, carry the uncertainty into a value case, and brief a panel playing the executive committee on whether to stop, continue or scale. DS-302 and DS-303 teach the methods; this course applies them to programmes.",
+    "description": "Participants evaluate three programmes of a fictional municipal services authority (the case organisation): a drafting assistant rolled out in phases to 24 permit offices, a citizen service chatbot and a data-sharing platform. They turn claims into outcome measures, design a trial for a rollout still to come, estimate the effect of one that has happened while correcting for the keenest offices adopting first, carry the uncertainty into a value case, and brief a panel playing the executive committee on whether to stop, continue or scale. DS-302 and DS-303 teach the methods; this course applies them to programmes.",
     "track": "data-science",
     "track_name": "Data Science Track",
     "level": 400,
@@ -87,8 +87,8 @@
       }
     ],
     "case_study": {
-      "name": "Al-Rawdah Municipal Services Authority",
-      "summary": "Al-Rawdah Municipal Services Authority is a fictional municipal authority with 24 permit offices and three programmes: Sayigh, a drafting assistant rolled out in phases with five volunteer offices first; Mujib, a citizen service chatbot tested with a randomised text-message encouragement; and Manhal, a data-sharing platform still to be rolled out. Participants work as its head of programme evaluation on a synthetic 52-week panel of 24 offices and three applicant groups, generated with a fixed seed, with planted selection into adoption, a fading effect, spillover to neighbouring offices and harm to one applicant group, so every estimate can be checked against the truth."
+      "name": "A municipal services authority",
+      "summary": "The case organisation is a fictional municipal services authority (هيئة للخدمات البلدية) with 24 permit offices and three programmes: a permit-decision drafting assistant rolled out in phases with five volunteer offices first; a citizen service chatbot tested with a randomised text-message encouragement; and a data-sharing platform still to be rolled out. Participants work as its head of programme evaluation on a synthetic 52-week panel of 24 offices and three applicant groups, generated with a fixed seed, with planted selection into adoption, a fading effect, spillover to neighbouring offices and harm to one applicant group, so every estimate can be checked against the truth."
     },
     "days": [
       {
@@ -142,7 +142,7 @@
                   "minutes": 5
                 }
               ],
-              "stretch": "A logic model for Mujib from its charter paragraph"
+              "stretch": "A logic model for the citizen service chatbot from its charter paragraph"
             }
           },
           {
@@ -290,12 +290,12 @@
           {
             "n": 1,
             "label": "Session 1",
-            "title": "Units, clusters and design effects",
-            "summary": "Which unit to randomise, and what clustering costs in sample size",
+            "title": "Choosing a design the rollout can run",
+            "summary": "Which unit to randomise, which designs the one-year rollout rule allows, and what a waitlist can detect",
             "outcomes": [
               "Choose a randomisation unit that contains spillover and matches the rollout",
-              "Estimate the intraclass correlation from data before the rollout",
-              "Turn a design effect into an effective sample size"
+              "Match the rollout's rules to the designs they allow",
+              "Compute what a waitlist design can detect, given the design effect"
             ],
             "lo": [
               "LO2"
@@ -303,8 +303,8 @@
             "minutes": 50,
             "lab": {
               "id": "2.1",
-              "title": "The unit and the design effect for Manhal",
-              "summary": "Choose the randomisation unit for Manhal and estimate the design effect from the intraclass correlation of eight weeks of applications.",
+              "title": "A design the data-sharing platform rollout can run",
+              "summary": "Choose the randomisation unit for the data-sharing platform, apply the design effect to eight weeks of applications, and compare what a year-long parallel trial and a half-year waitlist can detect.",
               "minutes": 25,
               "href": "../labs/D2_1_design_effect.ipynb",
               "steps": [
@@ -313,16 +313,16 @@
                   "minutes": 5
                 },
                 {
-                  "text": "The intraclass correlation from eight weeks",
+                  "text": "The intraclass correlation from eight weeks, with the estimator given",
+                  "minutes": 5
+                },
+                {
+                  "text": "Recall: the design effect and what 12 offices against 12 detect",
+                  "minutes": 7
+                },
+                {
+                  "text": "Which designs the rollout rule allows, and what a waitlist detects",
                   "minutes": 8
-                },
-                {
-                  "text": "Design effect and effective sample size",
-                  "minutes": 6
-                },
-                {
-                  "text": "What 24 offices can detect",
-                  "minutes": 6
                 }
               ],
               "stretch": "The intraclass correlation from a mixed model"
@@ -345,7 +345,7 @@
             "lab": {
               "id": "2.2",
               "title": "Power of a six-step stepped wedge",
-              "summary": "Simulate the power of a six-step stepped-wedge plan across 24 offices for Manhal, and compare it with a parallel trial of 12 offices against 12.",
+              "summary": "Simulate the power of a six-step stepped-wedge plan across 24 offices for the data-sharing platform, and compare it with a parallel trial of 12 offices against 12.",
               "minutes": 25,
               "href": "../labs/D2_2_stepped_wedge.ipynb",
               "steps": [
@@ -385,7 +385,7 @@
             "minutes": 50,
             "lab": {
               "id": "2.3",
-              "title": "Mujib's effect among compliers",
+              "title": "The chatbot's effect among compliers",
               "summary": "Estimate the chatbot's effect among compliers from a randomised encouragement of 20,000 applicants, and compare it with users against non-users.",
               "minutes": 25,
               "href": "../labs/D2_3_encouragement.ipynb",
@@ -430,7 +430,7 @@
             "minutes": 50,
             "lab": {
               "id": "2.4",
-              "title": "The measurement plan for Manhal",
+              "title": "The measurement plan for the data-sharing platform",
               "summary": "Write the primary outcome, analysis, stopping rule, the result that would change the decision and the notice to measured staff, then fingerprint the plan.",
               "minutes": 25,
               "href": "../labs/D2_4_measurement_plan.ipynb",
@@ -456,7 +456,7 @@
                   "minutes": 3
                 }
               ],
-              "stretch": "A plan for Mujib's next encouragement wave"
+              "stretch": "A plan for the chatbot's next encouragement wave"
             }
           }
         ]
@@ -491,7 +491,7 @@
             "lab": {
               "id": "3.1",
               "title": "How the naive comparison overstates",
-              "summary": "Show how comparing adopters with non-adopters, and pilot offices before and after, overstates Sayigh's effect against the known truth.",
+              "summary": "Show how comparing adopters with non-adopters, and pilot offices before and after, overstates the drafting assistant's effect against the known truth.",
               "minutes": 25,
               "href": "../labs/D3_1_selection.ipynb",
               "steps": [
@@ -518,12 +518,12 @@
           {
             "n": 2,
             "label": "Session 2",
-            "title": "The phased rollout as evidence",
-            "summary": "Group-time effects with not-yet-treated offices as controls, and the event study",
+            "title": "Reading a phased rollout for the committee",
+            "summary": "DS-303's staggered estimator applied to a rollout: controls, base window, horizon and weights, and the result in three sentences",
             "outcomes": [
-              "Estimate group-time effects with not-yet-treated offices as controls",
-              "Read an event study for anticipation and pre-trends",
-              "Contrast the result with two-way fixed effects"
+              "Choose the controls, base window, horizon and weights for a phased rollout with a training week",
+              "Read an event study of a rollout for anticipation, peak and fade",
+              "Report the staggered estimate with its interval and limits, and the fixed-effects number only as contrast"
             ],
             "lo": [
               "LO3"
@@ -531,8 +531,8 @@
             "minutes": 50,
             "lab": {
               "id": "3.2",
-              "title": "Staggered estimate and event study",
-              "summary": "Estimate the effect with a staggered-adoption estimator, using offices not yet treated as controls, plot the event study and contrast it with two-way fixed effects.",
+              "title": "The drafting assistant's phased rollout, read for the committee",
+              "summary": "Apply DS-303's staggered estimator to the drafting assistant's four waves: audit one wave by hand, aggregate by wave size with a bootstrap interval, read the event study, and write the result in three sentences.",
               "minutes": 25,
               "href": "../labs/D3_2_staggered_rollout.ipynb",
               "steps": [
@@ -541,19 +541,19 @@
                   "minutes": 4
                 },
                 {
-                  "text": "One cohort by hand",
+                  "text": "One wave by hand, to audit the helper",
                   "minutes": 6
                 },
                 {
-                  "text": "All cohorts, aggregated, with a bootstrap interval",
+                  "text": "All waves, weighted by size, with a bootstrap interval",
                   "minutes": 6
                 },
                 {
-                  "text": "The event-study plot",
+                  "text": "The event study: anticipation, peak and fade",
                   "minutes": 6
                 },
                 {
-                  "text": "Two-way fixed effects for contrast",
+                  "text": "Fixed effects for contrast, and the result in three sentences",
                   "minutes": 3
                 }
               ],

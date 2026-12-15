@@ -1,7 +1,7 @@
 ---
 course: "Measuring the Impact of Data and AI Programmes"
 code: "DS-406"
-version: "2027.1.0"
+version: "2027.2.1"
 deck: "day2"
 day: 2
 language: "en"
@@ -25,7 +25,7 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 
 *Today*
 
-- **Session 1 · Units, clusters and design effects**: Which unit to randomise, and what clustering costs in sample size
+- **Session 1 · Choosing a design the rollout can run**: Which unit to randomise, which designs the one-year rollout rule allows, and what a waitlist can detect
 - **Session 2 · Stepped-wedge rollouts**: When every office gets the tool within a year, randomise the order
 - **Session 3 · When use cannot be forced**: Randomise the invitation, not the use, and estimate the effect among compliers
 - **Session 4 · The measurement plan**: Fix the outcome, the analysis and the decision rule before any data arrive
@@ -34,24 +34,24 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 
 *Review of Day 1*
 
-**Question:** Manhal's owner proposes one success measure: days to decision. You want a second measure beside it, as you did for Sayigh. Which one?
+**Question:** The data-sharing platform's owner proposes one success measure: days to decision. You want a second measure beside it, as you did for the permit-decision drafting assistant. Which one?
 
-- A. Records pulled through Manhal each week
-- B. Officers' rating of Manhal in a survey
+- A. Records pulled through the data-sharing platform each week
+- B. Officers' rating of the data-sharing platform in a survey
 - C. Returns for correction within 30 days, by applicant group
 - D. Officer handling minutes per decision
 
-### Session 1: Units, clusters and design effects
+### Session 1: Choosing a design the rollout can run
 
-#### [day2#s1] Units, clusters and design effects
+#### [day2#s1] Choosing a design the rollout can run
 
 *Session 1*
 
 - Choose a randomisation unit that contains spillover and matches the rollout
-- Estimate the intraclass correlation from data before the rollout
-- Turn a design effect into an effective sample size
+- Match the rollout's rules to the designs they allow
+- Compute what a waitlist design can detect, given the design effect
 
-#### [day2#manhal-brief] Manhal is installed office by office, and every office must have it within a year
+#### [day2#platform-brief] The data-sharing platform is installed office by office, and every office must have it within a year
 
 *The programme still to come*
 
@@ -59,7 +59,7 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 - Applicants no longer bring those records themselves.
 - Claim: decisions on these files arrive sooner.
 
-- **The constraint.** No office may wait more than a year. A design that keeps half the offices without Manhal all year is ruled out before it is drawn.
+- **The constraint.** No office may wait more than a year. A design that keeps half the offices without the data-sharing platform all year is ruled out before it is drawn.
 
 #### [day2#three-units] Randomise the unit the tool is installed in, and that contains its spillover
 
@@ -73,34 +73,32 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 
 > **What goes wrong.** A smaller unit gives more units and a contaminated comparison: the estimate shrinks towards zero.
 
-#### [day2#icc-idea] Applications in one office resemble each other: that share of variance is the ICC
+#### [day2#rollout-rules] The one-year rule leaves four designs, and rules out the classic trial
 
-*The intraclass correlation*
+*The rollout decides first*
 
-```python
-# file: Lab 2.1
-msb, msw = ssb / (k - 1), ssw / (N - k)
-m0 = (N - (n**2).sum() / N) / (k - 1)
-icc = (msb - msw) / (msb + (m0 - 1) * msw)
-```
+| Design | Who waits, and how long | Meets the rule? |
+| --- | --- | --- |
+| Parallel trial for a year | 12 offices, 48 weeks | no |
+| Waitlist: half now, half after 24 weeks | 12 offices, 24 weeks | yes: this session |
+| Stepped wedge | offices in turn, until their step | yes: session 2 |
+| Encouragement | nobody: use is invited, not forced | yes: session 3 |
 
-- Between-office variance over total variance.
-- Estimated from data before the rollout, when no office is treated.
-- The one-way analysis-of-variance estimator handles offices of different sizes.
+> **In plain words.** Ask what the rollout allows before you ask what is most powerful.
 
 #### [day2#icc-result] About a tenth of the variance lies between offices
 
 *Lab 2.1, full mode*
 
-- **0.11** ICC of days to decision, eight weeks before Manhal
+- **0.11** ICC of days to decision, eight weeks before the data-sharing platform
 - **0.06 to 0.14** 95% interval, resampling offices
 - **0.12** the generator's truth
 
 #### [day2#design-effect] 23,000 applications in 24 offices are worth about 220 independent ones
 
-*Lab 2.1, step 3*
+*Recall from DS-205 · Lab 2.1, step 3*
 
-- **105** design effect: 1 + (956 - 1) x 0.11
+- **105** design effect: 1 + (956 - 1) x 0.109
 - **219** effective applications out of 22,932
 
 - **Why more files do not help.** With many applications per office, the effective sample is close to the number of offices over the ICC: 24 / 0.11. More offices help; more files per office barely do.
@@ -116,6 +114,20 @@ icc = (msb - msw) / (msb + (m0 - 1) * msw)
 
 Minimum detectable effect at 80% power and a two-sided 5% test, sigma 6.3 days.
 
+#### [day2#waitlist-half-year] Half a year of waiting detects almost what a full year would
+
+*Lab 2.1, step 4*
+
+| Item | Value |
+| --- | --- |
+| Parallel, 48 weeks | 2.38 days |
+| Waitlist, 24 weeks | 2.39 days |
+| Waitlist, 12 weeks | 2.41 days |
+
+Minimum detectable effect, 12 offices against 12, comparing means.
+
+> **Why.** The effective sample is close to offices over the ICC, whatever the period. The waitlist meets the rule at no real cost, but two days is still too coarse.
+
 #### [day2#check-units] How do you make this trial more sensitive?
 
 *Checkpoint*
@@ -127,18 +139,18 @@ Minimum detectable effect at 80% power and a two-sided 5% test, sigma 6.3 days.
 - C. Use a one-sided test at 5%
 - D. Compare each office with its own weeks before the tool
 
-#### [day2#lab-2-1] The unit and the design effect for Manhal
+#### [day2#lab-2-1] A design the data-sharing platform rollout can run
 
 Lab 2.1 · 25 min
 
-Choose the randomisation unit for Manhal and estimate the design effect from the intraclass correlation of eight weeks of applications.
+Choose the randomisation unit for the data-sharing platform, apply the design effect to eight weeks of applications, and compare what a year-long parallel trial and a half-year waitlist can detect.
 
 [D2_1_design_effect.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_1_design_effect.ipynb)
 
 - [ ] Three candidate units, and what leaks between them (5 min)
-- [ ] The intraclass correlation from eight weeks (8 min)
-- [ ] Design effect and effective sample size (6 min)
-- [ ] What 24 offices can detect (6 min)
+- [ ] The intraclass correlation from eight weeks, with the estimator given (5 min)
+- [ ] Recall: the design effect and what 12 offices against 12 detect (7 min)
+- [ ] Which designs the rollout rule allows, and what a waitlist detects (8 min)
 - [ ] ✱ Stretch: The intraclass correlation from a mixed model
 
 ### Session 2: Stepped-wedge rollouts
@@ -155,7 +167,7 @@ Choose the randomisation unit for Manhal and estimate the design effect from the
 
 *Stepped wedge*
 
-- Four baseline weeks: no office has Manhal.
+- Four baseline weeks: no office has the data-sharing platform.
 - Every eight weeks, four more offices switch on.
 - By week 45 all 24 have it; the order is drawn at random.
 
@@ -165,7 +177,7 @@ Choose the randomisation unit for Manhal and estimate the design effect from the
 
 *Lab 2.2, step 1*
 
-| Step | Starts in week | Offices on Manhal | Weeks on Manhal by week 52 |
+| Step | Starts in week | Offices on the data-sharing platform | Weeks on the data-sharing platform by week 52 |
 | --- | --- | --- | --- |
 | Baseline | 1 | 0 | - |
 | 1 | 5 | 4 | 48 |
@@ -213,14 +225,14 @@ se = sqrt(k / (k - 1) * (score ** 2).sum()) / (xd ** 2).sum()
 *The price of the wedge*
 
 - A trend that differs by step (the first offices also got a new manager) looks like the treatment.
-- An effect that grows with time on Manhal is averaged with short exposures.
+- An effect that grows with time on the data-sharing platform is averaged with short exposures.
 - Late steps carry little information; dropping out of the order breaks the randomisation.
 
 #### [day2#check-wedge] What must the analysis of a stepped wedge include?
 
 *Checkpoint*
 
-**Question:** Halfway through Manhal's wedge, an analyst compares all office-weeks with Manhal against all without and finds a large reduction. What is wrong with that comparison?
+**Question:** Halfway through the data-sharing platform's wedge, an analyst compares all office-weeks with the data-sharing platform against all without and finds a large reduction. What is wrong with that comparison?
 
 - A. Treated weeks are later weeks, so anything that changed over time is mixed in
 - B. It uses too few office-weeks to be precise
@@ -231,7 +243,7 @@ se = sqrt(k / (k - 1) * (score ** 2).sum()) / (xd ** 2).sum()
 
 Lab 2.2 · 25 min
 
-Simulate the power of a six-step stepped-wedge plan across 24 offices for Manhal, and compare it with a parallel trial of 12 offices against 12.
+Simulate the power of a six-step stepped-wedge plan across 24 offices for the data-sharing platform, and compare it with a parallel trial of 12 offices against 12.
 
 [D2_2_stepped_wedge.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D2_2_stepped_wedge.ipynb)
 
@@ -251,15 +263,15 @@ Simulate the power of a six-step stepped-wedge plan across 24 offices for Manhal
 - Estimate intention to treat, take-up and the complier effect
 - Say why comparing users with non-users misleads
 
-#### [day2#cannot-force] Applicants cannot be made to use Mujib, so randomise the invitation
+#### [day2#cannot-force] Applicants cannot be made to use the citizen service chatbot, so randomise the invitation
 
 *When use cannot be forced*
 
 1. **Randomised** a text message with a link, to half of 20,000 applicants
-2. **Chosen** using Mujib
+2. **Chosen** using the chatbot
 3. **Outcome** application returned as incomplete
 
-> **Two numbers come out.** The effect of the invitation, and the effect of using Mujib on those the invitation moved.
+> **Two numbers come out.** The effect of the invitation, and the effect of using the chatbot on those the invitation moved.
 
 #### [day2#users-nonusers] Users look 15.5 points better than non-users; most of that is who they are
 
@@ -268,17 +280,19 @@ Simulate the power of a six-step stepped-wedge plan across 24 offices for Manhal
 **-15.5** points, incomplete rate of users minus non-users
 
 - Applicants who open a chatbot before applying also read the requirements.
-- That difference exists without Mujib.
+- That difference exists without the chatbot.
 - The comparison is the one Day 3 calls selection into adoption.
 
-#### [day2#itt-first-stage] The message cut incomplete applications by 1.4 points by moving 22% to use Mujib
+#### [day2#itt-first-stage] The message cut incomplete applications by 1.4 points by moving 22% to use the chatbot
 
-*Lab 2.3, steps 2 and 3*
+*Recall from DS-205 · Lab 2.3, steps 2 and 3*
 
 |  | Not texted | Texted | Difference |
 | --- | --- | --- | --- |
-| Used Mujib | 8.1% | 30.3% | +22.2 points |
+| Used the chatbot | 8.1% | 30.3% | +22.2 points |
 | Returned as incomplete | - | - | -1.39 points (se 0.62) |
+
+DS-205 analysed as assigned and divided by take-up. Here take-up is far from complete, so the next slides ask about whom that ratio speaks.
 
 #### [day2#wald] Divide the effect of the invitation by the take-up it caused
 
@@ -288,7 +302,7 @@ Simulate the power of a six-step stepped-wedge plan across 24 offices for Manhal
 # file: Lab 2.3
 cace = itt / first_stage        # -0.0139 / 0.222
 IV2SLS.from_formula(
-  "incomplete ~ 1 + [used_mujib ~ encouraged]", T
+  "incomplete ~ 1 + [used_chatbot ~ encouraged]", T
 ).fit(cov_type="robust")
 ```
 
@@ -305,20 +319,20 @@ IV2SLS.from_formula(
 | Compliers | 22% |
 | Never-takers | 70% |
 
-> **Do not extrapolate.** Making Mujib the default channel would reach never-takers, about whom this trial says nothing.
+> **Do not extrapolate.** Making the chatbot the default channel would reach never-takers, about whom this trial says nothing.
 
 #### [day2#check-encourage] Which number answers the committee?
 
 *Checkpoint*
 
-**Question:** The deputy chief executive asks: "If we text every applicant the Mujib link from next month, how much will incomplete applications fall?" Which estimate answers him?
+**Question:** The deputy chief executive asks: "If we text every applicant the chatbot link from next month, how much will incomplete applications fall?" Which estimate answers him?
 
 - A. The complier effect, -6.3 points
 - B. The intention-to-treat effect, -1.4 points
 - C. Users against non-users, -15.5 points
 - D. The first stage, +22 points of take-up
 
-#### [day2#lab-2-3] Mujib's effect among compliers
+#### [day2#lab-2-3] The chatbot's effect among compliers
 
 Lab 2.3 · 25 min
 
@@ -351,11 +365,13 @@ Estimate the chatbot's effect among compliers from a randomised encouragement of
 - **The analysis.** Otherwise the model is chosen for its answer.
 - **The decision rule.** Otherwise the result is argued into a decision.
 
+Recall from DS-205: this is a pre-registration, written for a programme and its committee.
+
 #### [day2#plan-design] The primary outcome is defined so two analysts compute the same number
 
 *Lab 2.4, step 1*
 
-| Part | Manhal |
+| Part | Data-sharing platform |
 | --- | --- |
 | Primary outcome | days from complete application to signed decision, averaged per office-week; withdrawals counted separately |
 | Secondary | handling minutes; returns by group; share of applicants asked for a record |
@@ -379,7 +395,7 @@ Estimate the chatbot's effect among compliers from a randomised encouragement of
 
 *Lab 2.4, step 3: responsible use*
 
-- **Purpose:** evaluate Manhal; never to rank or assess officers.
+- **Purpose:** evaluate the data-sharing platform; never to rank or assess officers.
 - **Minimisation:** office, week, group, timestamps; officer codes, no names; no free text.
 - **Retention:** the extract is deleted 12 months after the decision.
 - **Reporting:** aggregates only; no cell under 10 decisions.
@@ -390,9 +406,9 @@ Estimate the chatbot's effect among compliers from a randomised encouragement of
 
 *Lab 2.4, step 4*
 
-- "From the week Manhal starts in your office, the evaluation unit will measure how long permit files that need land registry or civil defence records take. The purpose is to learn whether Manhal helps. It will not be used to assess, rank or discipline anyone. Results are reported for offices, never for individuals, and the data are deleted 12 months after the committee decides."
+- "From the week the data-sharing platform starts in your office, the evaluation unit will measure how long permit files that need land registry or civil defence records take. The purpose is to learn whether the data-sharing platform helps. It will not be used to assess, rank or discipline anyone. Results are reported for offices, never for individuals, and the data are deleted 12 months after the committee decides."
 
-From the solution's notice, 102 words in full, with the contact for questions.
+From the solution's notice, 106 words in full, with the contact for questions.
 
 #### [day2#plan-fingerprint] Fingerprint the plan, and record the fingerprint where nobody can edit it
 
@@ -402,8 +418,8 @@ From the solution's notice, 102 words in full, with the contact for questions.
 # file: Lab 2.4
 text = json.dumps(PLAN, sort_keys=True, ensure_ascii=False)
 U.fingerprint(text)     # SHA-256
-# d2e4f29c171cc92724de0e65c7a7d117d0be5c3348dd28707e51cc3a551534ac
-# one changed word: fe8708975675af330f3486c870e2a529f3b42bcad3bc8deed6907d38a96f4701
+# 3fd0deaffffda276dbfc0cc06f4ef488265fd2d116370e6c5ce9acc91c384f5a
+# one changed word: e169db1ea43b1e4f6ec4d255ad13151ee84060f6f9cbc6765cebc65e92eb9f54
 ```
 
 > **The capstone rule.** Your plan is fingerprinted and dated before the starter releases your data.
@@ -412,14 +428,14 @@ U.fingerprint(text)     # SHA-256
 
 *Checkpoint*
 
-**Question:** Six months into Manhal, days to decision show nothing, but officer minutes fell. The owner wants to report minutes as the main result. What protects you?
+**Question:** Six months into the data-sharing platform, days to decision show nothing, but officer minutes fell. The owner wants to report minutes as the main result. What protects you?
 
 - A. The fingerprint, which shows the plan is genuine
 - B. Reporting whichever outcome moved, with an honest note
 - C. The plan's single primary outcome, fixed before the rollout
 - D. A correction for multiple outcomes
 
-#### [day2#lab-2-4] The measurement plan for Manhal
+#### [day2#lab-2-4] The measurement plan for the data-sharing platform
 
 Lab 2.4 · 25 min
 
@@ -432,7 +448,7 @@ Write the primary outcome, analysis, stopping rule, the result that would change
 - [ ] Data terms: purpose, minimisation, retention (6 min)
 - [ ] The notice to staff (4 min)
 - [ ] Fingerprint the plan (3 min)
-- [ ] ✱ Stretch: A plan for Mujib's next encouragement wave
+- [ ] ✱ Stretch: A plan for the chatbot's next encouragement wave
 
 #### [day2#wrap-up] Design before the rollout
 
@@ -442,10 +458,10 @@ Write the primary outcome, analysis, stopping rule, the result that would change
 - **Wedge or encouragement.** Randomise the order when all must get it; the invitation when use cannot be forced.
 - **Fixed in advance.** Outcome, analysis, decision rule, data terms and notice, fingerprinted.
 
-#### [day2#next] After the rollout: Sayigh happened without a plan
+#### [day2#next] After the rollout: the drafting assistant happened without a plan
 
 *Tomorrow*
 
-- Refresh the staggered difference-in-differences estimator and the event study (DS-303, Day 3).
+- Refresh the staggered difference-in-differences estimator and the event study (DS-303, staggered adoption).
 - Look at `labs/data/offices.csv`: who volunteered, and when each office adopted.
 - Guess: did the keenest offices gain more or less than the others?
