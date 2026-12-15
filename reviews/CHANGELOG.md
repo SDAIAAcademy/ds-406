@@ -1,5 +1,20 @@
 # Changes
 
+## 2027.2.1 (2026-12-15)
+
+Source: an independent review of the 2027.2.0 alignment.
+
+- Questions: the 26 earlier questions return to the practice pool. Fifteen are retired because they repeat a deck checkpoint or a new exam-style question, or ask for simple recall: `q-d1-output-outcome`, `q-d1-speed-quality`, `q-d1-survey-vs-logs`, `q-d2-wedge-when`, `q-d2-wedge-time`, `q-d2-complier`, `q-d2-decision-rule`, `q-d3-controls`, `q-d3-subgroup`, `q-d3-spillover`, `q-d4-distribution`, `q-d4-effect-input`, `q-d4-before-after-claim`, `q-d4-words`, `q-d4-counterfactual-line`. Eleven are rewritten as scenario questions with figures, four parallel options and an explanation of each wrong option, with the same outcome, session and key meaning, and now a slide: `q-d1-estimand-horizon`, `q-d1-kappa-chance`, `q-d1-unblinded`, `q-d2-design-effect`, `q-d3-selection`, `q-d3-training-week` (was true or false), `q-d3-novelty`, `q-d4-sunk-cost`, `q-d4-partly`, `q-d4-memo-order`, `q-d4-one-rec`. The practice pool now has 31 questions.
+- Fixed: `design-effect` showed 1 + 955 x 0.11 = 105; with the rounded ICC that is 106, so the slide shows the unrounded 0.109. Lab 2.1 gave the effective sample as 24 / 0.12 = 200; it is 24 / 0.11, about 220, as on the slide.
+- Fixed: `kappa-result` rounded 29 of 40 letters to 72% and rater A's 52.5% to 53%; the exact shares now recompute to the kappa shown.
+- Fixed: `rollout-choices` said nothing is left to compare after the last wave; three offices stay untreated all year, so late weeks rest on those three.
+- Fixed: `four-numbers` and the screen of Lab 4.2 set the share of decisions drafted (77%) against the charter's 90%, which counts officers using the tool weekly; they now show the 87% at which a year pays back four times in five (Lab 4.1). The figure `assets/drafting_programme_view.png` is redrawn from the lab.
+- Fixed: `rework-cost` put the year's rework share (10%) under week 1's cost, where it is 9%; the label now says it is the year's share.
+- Fixed: `check-blind` asked what "she" should do with no one named before; it now asks the reader.
+- Notes: `att-result` says why a plain resample of offices works here and when to resample within adoption waves instead; `wald` names how exclusion could fail and links the ratio to DS-303's fuzzy discontinuity; `novelty` says which effect a value case uses for offices already live and for offices that start next year.
+- References to DS-303 name topics, not days.
+- Wording: "drafted with the drafting assistant" now reads "drafted by the assistant" in slides, labs, questions and the lab references (text only; no number changed).
+
 ## 2027.2.0 (2026-12-15)
 
 Source: the alignment of the Data Science learning path (one owner per concept, exam-style practice, a common pace).
