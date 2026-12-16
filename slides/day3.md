@@ -51,6 +51,8 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 - Show the bias of adopter against non-adopter and before-after comparisons
 - Name what an estimator must hold fixed
 
+Course map: Day 3 of 4, session 1 of 4
+
 #### [day3#rollout-waves] The drafting assistant reached the offices in four waves, the keenest first
 
 *What happened*
@@ -147,6 +149,8 @@ Show how comparing adopters with non-adopters, and pilot offices before and afte
 - Choose the controls, base window, horizon and weights for a phased rollout with a training week
 - Read an event study of a rollout for anticipation, peak and fade
 - Report the staggered estimate with its interval and limits, and the fixed-effects number only as contrast
+
+Course map: Day 3 of 4, session 2 of 4
 
 #### [day3#group-time] Compare each wave with the offices not yet treated, week by week
 
@@ -268,6 +272,8 @@ Apply DS-303's staggered estimator to the drafting assistant's four waves: audit
 - Find harm to one group hidden by the average
 - Report subgroup results without fishing
 
+Course map: Day 3 of 4, session 3 of 4
+
 #### [day3#published-heterogeneity] An assistant for 5,179 support agents raised output 14% on average, 34% for novices
 
 *A published staggered rollout*
@@ -359,6 +365,8 @@ Estimate effects by office size, region and citizen group (individual, business 
 - Test whether an effect fades after the first weeks
 - Test for spillover to untreated neighbouring offices
 - Build a sensitivity table for the main estimate
+
+Course map: Day 3 of 4, session 4 of 4
 
 #### [day3#novelty] The effect shrinks by about 1.8 minutes after eight weeks
 

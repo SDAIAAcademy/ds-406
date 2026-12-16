@@ -211,4 +211,4 @@ An impact evaluation and value case for one of three synthetic programmes, or an
 
 SDAIA Academy · Data Science Track · Measuring the Impact of Data and AI Programmes
 
-Course version 2027.2.2 · engine 1.0.6 · built 2026-12-15 · commit caa47bf
+Course version 2027.2.2 · engine 1.1.1 · built 2026-12-15 · commit caa47bf

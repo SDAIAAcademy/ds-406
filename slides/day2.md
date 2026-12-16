@@ -51,6 +51,8 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 - Match the rollout's rules to the designs they allow
 - Compute what a waitlist design can detect, given the design effect
 
+Course map: Day 2 of 4, session 1 of 4
+
 #### [day2#platform-brief] The data-sharing platform is installed office by office, and every office must have it within a year
 
 *The programme still to come*
@@ -163,6 +165,8 @@ Choose the randomisation unit for the data-sharing platform, apply the design ef
 - Simulate the power of a stepped-wedge plan with office and week effects
 - Compare it with a parallel cluster trial over the same weeks
 
+Course map: Day 2 of 4, session 2 of 4
+
 #### [day2#wedge-idea] Randomise the order, not whether: every office crosses over
 
 *Stepped wedge*
@@ -263,6 +267,8 @@ Simulate the power of a six-step stepped-wedge plan across 24 offices for the da
 - Estimate intention to treat, take-up and the complier effect
 - Say why comparing users with non-users misleads
 
+Course map: Day 2 of 4, session 3 of 4
+
 #### [day2#cannot-force] Applicants cannot be made to use the citizen service chatbot, so randomise the invitation
 
 *When use cannot be forced*
@@ -356,6 +362,8 @@ Estimate the chatbot's effect among compliers from a randomised encouragement of
 - Fix the primary outcome, analysis and stopping rule before data
 - State the result that would change the decision
 - Write data terms and the notice to measured staff
+
+Course map: Day 2 of 4, session 4 of 4
 
 #### [day2#why-fix-plan] Decide what counts as success before anyone sees a result
 

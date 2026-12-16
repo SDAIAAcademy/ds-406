@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "engine": "1.0.6",
+  "engine": "1.1.1",
   "build": {
     "at": "2026-12-15T15:00:49Z",
     "version": "2027.2.2",
@@ -42,7 +42,7 @@
       "n": 4,
       "session": 1,
       "title": "Claims, logic models and estimands",
-      "text": "Session 1 Claims, logic models and estimands Separate inputs, activities, outputs, outcomes and impact in a logic model Write an estimand per claim: population, unit, outcome, contrast and horizon Spot claims that no data could test 01",
+      "text": "Session 1 Claims, logic models and estimands Separate inputs, activities, outputs, outcomes and impact in a logic model Write an estimand per claim: population, unit, outcome, contrast and horizon Spot claims that no data could test 01 Day 1 What would show it worked You are here Day 2 Design before the rollout Day 3 After the rollout Day 4 From estimate to decision Capstone",
       "href": "../slides/day1.html#s1"
     },
     {
@@ -123,7 +123,7 @@
       "n": 13,
       "session": 2,
       "title": "Outcomes that matter",
-      "text": "Session 2 Outcomes that matter Classify a measure as activity, speed, quality or value Compute rework and its cost from case data Write a measure table with source and owner 02",
+      "text": "Session 2 Outcomes that matter Classify a measure as activity, speed, quality or value Compute rework and its cost from case data Write a measure table with source and owner 02 Day 1 What would show it worked You are here Day 2 Design before the rollout Day 3 After the rollout Day 4 From estimate to decision Capstone",
       "href": "../slides/day1.html#s2"
     },
     {
@@ -213,7 +213,7 @@
       "n": 23,
       "session": 3,
       "title": "Measuring quality by blind review",
-      "text": "Session 3 Measuring quality by blind review Design a blind-rating plan: sample, rubric, raters, blinding Compute percent agreement and Cohen's kappa Show what an unblinded rating adds 03",
+      "text": "Session 3 Measuring quality by blind review Design a blind-rating plan: sample, rubric, raters, blinding Compute percent agreement and Cohen's kappa Show what an unblinded rating adds 03 Day 1 What would show it worked You are here Day 2 Design before the rollout Day 3 After the rollout Day 4 From estimate to decision Capstone",
       "href": "../slides/day1.html#s3"
     },
     {
@@ -294,7 +294,7 @@
       "n": 32,
       "session": 4,
       "title": "Perceived versus measured gains",
-      "text": "Session 4 Perceived versus measured gains Explain why self-reported savings exceed measured ones Compute each office's measured change against offices not yet using the tool Report both and say which one decides 04",
+      "text": "Session 4 Perceived versus measured gains Explain why self-reported savings exceed measured ones Compute each office's measured change against offices not yet using the tool Report both and say which one decides 04 Day 1 What would show it worked You are here Day 2 Design before the rollout Day 3 After the rollout Day 4 From estimate to decision Capstone",
       "href": "../slides/day1.html#s4"
     },
     {
@@ -411,7 +411,7 @@
       "n": 4,
       "session": 1,
       "title": "Choosing a design the rollout can run",
-      "text": "Session 1 Choosing a design the rollout can run Choose a randomisation unit that contains spillover and matches the rollout Match the rollout's rules to the designs they allow Compute what a waitlist design can detect, given the design effect 01",
+      "text": "Session 1 Choosing a design the rollout can run Choose a randomisation unit that contains spillover and matches the rollout Match the rollout's rules to the designs they allow Compute what a waitlist design can detect, given the design effect 01 Day 1 What would show it worked Day 2 Design before the rollout You are here Day 3 After the rollout Day 4 From estimate to decision Capstone",
       "href": "../slides/day2.html#s1"
     },
     {
@@ -501,7 +501,7 @@
       "n": 14,
       "session": 2,
       "title": "Stepped-wedge rollouts",
-      "text": "Session 2 Stepped-wedge rollouts Lay out a stepped-wedge schedule that meets a rollout deadline Simulate the power of a stepped-wedge plan with office and week effects Compare it with a parallel cluster trial over the same weeks 02",
+      "text": "Session 2 Stepped-wedge rollouts Lay out a stepped-wedge schedule that meets a rollout deadline Simulate the power of a stepped-wedge plan with office and week effects Compare it with a parallel cluster trial over the same weeks 02 Day 1 What would show it worked Day 2 Design before the rollout You are here Day 3 After the rollout Day 4 From estimate to decision Capstone",
       "href": "../slides/day2.html#s2"
     },
     {
@@ -582,7 +582,7 @@
       "n": 23,
       "session": 3,
       "title": "When use cannot be forced",
-      "text": "Session 3 When use cannot be forced Explain an encouragement design and who the compliers are Estimate intention to treat, take-up and the complier effect Say why comparing users with non-users misleads 03",
+      "text": "Session 3 When use cannot be forced Explain an encouragement design and who the compliers are Estimate intention to treat, take-up and the complier effect Say why comparing users with non-users misleads 03 Day 1 What would show it worked Day 2 Design before the rollout You are here Day 3 After the rollout Day 4 From estimate to decision Capstone",
       "href": "../slides/day2.html#s3"
     },
     {
@@ -654,7 +654,7 @@
       "n": 31,
       "session": 4,
       "title": "The measurement plan",
-      "text": "Session 4 The measurement plan Fix the primary outcome, analysis and stopping rule before data State the result that would change the decision Write data terms and the notice to measured staff 04",
+      "text": "Session 4 The measurement plan Fix the primary outcome, analysis and stopping rule before data State the result that would change the decision Write data terms and the notice to measured staff 04 Day 1 What would show it worked Day 2 Design before the rollout You are here Day 3 After the rollout Day 4 From estimate to decision Capstone",
       "href": "../slides/day2.html#s4"
     },
     {
@@ -780,7 +780,7 @@
       "n": 4,
       "session": 1,
       "title": "Selection into adoption",
-      "text": "Session 1 Selection into adoption Explain how keen units adopting first bias a comparison Show the bias of adopter against non-adopter and before-after comparisons Name what an estimator must hold fixed 01",
+      "text": "Session 1 Selection into adoption Explain how keen units adopting first bias a comparison Show the bias of adopter against non-adopter and before-after comparisons Name what an estimator must hold fixed 01 Day 1 What would show it worked Day 2 Design before the rollout Day 3 After the rollout You are here Day 4 From estimate to decision Capstone",
       "href": "../slides/day3.html#s1"
     },
     {
@@ -861,7 +861,7 @@
       "n": 13,
       "session": 2,
       "title": "Reading a phased rollout for the committee",
-      "text": "Session 2 Reading a phased rollout for the committee Choose the controls, base window, horizon and weights for a phased rollout with a training week Read an event study of a rollout for anticipation, peak and fade Report the staggered estimate with its interval and limits, and the fixed-effects number only as contrast 02",
+      "text": "Session 2 Reading a phased rollout for the committee Choose the controls, base window, horizon and weights for a phased rollout with a training week Read an event study of a rollout for anticipation, peak and fade Report the staggered estimate with its interval and limits, and the fixed-effects number only as contrast 02 Day 1 What would show it worked Day 2 Design before the rollout Day 3 After the rollout You are here Day 4 From estimate to decision Capstone",
       "href": "../slides/day3.html#s2"
     },
     {
@@ -960,7 +960,7 @@
       "n": 24,
       "session": 3,
       "title": "Who gains and who loses",
-      "text": "Session 3 Who gains and who loses Estimate effects by office size, region and applicant group Find harm to one group hidden by the average Report subgroup results without fishing 03",
+      "text": "Session 3 Who gains and who loses Estimate effects by office size, region and applicant group Find harm to one group hidden by the average Report subgroup results without fishing 03 Day 1 What would show it worked Day 2 Design before the rollout Day 3 After the rollout You are here Day 4 From estimate to decision Capstone",
       "href": "../slides/day3.html#s3"
     },
     {
@@ -1032,7 +1032,7 @@
       "n": 32,
       "session": 4,
       "title": "Effects that spill or fade",
-      "text": "Session 4 Effects that spill or fade Test whether an effect fades after the first weeks Test for spillover to untreated neighbouring offices Build a sensitivity table for the main estimate 04",
+      "text": "Session 4 Effects that spill or fade Test whether an effect fades after the first weeks Test for spillover to untreated neighbouring offices Build a sensitivity table for the main estimate 04 Day 1 What would show it worked Day 2 Design before the rollout Day 3 After the rollout You are here Day 4 From estimate to decision Capstone",
       "href": "../slides/day3.html#s4"
     },
     {
@@ -1149,7 +1149,7 @@
       "n": 4,
       "session": 1,
       "title": "Value with uncertainty",
-      "text": "Session 1 Value with uncertainty Express a value case as a distribution, not a point Propagate an effect interval through costs and benefits Find the probability of breaking even and the break-even adoption rate 01",
+      "text": "Session 1 Value with uncertainty Express a value case as a distribution, not a point Propagate an effect interval through costs and benefits Find the probability of breaking even and the break-even adoption rate 01 Day 1 What would show it worked Day 2 Design before the rollout Day 3 After the rollout Day 4 From estimate to decision You are here Capstone",
       "href": "../slides/day4.html#s1"
     },
     {
@@ -1230,7 +1230,7 @@
       "n": 13,
       "session": 2,
       "title": "A programme view for leadership",
-      "text": "Session 2 A programme view for leadership Choose the few numbers a committee needs to decide Show targets, intervals and a counterfactual line on one screen Avoid views that present activity as success 02",
+      "text": "Session 2 A programme view for leadership Choose the few numbers a committee needs to decide Show targets, intervals and a counterfactual line on one screen Avoid views that present activity as success 02 Day 1 What would show it worked Day 2 Design before the rollout Day 3 After the rollout Day 4 From estimate to decision You are here Capstone",
       "href": "../slides/day4.html#s2"
     },
     {
@@ -1302,7 +1302,7 @@
       "n": 21,
       "session": 3,
       "title": "Reviewing an impact report",
-      "text": "Session 3 Reviewing an impact report Find the seeded flaws in an impact report Grade each claim as supported, partly supported or unsupported Re-run claims from the data and write the decision memo 03",
+      "text": "Session 3 Reviewing an impact report Find the seeded flaws in an impact report Grade each claim as supported, partly supported or unsupported Re-run claims from the data and write the decision memo 03 Day 1 What would show it worked Day 2 Design before the rollout Day 3 After the rollout Day 4 From estimate to decision You are here Capstone",
       "href": "../slides/day4.html#s3"
     },
     {
@@ -1365,7 +1365,7 @@
       "n": 28,
       "session": 4,
       "title": "Stop, continue or scale",
-      "text": "Session 4 Stop, continue or scale Write a two-page brief with one recommendation Say uncertainty in plain words Rehearse a three-minute version 04",
+      "text": "Session 4 Stop, continue or scale Write a two-page brief with one recommendation Say uncertainty in plain words Rehearse a three-minute version 04 Day 1 What would show it worked Day 2 Design before the rollout Day 3 After the rollout Day 4 From estimate to decision You are here Capstone",
       "href": "../slides/day4.html#s4"
     },
     {

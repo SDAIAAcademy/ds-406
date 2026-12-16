@@ -51,6 +51,8 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 - Propagate an effect interval through costs and benefits
 - Find the probability of breaking even and the break-even adoption rate
 
+Course map: Day 4 of 4, session 1 of 4
+
 #### [day4#three-promises] Three numbers for the drafting assistant's yearly value, and only one has a range
 
 *What the drafting assistant is worth*
@@ -155,6 +157,8 @@ Propagate the effect interval through costs and benefits, find the probability o
 - Show targets, intervals and a counterfactual line on one screen
 - Avoid views that present activity as success
 
+Course map: Day 4 of 4, session 2 of 4
+
 #### [day4#vendor-dashboard] The vendor's dashboard showed activity; none of it answers the decision
 
 *What the committee saw before*
@@ -242,6 +246,8 @@ Design a one-screen view with targets, intervals and a counterfactual line for t
 - Grade each claim as supported, partly supported or unsupported
 - Re-run claims from the data and write the decision memo
 
+Course map: Day 4 of 4, session 3 of 4
+
 #### [day4#flaw-catalogue] Seven flaws cover most impact reports, and you have met all of them
 
 *Lab 4.3, step 1*
@@ -328,6 +334,8 @@ Mark the seeded flaws in a vendor impact report, grade each claim, re-run two cl
 - Write a two-page brief with one recommendation
 - Say uncertainty in plain words
 - Rehearse a three-minute version
+
+Course map: Day 4 of 4, session 4 of 4
 
 #### [day4#one-recommendation] One recommendation, with conditions the committee can check on a date
 

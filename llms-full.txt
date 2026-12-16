@@ -66,6 +66,8 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 - Write an estimand per claim: population, unit, outcome, contrast and horizon
 - Spot claims that no data could test
 
+Course map: Day 1 of 4, session 1 of 4
+
 #### [day1#charter-claims] The charter makes five claims; only three are about effects
 
 *Lab 1.1, step 1*
@@ -170,6 +172,8 @@ Turn the programme charter into a logic model with one estimand per claim, then 
 - Classify a measure as activity, speed, quality or value
 - Compute rework and its cost from case data
 - Write a measure table with source and owner
+
+Course map: Day 1 of 4, session 2 of 4
 
 #### [day1#dashboard-counts] Every count on the vendor dashboard tripled; none says anything got better
 
@@ -286,6 +290,8 @@ Replace five activity counts with outcome measures, including rework and error c
 - Compute percent agreement and Cohen's kappa
 - Show what an unblinded rating adds
 
+Course map: Day 1 of 4, session 3 of 4
+
 #### [day1#why-blind] Returns catch only the errors someone noticed; a blind review finds the rest
 
 *Measuring quality*
@@ -387,6 +393,8 @@ Design a blind-rating plan for permit decisions and compute rater agreement on 4
 - Explain why self-reported savings exceed measured ones
 - Compute each office's measured change against offices not yet using the tool
 - Report both and say which one decides
+
+Course map: Day 1 of 4, session 4 of 4
 
 #### [day1#metr-study] Developers took 19% longer with AI tools and believed they were 20% faster
 
@@ -518,6 +526,8 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 - Match the rollout's rules to the designs they allow
 - Compute what a waitlist design can detect, given the design effect
 
+Course map: Day 2 of 4, session 1 of 4
+
 #### [day2#platform-brief] The data-sharing platform is installed office by office, and every office must have it within a year
 
 *The programme still to come*
@@ -630,6 +640,8 @@ Choose the randomisation unit for the data-sharing platform, apply the design ef
 - Simulate the power of a stepped-wedge plan with office and week effects
 - Compare it with a parallel cluster trial over the same weeks
 
+Course map: Day 2 of 4, session 2 of 4
+
 #### [day2#wedge-idea] Randomise the order, not whether: every office crosses over
 
 *Stepped wedge*
@@ -730,6 +742,8 @@ Simulate the power of a six-step stepped-wedge plan across 24 offices for the da
 - Estimate intention to treat, take-up and the complier effect
 - Say why comparing users with non-users misleads
 
+Course map: Day 2 of 4, session 3 of 4
+
 #### [day2#cannot-force] Applicants cannot be made to use the citizen service chatbot, so randomise the invitation
 
 *When use cannot be forced*
@@ -823,6 +837,8 @@ Estimate the chatbot's effect among compliers from a randomised encouragement of
 - Fix the primary outcome, analysis and stopping rule before data
 - State the result that would change the decision
 - Write data terms and the notice to measured staff
+
+Course map: Day 2 of 4, session 4 of 4
 
 #### [day2#why-fix-plan] Decide what counts as success before anyone sees a result
 
@@ -973,6 +989,8 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 - Show the bias of adopter against non-adopter and before-after comparisons
 - Name what an estimator must hold fixed
 
+Course map: Day 3 of 4, session 1 of 4
+
 #### [day3#rollout-waves] The drafting assistant reached the offices in four waves, the keenest first
 
 *What happened*
@@ -1069,6 +1087,8 @@ Show how comparing adopters with non-adopters, and pilot offices before and afte
 - Choose the controls, base window, horizon and weights for a phased rollout with a training week
 - Read an event study of a rollout for anticipation, peak and fade
 - Report the staggered estimate with its interval and limits, and the fixed-effects number only as contrast
+
+Course map: Day 3 of 4, session 2 of 4
 
 #### [day3#group-time] Compare each wave with the offices not yet treated, week by week
 
@@ -1190,6 +1210,8 @@ Apply DS-303's staggered estimator to the drafting assistant's four waves: audit
 - Find harm to one group hidden by the average
 - Report subgroup results without fishing
 
+Course map: Day 3 of 4, session 3 of 4
+
 #### [day3#published-heterogeneity] An assistant for 5,179 support agents raised output 14% on average, 34% for novices
 
 *A published staggered rollout*
@@ -1281,6 +1303,8 @@ Estimate effects by office size, region and citizen group (individual, business 
 - Test whether an effect fades after the first weeks
 - Test for spillover to untreated neighbouring offices
 - Build a sensitivity table for the main estimate
+
+Course map: Day 3 of 4, session 4 of 4
 
 #### [day3#novelty] The effect shrinks by about 1.8 minutes after eight weeks
 
@@ -1416,6 +1440,8 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 - Propagate an effect interval through costs and benefits
 - Find the probability of breaking even and the break-even adoption rate
 
+Course map: Day 4 of 4, session 1 of 4
+
 #### [day4#three-promises] Three numbers for the drafting assistant's yearly value, and only one has a range
 
 *What the drafting assistant is worth*
@@ -1520,6 +1546,8 @@ Propagate the effect interval through costs and benefits, find the probability o
 - Show targets, intervals and a counterfactual line on one screen
 - Avoid views that present activity as success
 
+Course map: Day 4 of 4, session 2 of 4
+
 #### [day4#vendor-dashboard] The vendor's dashboard showed activity; none of it answers the decision
 
 *What the committee saw before*
@@ -1607,6 +1635,8 @@ Design a one-screen view with targets, intervals and a counterfactual line for t
 - Grade each claim as supported, partly supported or unsupported
 - Re-run claims from the data and write the decision memo
 
+Course map: Day 4 of 4, session 3 of 4
+
 #### [day4#flaw-catalogue] Seven flaws cover most impact reports, and you have met all of them
 
 *Lab 4.3, step 1*
@@ -1693,6 +1723,8 @@ Mark the seeded flaws in a vendor impact report, grade each claim, re-run two cl
 - Write a two-page brief with one recommendation
 - Say uncertainty in plain words
 - Rehearse a three-minute version
+
+Course map: Day 4 of 4, session 4 of 4
 
 #### [day4#one-recommendation] One recommendation, with conditions the committee can check on a date
 

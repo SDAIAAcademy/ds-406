@@ -50,6 +50,8 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 - Write an estimand per claim: population, unit, outcome, contrast and horizon
 - Spot claims that no data could test
 
+Course map: Day 1 of 4, session 1 of 4
+
 #### [day1#charter-claims] The charter makes five claims; only three are about effects
 
 *Lab 1.1, step 1*
@@ -154,6 +156,8 @@ Turn the programme charter into a logic model with one estimand per claim, then 
 - Classify a measure as activity, speed, quality or value
 - Compute rework and its cost from case data
 - Write a measure table with source and owner
+
+Course map: Day 1 of 4, session 2 of 4
 
 #### [day1#dashboard-counts] Every count on the vendor dashboard tripled; none says anything got better
 
@@ -270,6 +274,8 @@ Replace five activity counts with outcome measures, including rework and error c
 - Compute percent agreement and Cohen's kappa
 - Show what an unblinded rating adds
 
+Course map: Day 1 of 4, session 3 of 4
+
 #### [day1#why-blind] Returns catch only the errors someone noticed; a blind review finds the rest
 
 *Measuring quality*
@@ -371,6 +377,8 @@ Design a blind-rating plan for permit decisions and compute rater agreement on 4
 - Explain why self-reported savings exceed measured ones
 - Compute each office's measured change against offices not yet using the tool
 - Report both and say which one decides
+
+Course map: Day 1 of 4, session 4 of 4
 
 #### [day1#metr-study] Developers took 19% longer with AI tools and believed they were 20% faster
 
