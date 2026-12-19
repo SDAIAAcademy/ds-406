@@ -303,14 +303,14 @@
   <div class="kicker">Two raters, one letter</div>
   <h2>Two raters agree on most letters. How much of that is luck?</h2>
   <div class="cols cols-2">
-    <pre class="code frag" data-frag="b" data-file="Lab 1.3"><code class="language-python">po = mean(a == b)                    # observed
-pe = pa*pb + (1-pa)*(1-pb)           # by chance
-kappa = (po - pe) / (1 - pe)</code></pre>
     <ul class="bullets small">
       <li class="frag" data-frag="a">Two raters who pass almost everything agree often by chance.</li>
       <li class="frag" data-frag="b"><dfn data-term="kappa|Cohen's kappa">Kappa</dfn> removes that chance agreement: 0 is chance, 1 is perfect.</li>
       <li class="frag" data-frag="c">On an ordered scale, <dfn>weighted kappa</dfn> counts a disagreement by its size.</li>
     </ul>
+    <pre class="code frag" data-frag="b" data-file="Lab 1.3"><code class="language-python">po = mean(a == b)                    # observed
+pe = pa*pb + (1-pa)*(1-pb)           # by chance
+kappa = (po - pe) / (1 - pe)</code></pre>
   </div>
   <aside class="notes"><p>Ask: "Two raters pass 8 letters in 10 each, without reading any. On how many do they agree?" Take guesses, then give 68 in 100: 0.8 × 0.8 plus 0.2 × 0.2. Press 1: the general point.</p><p>Press 2: kappa and its three lines of code. Press 3: on a four-point scale, 1 against 4 is worse than 3 against 4.</p><p>Participants write this function by hand in Lab 1.3 and compare it with statsmodels' cohens_kappa. Sources: statsmodels documentation (course sources).</p></aside>
 </section>
