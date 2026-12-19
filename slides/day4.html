@@ -28,35 +28,36 @@
 
 <section class="slide" id="three-promises" data-lo="LO4" data-label="Three numbers">
   <div class="kicker">What the drafting assistant is worth</div>
-  <h2>Three numbers for the drafting assistant's yearly value, and only one has a range</h2>
+  <h2>The charter says SAR 6.0 million a year, the vendor 3.4. What do we say?</h2>
   <div class="cols cols-3">
     <div class="stat"><div class="big">SAR 6.0 m</div><div class="lbl">the charter's promise, claim C5</div></div>
     <div class="stat"><div class="big">SAR 3.4 m</div><div class="lbl">the vendor's report, claim R7: 18% of officer time at 24 offices</div></div>
-    <div class="stat"><div class="big">SAR 0.0 m</div><div class="lbl">net, typical year; -0.4 to +0.5 m in 90% of simulated years, Lab 4.1</div></div>
+    <div class="stat frag" data-frag="a"><div class="big">SAR 0.0 m</div><div class="lbl">net, typical year; -0.4 to +0.5 m in 90% of simulated years</div></div>
   </div>
-  <div class="callout note mt"><b>In plain words.</b> SAR m means millions of Saudi riyals. The first two count benefits only, with no costs and no range. Net value subtracts the costs.</div>
-  <aside class="notes"><p>The first two are gross benefits from a point estimate, with no costs and no range. A committee that sees one number assumes it is certain. Today's value case is a distribution of next year's net value.</p></aside>
+  <p class="small mt">SAR m means millions of Saudi riyals.</p>
+  <div class="callout note frag" data-frag="b"><b><dfn>Net value</dfn></b> is benefits minus costs. The first two numbers count benefits only, with no costs and no range.</div>
+  <aside class="notes"><p>Ask everyone to write a number for a typical year. Press 1: ours is about zero, and it has a range.</p><p>Press 2: why the three are so far apart. The first two are gross benefits from a point estimate. A committee that sees one number assumes it is certain. Today's value case is a distribution of next year's net value. Lab 4.1.</p></aside>
 </section>
 
 <section class="slide" id="value-inputs" data-lo="LO4" data-label="Inputs">
-  <div class="kicker">Lab 4.1, step 1</div>
+  <div class="kicker">What goes into the value case</div>
   <h2>Each input has a source, and the uncertain ones have a range</h2>
   <table class="t small">
     <tr><th>Input</th><th>Value</th><th>Source</th></tr>
-    <tr><td>Decisions a year, 24 offices</td><td>140,511</td><td>case system</td></tr>
-    <tr><td>Effect, minutes per decision</td><td>400 bootstrap draws, around -5.9</td><td>Lab 3.2</td></tr>
-    <tr><td>Decisions drafted by the assistant</td><td>77%, weeks 8+ after go-live</td><td>Drafting-assistant logs</td></tr>
-    <tr><td>Saved minutes that go to other work</td><td>60% to 100%, most likely 80%</td><td>owner's judgement</td></tr>
-    <tr><td>Returns by applicant group</td><td>estimate and interval</td><td>Lab 3.3</td></tr>
-    <tr><td>Officer minute; a return</td><td>SAR 2.6; SAR 180</td><td>charter</td></tr>
-    <tr><td>Licence, integration, blind review</td><td>SAR 1.63 m a year</td><td>charter</td></tr>
+    <tr><td>Decisions a year, 24 offices</td><td class="frag" data-frag="a">140,511</td><td class="frag" data-frag="a">case system</td></tr>
+    <tr><td>Effect, minutes per decision</td><td class="frag" data-frag="a">400 bootstrap draws, around -5.9</td><td class="frag" data-frag="a">Lab 3.2</td></tr>
+    <tr><td>Decisions drafted by the assistant</td><td class="frag" data-frag="a">77%, weeks 8+ after go-live</td><td class="frag" data-frag="a">Drafting-assistant logs</td></tr>
+    <tr><td>Saved minutes that go to other work</td><td class="frag" data-frag="b">60% to 100%, most likely 80%</td><td class="frag" data-frag="b">owner's judgement</td></tr>
+    <tr><td>Returns by applicant group</td><td class="frag" data-frag="c">estimate and interval</td><td class="frag" data-frag="c">Lab 3.3</td></tr>
+    <tr><td>Officer minute; a return</td><td class="frag" data-frag="c">SAR 2.6; SAR 180</td><td class="frag" data-frag="c">charter</td></tr>
+    <tr><td>Licence, integration, blind review</td><td class="frag" data-frag="c">SAR 1.63 m a year</td><td class="frag" data-frag="c">charter</td></tr>
   </table>
-  <div class="callout tip mt"><b>Why it matters.</b> A saved minute is worth SAR 2.6 only if it goes to other work.</div>
-  <aside class="notes"><p>Training (SAR 900 per officer) is spent already for 21 offices: a decision about next year counts next year's costs only. The redeployment range is a judgement: say whose, in the brief. A saved minute is worth SAR 2.6 only if it is spent on other work.</p><p>Scope: the case values a year of the drafting assistant in all 24 offices, as the licence covers. If a participant asks about the three offices not yet on it, their one-off training is small next to the SAR 1.63 m and is left out; the recommendation still decides on those three separately.</p></aside>
+  <div class="callout tip mt frag" data-frag="d"><b>Why it matters.</b> A saved minute is worth SAR 2.6 only if it goes to other work.</div>
+  <aside class="notes"><p>Press 1: volume, effect and use. Before press 2, ask: "An officer saves six minutes on a file. What share of them becomes useful work, and who can tell us?" Press 2: a range, from the owner's judgement; say whose, in the brief. Press 3: returns, prices and costs. Press 4: why the fourth row matters.</p><p>Training (SAR 900 per officer) is spent already for 21 offices: a decision about next year counts next year's costs only.</p><p>Scope: the case values a year of the drafting assistant in all 24 offices, as the licence covers. If a participant asks about the three offices not yet on it, their one-off training is small next to the SAR 1.63 m and is left out; the recommendation still decides on those three separately. Lab 4.1, step 1.</p></aside>
 </section>
 
 <section class="slide" id="value-formula" data-lo="LO4" data-label="The model">
-  <div class="kicker">Lab 4.1, step 2</div>
+  <div class="kicker">From inputs to a year</div>
   <h2>Draw every uncertain input together, and compute the year many times</h2>
   <pre class="code" data-file="Lab 4.1"><code class="language-python">eff = rng.choice(EFFECT_DRAWS, n)              # minutes, from the bootstrap
 red = rng.triangular(0.6, 0.8, 1.0, n)         # share of time redeployed
@@ -64,42 +65,42 @@ use = rng.normal(0.77, 0.04, n).clip(0, 1)     # share drafted by the assistant
 benefit = decisions * -eff * (use / 0.77) * red * 2.6
 returns = sum(d_g * rng.normal(est_g, sd_g, n) * 180 for each group g)
 net = benefit - returns - 1_630_000</code></pre>
-  <div class="callout note mt"><b>In plain words.</b> Each run draws one value for every uncertain input and computes one possible year. Together, the runs form a distribution: the values a year can take, and how often each occurs.</div>
-  <aside class="notes"><p>Monte Carlo propagation: the effect's uncertainty comes straight from the bootstrap draws rather than a normal approximation. The use ratio scales the effect, which was measured at 77% use. Ask: which of these inputs could the committee change? Use, and the returns for individual applicants.</p></aside>
+  <div class="callout note mt frag"><b>This is a <dfn>Monte Carlo simulation</dfn>.</b> Each run draws one value for every uncertain input and computes one possible year. Together, the runs form a distribution: the values a year can take, and how often each occurs.</div>
+  <aside class="notes"><p>Give the room a minute to read the code. Press 1: what it does, and its name.</p><p>Then ask: "Which of these inputs could the committee change?" Two: use, and the returns for individual applicants. Keep both answers on the board for the next two slides.</p><p>The effect's uncertainty comes straight from the bootstrap draws rather than a normal approximation. The use ratio scales the effect, which was measured at 77% use. Lab 4.1, step 2.</p></aside>
 </section>
 
 <section class="slide" id="value-distribution" data-lo="LO4" data-label="The distribution" data-read="scaled">
-  <div class="kicker">Lab 4.1, steps 2 and 3</div>
-  <h2>As it is, a year pays back about half the time; fixing one harm makes it very likely</h2>
+  <div class="kicker">One year, simulated 20,000 times</div>
+  <h2>How often does a year pay back?</h2>
   <figure class="figure">
-    <img src="../assets/drafting_value_case.png" alt="Two histograms of one year's net value in SAR million: as is, centred near zero from about -1.0 to +1.2; with the individual applicants' templates fixed, shifted right by about 0.3 million, with most of its mass above zero" width="700">
-    <figcaption>20,000 simulated years. As is: median SAR +0.02 m, P(break even) 53%. Templates fixed: 91%.</figcaption>
+    <img src="../assets/drafting_value_case.png" alt="Two histograms of one year's net value in SAR million: as is, centred near zero from about -1.0 to +1.2; with the individual applicants' templates fixed, shifted right by about 0.3 million, with most of its mass above zero" width="680">
   </figure>
-  <p class="small mt-s"><b>P(break even)</b>, the probability of breaking even: the share of simulated years whose net value is zero or more.</p>
-  <aside class="notes"><p>Fixing the templates removes about SAR 0.3 million of extra returns for individual applicants (63,196 decisions times 2.6 points times SAR 180). The harm found on Day 3 is also the biggest lever in the value case.</p></aside>
+  <p class="small mt-s">The <dfn data-term="probability of breaking even|P(break even)">probability of breaking even</dfn> is the share of simulated years whose net value is zero or more.</p>
+  <p class="small mt-s"><span class="frag" data-frag="a"><b>As is:</b> 53%, with a median of SAR +0.02 m. </span><span class="frag" data-frag="b"><b>With the templates for individual applicants fixed:</b> 91%.</span></p>
+  <aside class="notes"><p>A reading exercise: the black line is zero. Ask: "What share of the blue years lies to its right?" Press 1: 53%, about half.</p><p>"Now fix the templates that send individual applicants' decisions back. What share of the orange years?" Press 2: 91%.</p><p>Fixing the templates removes about SAR 0.3 million of extra returns for individual applicants (63,196 decisions times 2.6 points times SAR 180). The harm found on Day 3 is also the biggest lever in the value case. Lab 4.1, steps 2 and 3.</p></aside>
 </section>
 
-<section class="slide" id="break-even-use" data-lo="LO4" data-label="Break-even use">
-  <div class="kicker">Lab 4.1, step 4</div>
-  <h2>At 87% use, a year pays back four times in five</h2>
+<section class="slide" id="break-even-use" data-lo="LO4" data-label="Use">
+  <div class="kicker">The other lever</div>
+  <h2>How much use would make a year pay back four times in five?</h2>
   <div class="cols cols-3">
     <div class="stat"><div class="big">77%</div><div class="lbl">decisions drafted by the assistant now</div></div>
-    <div class="stat"><div class="big">76%</div><div class="lbl">use at which a year pays back half the time</div></div>
-    <div class="stat"><div class="big">87%</div><div class="lbl">use for four years in five</div></div>
+    <div class="stat frag" data-frag="a"><div class="big">76%</div><div class="lbl">use at which a year pays back half the time</div></div>
+    <div class="stat frag" data-frag="b"><div class="big">87%</div><div class="lbl">use for four years in five</div></div>
   </div>
-  <div class="callout tip mt"><b>A lever, not a forecast.</b> The committee can set a use target and buy a known chance of paying back.</div>
-  <aside class="notes"><p>The charter promised 90% of officers using the drafting assistant weekly; that is a different measure (officers, not decisions). Use 87% of decisions as the condition in the brief.</p></aside>
+  <div class="callout tip mt frag" data-frag="c"><b>A lever, not a forecast.</b> The committee can set a use target and buy a known chance of paying back.</div>
+  <aside class="notes"><p>Press 1: today's use sits just above the point where a year pays back half the time. Now ask the heading for a number. Press 2: 87%. Press 3: what the committee can do with it.</p><p>The charter promised 90% of officers using the drafting assistant weekly; that is a different measure (officers, not decisions). Use 87% of decisions as the condition in the brief. Lab 4.1, step 4.</p></aside>
 </section>
 
 <section class="slide" id="dvr" data-lo="LO4" data-label="National references">
   <div class="kicker">National references</div>
-  <h2>National standards ask for payback and return on investment; give them as distributions</h2>
+  <h2>National standards ask whether a programme pays; answer with a distribution</h2>
   <div class="cols cols-2">
-    <div class="card c-teal"><h4>NDMO Data Value Realization</h4><p class="small mb0">By the National Data Management Office (NDMO). Each data use case documented with its projected payback period and return on investment.</p></div>
-    <div class="card c-cyan"><h4>SDAIA AI Adoption Framework</h4><p class="small mb0">By the Saudi Data and Artificial Intelligence Authority (SDAIA). Link each initiative to measurable outputs such as work hours saved, and evaluate its return on investment.</p></div>
+    <div class="card c-teal frag" data-frag="a"><h4>NDMO Data Value Realization</h4><p class="small mb0">By the National Data Management Office (NDMO). Each data use case documented with its projected <dfn>payback period</dfn>, the time until benefits cover the costs, and its <dfn>return on investment</dfn>, net value divided by costs.</p></div>
+    <div class="card c-cyan frag" data-frag="b"><h4>SDAIA AI Adoption Framework</h4><p class="small mb0">By the Saudi Data and Artificial Intelligence Authority (SDAIA). Link each initiative to measurable outputs such as work hours saved, and evaluate its return on investment.</p></div>
   </div>
-  <div class="callout note mt"><b>Two terms.</b> The payback period is the time until benefits cover the costs. Return on investment is net value divided by costs.</div>
-  <aside class="notes"><p>Both documents are in the course sources. Neither prescribes a point estimate; a distribution with the chance of paying back answers what they ask, and is harder to inflate.</p></aside>
+  <div class="callout note mt frag" data-frag="c"><b>Neither asks for a single number.</b> Give the typical value and the chance of paying back.</div>
+  <aside class="notes"><p>Press 1: the first reference and two terms. Press 2: the second. Press 3: how today's value case answers both.</p><p>Both documents are in the course sources. A distribution with the chance of paying back answers what they ask, and is harder to inflate.</p></aside>
 </section>
 
 <section class="slide" id="check-value" data-lo="LO4">
@@ -131,64 +132,62 @@ net = benefit - returns - 1_630_000</code></pre>
   <h2>The vendor's dashboard showed activity; none of it answers the decision</h2>
   <div class="cols cols-2">
     <ul class="bullets">
-      <li>Drafts generated: rises whatever happens to decisions.</li>
-      <li>Logins and satisfaction: from volunteers.</li>
-      <li>Minutes saved, as officers reported them: more than twice what the logs show.</li>
+      <li class="frag" data-frag="a">Drafts generated: rises whatever happens to decisions.</li>
+      <li class="frag" data-frag="b">Logins and satisfaction: from volunteers.</li>
+      <li class="frag" data-frag="c">Minutes saved, as officers reported them: more than twice what the logs show.</li>
     </ul>
-    <div class="card c-coral"><h4>The committee's question</h4><p class="small mb0">Keep the drafting assistant as it is, keep it with conditions, or stop it?</p></div>
+    <div class="card c-coral frag" data-frag="d"><h4>The committee's question</h4><p class="small mb0">Keep the drafting assistant as it is, keep it with conditions, or stop it?</p></div>
   </div>
-  <div class="callout warn mt"><b>In plain words.</b> Activity counts how much the tool is used. It can rise while decisions get no faster and no better.</div>
-  <aside class="notes"><p>Day 1 separated activity, speed, quality and value. A view for leadership shows the measures that bear on its decision, and says how sure we are about each.</p></aside>
+  <aside class="notes"><p>Presses 1 to 3: what was on the dashboard and why each number is silent about the decision. Press 4: the question the committee really has.</p><p>Then ask: "You may show the committee four numbers. Which four?" Give pairs a minute and go to the next slide.</p><p>Day 1 separated activity, speed, quality and value. A view for leadership shows the measures that bear on its decision, and says how sure we are about each.</p></aside>
 </section>
 
 <section class="slide" id="four-numbers" data-lo="LO6" data-label="Four numbers">
-  <div class="kicker">Lab 4.2, step 1</div>
+  <div class="kicker">The top of the screen</div>
   <h2>Four numbers bear on the decision</h2>
   <div class="cols cols-4">
-    <div class="stat"><div class="big">-10%</div><div class="lbl">officer time per decision; target -40%</div></div>
-    <div class="stat"><div class="big">+2.6</div><div class="lbl">points of returns, individual applicants</div></div>
-    <div class="stat"><div class="big">53%</div><div class="lbl">chance a year pays back</div></div>
-    <div class="stat"><div class="big">77%</div><div class="lbl">decisions drafted by the assistant; 87% needed</div></div>
+    <div class="stat frag" data-frag="a"><div class="big">-10%</div><div class="lbl">officer time per decision; target -40%</div></div>
+    <div class="stat frag" data-frag="b"><div class="big">+2.6</div><div class="lbl">points of returns, individual applicants</div></div>
+    <div class="stat frag" data-frag="c"><div class="big">53%</div><div class="lbl">chance a year pays back</div></div>
+    <div class="stat frag" data-frag="d"><div class="big">77%</div><div class="lbl">decisions drafted by the assistant; 87% needed</div></div>
   </div>
-  <div class="callout note mt"><b>One number each</b> for speed, quality, value and use. A point is one percentage point of the return rate.</div>
-  <aside class="notes"><p>Speed, quality for the harmed group, value and use: one each. Use is the only activity measure on the screen, because the value case depends on it and the committee can act on it. 87% is the use at which a year pays back four times in five (Lab 4.1); the charter's 90% counts officers, not decisions.</p></aside>
+  <div class="callout note mt frag" data-frag="e"><b>One number each</b> for speed, quality, value and use. A point is one percentage point of the return rate.</div>
+  <aside class="notes"><p>Collect the pairs' lists, then one press a number; ask who had it. Press 5: the pattern.</p><p>Use is the only activity measure on the screen, because the value case depends on it and the committee can act on it. 87% is the use at which a year pays back four times in five (Lab 4.1); the charter's 90% counts officers, not decisions. Lab 4.2, step 1.</p></aside>
 </section>
 
 <section class="slide" id="programme-view" data-lo="LO6" data-label="The view" data-read="scaled">
-  <div class="kicker">Lab 4.2, the screen</div>
-  <h2>One screen: the counterfactual line, the target, who pays, and the odds</h2>
+  <div class="kicker">One screen for the committee</div>
+  <h2>What would the deputy chief executive look at first?</h2>
   <figure class="figure">
-    <img src="../assets/drafting_programme_view.png" alt="Dashboard of four panels under four headline numbers: observed minutes per decision falling below a dashed line of estimated minutes without the drafting assistant from week 10 on; the effect at -10% with a short interval far from the -40% target and the -18% vendor claim; returns by group with individual applicants above zero in red; a histogram of net value centred on zero" width="820">
+    <img src="../assets/drafting_programme_view.png" alt="Dashboard of four panels under four headline numbers: observed minutes per decision falling below a dashed line of estimated minutes without the drafting assistant from week 10 on; the effect at -10% with a short interval far from the -40% target and the -18% vendor claim; returns by group with individual applicants above zero in red; a histogram of net value centred on zero" width="800">
   </figure>
-  <p class="small mt-s"><b>Counterfactual:</b> what would have happened without the drafting assistant. The dashed line estimates it.</p>
-  <aside class="notes"><p>Walk it top-left to bottom-right. The dashed line is the estimated minutes without the drafting assistant: observed minus the event-time effect for each office-week. Vertical dotted lines mark the four waves. Ask: what would the deputy chief executive look at first? Usually the target panel.</p></aside>
+  <p class="small mt-s frag"><b>The dashed line</b> is the <dfn>counterfactual</dfn>: what would have happened without the drafting assistant, as we estimate it.</p>
+  <aside class="notes"><p>Ask the heading and take three answers; usually it is the target panel. Then walk the screen from top left to bottom right: minutes over the year, the target, who pays, the odds.</p><p>Press 1: the name of the dashed line. It is observed minus the event-time effect for each office-week. Vertical dotted lines mark the four waves. Lab 4.2.</p></aside>
 </section>
 
-<section class="slide" id="counterfactual" data-lo="LO6" data-label="Counterfactual line">
-  <div class="kicker">Lab 4.2, step 2</div>
-  <h2>Draw what would have happened, or the drift is credited to the programme</h2>
+<section class="slide" id="counterfactual" data-lo="LO6" data-label="Over the year">
+  <div class="kicker">Reading the first panel</div>
+  <h2>Minutes fell from 58.7 to 47.4 over the year. Who gets the credit?</h2>
   <div class="cols cols-2">
     <ul class="bullets">
-      <li>All offices fell from 58.7 to 47.4 minutes over the year.</li>
-      <li>Without the drafting assistant: 51.8 by weeks 49 to 52.</li>
-      <li>The drafting assistant's part: <b>4.5 minutes</b>; the rest is the case system maturing.</li>
+      <li class="frag" data-frag="a">Without the drafting assistant: 51.8 minutes by weeks 49 to 52.</li>
+      <li class="frag" data-frag="b">The drafting assistant's part: <b>4.5 minutes</b>.</li>
+      <li class="frag" data-frag="c">The rest is drift, the change every office shared: the case system maturing.</li>
     </ul>
-    <div class="card c-purple"><h4>A line, not a sentence</h4><p class="small mb0">A trend chart without the counterfactual line invites the before-after reading the committee will make anyway.</p></div>
+    <div class="card c-purple frag" data-frag="d"><h4>Draw the line</h4><p class="small mb0">A trend chart without the counterfactual line credits the drift to the programme.</p></div>
   </div>
-  <p class="small mt"><b>Drift</b> is the change that every office shared, with or without the drafting assistant.</p>
-  <aside class="notes"><p>The gap at the end of the year is smaller than the effect per treated office because three offices never had the drafting assistant and four only from week 40. Most of the year's fall is drift that every office shared.</p></aside>
+  <aside class="notes"><p>Ask the room to read the gap at the end of the year from the panel they have just seen; this is practice in reading it. Press 1: the dashed line. Press 2: the gap. Press 3: what the rest is.</p><p>Before press 4, ask: "What would the committee conclude from the solid line alone?" Press 4: that the programme did it all. They will make the before-after reading anyway, so draw the line.</p><p>The gap is smaller than the effect per treated office because three offices never had the drafting assistant and four only from week 40. Lab 4.2, step 2.</p></aside>
 </section>
 
 <section class="slide" id="view-rules" data-lo="LO6" data-label="Rules">
-  <div class="kicker">Lab 4.2, steps 3 and 4</div>
+  <div class="kicker">Building the next one</div>
   <h2>Four rules for the screen</h2>
   <div class="cols cols-2">
-    <div class="card c-teal"><h4>Intervals next to targets</h4><p class="small mb0">The gap between promise and result is seen, not argued.</p></div>
-    <div class="card c-cyan"><h4>Harm in a colour of its own</h4><p class="small mb0">A group whose interval lies entirely on the wrong side stands out.</p></div>
-    <div class="card c-amber"><h4>Value as a distribution</h4><p class="small mb0">The chance of paying back in the title.</p></div>
-    <div class="card c-coral"><h4>No activity counts</h4><p class="small mb0">Except use, when the decision depends on it.</p></div>
+    <div class="card c-teal frag" data-frag="a"><h4>Intervals next to targets</h4><p class="small mb0">The gap between promise and result is seen, not argued.</p></div>
+    <div class="card c-cyan frag" data-frag="b"><h4>Harm in a colour of its own</h4><p class="small mb0">A group whose interval lies entirely on the wrong side stands out.</p></div>
+    <div class="card c-amber frag" data-frag="c"><h4>Value as a distribution</h4><p class="small mb0">The chance of paying back in the title.</p></div>
+    <div class="card c-coral frag" data-frag="d"><h4>No activity counts</h4><p class="small mb0">Except use, when the decision depends on it.</p></div>
   </div>
-  <aside class="notes"><p>The AI Adoption Framework asks for quarterly review: the screen is built from the notebook so it re-runs each quarter. The stretch makes it a Quarto page.</p></aside>
+  <aside class="notes"><p>One press a rule; point back to the screen for each. Then ask: "Which of the four does your organisation's own dashboard break?"</p><p>The AI Adoption Framework asks for quarterly review: the screen is built from the notebook so it re-runs each quarter. The stretch makes it a Quarto page. Lab 4.2, steps 3 and 4.</p></aside>
 </section>
 
 <section class="slide" id="check-view" data-lo="LO6">
@@ -216,61 +215,62 @@ net = benefit - returns - 1_630_000</code></pre>
 <section class="slide section" id="s3" data-auto="section" data-session="3"></section>
 
 <section class="slide" id="flaw-catalogue" data-lo="LO5" data-label="Flaw catalogue">
-  <div class="kicker">Lab 4.3, step 1</div>
+  <div class="kicker">A reading tool</div>
   <h2>Seven flaws cover most impact reports, and you have met all of them</h2>
   <table class="t small">
     <tr><th>Flaw</th><th>What it does</th><th>Met on</th></tr>
-    <tr><td>Before and after, no comparison</td><td>counts shared drift as effect</td><td>Day 3</td></tr>
-    <tr><td>Self-selected comparison</td><td>credits the units' own advantage</td><td>Day 3</td></tr>
-    <tr><td>Novelty window</td><td>measures only the best weeks</td><td>Day 3</td></tr>
-    <tr><td>Self-report as measurement</td><td>perceived gains, more than twice the logs</td><td>Day 1</td></tr>
-    <tr><td>Activity as outcome</td><td>use rises whatever happens</td><td>Day 1</td></tr>
-    <tr><td>Unblinded rating</td><td>expectation enters the score</td><td>Day 1</td></tr>
-    <tr><td>Extrapolation</td><td>scales a biased point, no costs</td><td>Day 4</td></tr>
+    <tr><td>Before and after, no comparison</td><td class="frag" data-frag="a">counts shared drift as effect</td><td>Day 3</td></tr>
+    <tr><td>Self-selected comparison</td><td class="frag" data-frag="a">credits the units' own advantage</td><td>Day 3</td></tr>
+    <tr><td>Novelty window</td><td class="frag" data-frag="a">measures only the best weeks</td><td>Day 3</td></tr>
+    <tr><td>Self-report as measurement</td><td class="frag" data-frag="b">perceived gains, more than twice the logs</td><td>Day 1</td></tr>
+    <tr><td>Activity as outcome</td><td class="frag" data-frag="b">use rises whatever happens</td><td>Day 1</td></tr>
+    <tr><td>Unblinded rating</td><td class="frag" data-frag="b">expectation enters the score</td><td>Day 1</td></tr>
+    <tr><td>Extrapolation</td><td class="frag" data-frag="c">scales a biased point, no costs</td><td>Day 4</td></tr>
   </table>
   <p class="small mt">Use it to read a report: tag each claim with one or two flaws from this list.</p>
-  <aside class="notes"><p>The catalogue is a reading tool: each claim of a report gets one or two codes. It is not exhaustive; contamination between groups and outcome switching are two more to watch for.</p></aside>
+  <aside class="notes"><p>Recall of the week, on purpose: for each flaw, ask what it does to the number. Press 1: the three from Day 3. Press 2: the three from Day 1. Press 3: this morning's, the vendor's SAR 3.4 million.</p><p>It is not exhaustive; contamination between groups and outcome switching are two more to watch for. Lab 4.3, step 1.</p></aside>
 </section>
 
-<section class="slide" id="grades" data-lo="LO5" data-label="Grades">
-  <div class="kicker">Lab 4.3, step 2</div>
-  <h2>Two claims partly hold; none holds as stated</h2>
+<section class="slide" id="grades" data-lo="LO5" data-label="Seven claims">
+  <div class="kicker">The vendor's report</div>
+  <h2>How would you grade the vendor's seven claims?</h2>
   <table class="t small">
     <tr><th>Claim</th><th>Main flaw</th><th>Grade</th></tr>
-    <tr><td>R1 · 18% faster decisions in the pilot</td><td>before-after; novelty</td><td>partly</td></tr>
-    <tr><td>R2 · officers save 21 minutes</td><td>self-report</td><td>unsupported</td></tr>
-    <tr><td>R3 · 10,284 drafts</td><td>activity</td><td>unsupported</td></tr>
-    <tr><td>R4 · quality +0.8 points</td><td>unblinded rater</td><td>partly</td></tr>
-    <tr><td>R5 · satisfaction 4.0 of 5</td><td>self-report; activity</td><td>unsupported</td></tr>
-    <tr><td>R6 · 43.5 against 58.7 minutes</td><td>selection</td><td>unsupported</td></tr>
-    <tr><td>R7 · SAR 3.4 million a year</td><td>extrapolation</td><td>unsupported</td></tr>
+    <tr><td>R1 · 18% faster decisions in the pilot</td><td class="frag" data-frag="a">before-after; novelty</td><td class="frag" data-frag="a">partly</td></tr>
+    <tr><td>R2 · officers save 21 minutes</td><td class="frag" data-frag="b">self-report</td><td class="frag" data-frag="b">unsupported</td></tr>
+    <tr><td>R3 · 10,284 drafts</td><td class="frag" data-frag="b">activity</td><td class="frag" data-frag="b">unsupported</td></tr>
+    <tr><td>R4 · quality +0.8 points</td><td class="frag" data-frag="c">unblinded rater</td><td class="frag" data-frag="c">partly</td></tr>
+    <tr><td>R5 · satisfaction 4.0 of 5</td><td class="frag" data-frag="d">self-report; activity</td><td class="frag" data-frag="d">unsupported</td></tr>
+    <tr><td>R6 · 43.5 against 58.7 minutes</td><td class="frag" data-frag="d">selection</td><td class="frag" data-frag="d">unsupported</td></tr>
+    <tr><td>R7 · SAR 3.4 million a year</td><td class="frag" data-frag="d">extrapolation</td><td class="frag" data-frag="d">unsupported</td></tr>
   </table>
   <p class="small mt"><b>Partly:</b> the direction holds, but not the size or scope. <b>Unsupported:</b> the evidence cannot show the claim.</p>
-  <aside class="notes"><p>"Partly" means the direction holds and the size or scope does not. Grading a claim is not grading the vendor: R1 and R4 point the right way.</p></aside>
+  <p class="small frag" data-frag="e"><b>Two claims partly hold; none holds as stated.</b></p>
+  <aside class="notes"><p>Read the two grades at the foot. Take a vote on each claim before its press: the flaw, then the grade. Press 1: R1. Press 2: R2 and R3. Press 3: R4. Press 4: R5 to R7. Press 5: the count.</p><p>Grading a claim is not grading the vendor: R1 and R4 point the right way. Lab 4.3, step 2.</p></aside>
 </section>
 
 <section class="slide" id="rerun" data-lo="LO5" data-label="Re-run">
-  <div class="kicker">Lab 4.3, step 3</div>
-  <h2>Re-run from the data, both partly supported claims shrink</h2>
+  <div class="kicker">From the data</div>
+  <h2>Re-run the two claims that partly hold: what is left of them?</h2>
   <div class="cols cols-2">
-    <div class="card c-teal"><h4>R1 · speed</h4><p class="small mb0">Before-after in the pilot: -18%. Minus the change in offices without the drafting assistant: <b>-16%</b>, still in the pilot's first weeks. All offices over the year: about -10%.</p></div>
-    <div class="card c-coral"><h4>R4 · quality</h4><p class="small mb0">Manager, who knew: +0.8 points. Blind raters, who did not know: <b>+0.5</b>, on 40 decisions, at the edge of chance.</p></div>
+    <div class="card c-teal"><h4>R1 · speed</h4><p class="small mb0">Before-after in the pilot: -18%. <span class="frag" data-frag="a">Minus the change in offices without the drafting assistant: <b>-16%</b>, still in the pilot's first weeks. All offices over the year: about -10%.</span></p></div>
+    <div class="card c-coral"><h4>R4 · quality</h4><p class="small mb0">Manager, who knew: +0.8 points. <span class="frag" data-frag="b">Blind raters, who did not know: <b>+0.5</b>, on 40 decisions, at the edge of chance.</span></p></div>
   </div>
-  <div class="callout tip mt"><b>Why it matters.</b> A re-run replaces an argument with a number.</div>
-  <aside class="notes"><p>Re-running a claim is the strongest review: it replaces an argument with a number. Choose claims that the decision depends on and that the data can reproduce.</p></aside>
+  <div class="callout tip mt frag" data-frag="c"><b>Why it matters.</b> A re-run replaces an argument with a number.</div>
+  <aside class="notes"><p>Ask: "Subtract the other offices' change from R1's 18%. How much goes?" Press 1: 2 points there, and far more once all offices and weeks count. Press 2: R4, which the room can recall from Day 1. Both claims shrink. Press 3: why to do it.</p><p>Re-running a claim is the strongest review. Choose claims that the decision depends on and that the data can reproduce. Lab 4.3, step 3.</p></aside>
 </section>
 
 <section class="slide" id="memo" data-lo="LO5" data-label="The memo">
-  <div class="kicker">Lab 4.3, step 4</div>
+  <div class="kicker">Writing the review down</div>
   <h2>The memo answers the question in its first sentence</h2>
   <ol class="bullets">
-    <li>The answer: the report does not support scaling immediately.</li>
-    <li>The two re-run claims, with numbers.</li>
-    <li>What the report cannot show, and why, in one paragraph.</li>
-    <li>What to do instead.</li>
+    <li class="frag">The answer: the report does not support scaling immediately.</li>
+    <li class="frag">The two re-run claims, with numbers.</li>
+    <li class="frag">What the report cannot show, and why, in one paragraph.</li>
+    <li class="frag">What to do instead.</li>
   </ol>
   <p class="small mt">At most 200 words; the lab's model memo has 192.</p>
-  <aside class="notes"><p>A memo to an executive is read from the top until the reader stops. Put the decision first, the evidence second, the method last.</p></aside>
+  <aside class="notes"><p>The vendor asks to scale to every office immediately. Have everyone write the first sentence of the memo. Press 1: ours. Presses 2 to 4: the rest, in order.</p><p>A memo to an executive is read from the top until the reader stops. Put the decision first, the evidence second, the method last. Lab 4.3, step 4.</p></aside>
 </section>
 
 <section class="slide" id="check-report" data-lo="LO5">
@@ -298,77 +298,77 @@ net = benefit - returns - 1_630_000</code></pre>
 <section class="slide section" id="s4" data-auto="section" data-session="4"></section>
 
 <section class="slide" id="one-recommendation" data-lo="LO6" data-label="One recommendation">
-  <div class="kicker">Lab 4.4, step 1</div>
+  <div class="kicker">Stop, continue or scale</div>
   <h2>One recommendation, with conditions the committee can check on a date</h2>
-  <div class="cols cols-21">
+  <div class="cols cols-12">
+    <div class="stat frag" data-frag="a"><div class="big">Continue</div><div class="lbl">in the 21 offices, with three conditions</div></div>
     <ol class="bullets">
-      <li>Rewrite the templates for individual applicants within 8 weeks; confirm in the next blind review.</li>
-      <li>Raise decisions drafted by the assistant from 77% to 87% by the end of next quarter.</li>
-      <li>Decide on the last three offices at the next quarterly review, against both targets.</li>
+      <li class="frag" data-frag="b">Rewrite the templates for individual applicants within 8 weeks; confirm in the next blind review.</li>
+      <li class="frag" data-frag="c">Raise decisions drafted by the assistant from 77% to 87% by the end of next quarter.</li>
+      <li class="frag" data-frag="d">Decide on the last three offices at the next quarterly review, against both targets.</li>
     </ol>
-    <div class="stat"><div class="big">Continue</div><div class="lbl">in the 21 offices, with three conditions</div></div>
   </div>
-  <div class="callout note mt"><b>In plain words.</b> One decision now, plus the dates and targets on which it is checked again.</div>
-  <aside class="notes"><p>"Continue with conditions" is one recommendation: one decision now, and the dates and targets on which it is revisited. Options without a recommendation hand the analyst's job to the committee.</p></aside>
+  <div class="callout note mt frag" data-frag="e"><b>In plain words.</b> One decision now, plus the dates and targets on which it is checked again.</div>
+  <aside class="notes"><p>Vote: stop, continue or scale? Press 1: continue. Before press 2, ask: "On what conditions?" Presses 2 to 4: three, each with a date. Press 5: why this is still one recommendation.</p><p>Options without a recommendation hand the analyst's job to the committee. Lab 4.4, step 1.</p></aside>
 </section>
 
 <section class="slide" id="numbers-intervals" data-lo="LO6" data-label="What we know">
-  <div class="kicker">Lab 4.4, step 2</div>
+  <div class="kicker">The evidence in the brief</div>
   <h2>Every number in the brief carries its interval, and traces to a cell</h2>
   <ul class="bullets">
-    <li>5.9 minutes saved per decision (95% interval 5.4 to 6.7), about 10%.</li>
-    <li>5.8 to 7.2 minutes across six reasonable specifications.</li>
-    <li>1.8 minutes smaller after the first eight weeks.</li>
-    <li>2.6 points more returns for individual applicants (0.1 to 5.2).</li>
-    <li>Net value next year: SAR -0.43 m to +0.50 m in 90% of years.</li>
+    <li class="frag" data-frag="a">5.9 minutes saved per decision (95% interval 5.4 to 6.7), about 10%.</li>
+    <li class="frag" data-frag="a">5.8 to 7.2 minutes across six reasonable specifications.</li>
+    <li class="frag" data-frag="a">1.8 minutes smaller after the first eight weeks.</li>
+    <li class="frag" data-frag="b">2.6 points more returns for individual applicants (0.1 to 5.2).</li>
+    <li class="frag" data-frag="c">Net value next year: SAR -0.43 m to +0.50 m in 90% of years.</li>
   </ul>
-  <aside class="notes"><p>The brief is generated from the notebook, so a re-run updates it. No number in the brief that a cell did not compute: that is also the AI policy for the lab.</p></aside>
+  <aside class="notes"><p>Press 1: the saving, its range over the analysis choices of Day 3, and its fade. Press 2: the harm. Press 3: the money.</p><p>The brief is generated from the notebook, so a re-run updates it. No number in the brief that a cell did not compute: that is also the AI policy for the lab. Lab 4.4, step 2.</p></aside>
 </section>
 
 <section class="slide" id="words-scale" data-lo="LO6" data-label="Plain words">
-  <div class="kicker">Lab 4.4, step 3</div>
+  <div class="kicker">Uncertainty in plain words</div>
   <h2>Say probabilities in words from one fixed scale</h2>
+  <p class="small frag" data-frag="a"><b>Scale:</b> almost certain 95%+, very likely 80%+, likely 60%+, about as likely as not 40%+, unlikely 20%+, very unlikely 5%+.</p>
   <table class="t small">
     <tr><th>Statement</th><th class="num">Probability</th><th>In words</th></tr>
-    <tr><td>The drafting assistant saves officer time</td><td class="num">100%</td><td>almost certain</td></tr>
-    <tr><td>Individual applicants get more returns</td><td class="num">98%</td><td>almost certain</td></tr>
-    <tr><td>A year pays back once the templates are fixed</td><td class="num">91%</td><td>very likely</td></tr>
-    <tr><td>A year pays back as it is</td><td class="num">53%</td><td>about as likely as not</td></tr>
-    <tr><td>The drafting assistant saves 40% of officer time</td><td class="num">0%</td><td>almost certainly not</td></tr>
+    <tr><td>The drafting assistant saves officer time</td><td class="num">100%</td><td class="frag" data-frag="b">almost certain</td></tr>
+    <tr><td>Individual applicants get more returns</td><td class="num">98%</td><td class="frag" data-frag="b">almost certain</td></tr>
+    <tr><td>A year pays back once the templates are fixed</td><td class="num">91%</td><td class="frag" data-frag="b">very likely</td></tr>
+    <tr><td>A year pays back as it is</td><td class="num">53%</td><td class="frag" data-frag="b">about as likely as not</td></tr>
+    <tr><td>The drafting assistant saves 40% of officer time</td><td class="num">0%</td><td class="frag" data-frag="b">almost certainly not</td></tr>
   </table>
-  <p class="small mt">Scale: almost certain 95%+, very likely 80%+, likely 60%+, about as likely as not 40%+, unlikely 20%+, very unlikely 5%+.</p>
-  <div class="callout tip mt"><b>Why it matters.</b> A fixed scale stops "likely" from meaning 55% in one paragraph and 90% in the next.</div>
-  <aside class="notes"><p>A fixed scale stops "likely" from meaning 55% in one paragraph and 90% in the next. Put the scale in the brief's appendix so the committee can check it.</p></aside>
+  <div class="callout tip mt frag" data-frag="c"><b>Why it matters.</b> A fixed scale stops "likely" from meaning 55% in one paragraph and 90% in the next.</div>
+  <aside class="notes"><p>Ask everyone to write one word or phrase for 91% and one for 53%, then compare with a neighbour: they will differ. Press 1: one scale for the whole brief. Let the room apply it to the five rows. Press 2: the words. Press 3: why.</p><p>Put the scale in the brief's appendix so the committee can check it. Lab 4.4, step 3.</p></aside>
 </section>
 
 <section class="slide" id="three-minutes" data-lo="LO6" data-label="Three minutes">
-  <div class="kicker">Lab 4.4, steps 4 and 5</div>
-  <h2>Three minutes: recommendation, three numbers, how sure, conditions, the ask</h2>
+  <div class="kicker">The spoken version</div>
+  <h2>Three minutes with the committee: what comes after the recommendation?</h2>
   <div class="flow">
     <div class="step c-teal"><b>Recommend</b>first sentence</div>
-    <div class="arrow">→</div>
-    <div class="step c-cyan"><b>Three numbers</b>time, harm, money</div>
-    <div class="arrow">→</div>
-    <div class="step c-amber"><b>How sure</b>in words</div>
-    <div class="arrow">→</div>
-    <div class="step c-coral"><b>Conditions</b>with dates</div>
-    <div class="arrow">→</div>
-    <div class="step c-purple"><b>The ask</b>what to decide today</div>
+    <div class="arrow frag" data-frag="a">→</div>
+    <div class="step c-cyan frag" data-frag="a"><b>Three numbers</b>time, harm, money</div>
+    <div class="arrow frag" data-frag="b">→</div>
+    <div class="step c-amber frag" data-frag="b"><b>How sure</b>in words</div>
+    <div class="arrow frag" data-frag="c">→</div>
+    <div class="step c-coral frag" data-frag="c"><b>Conditions</b>with dates</div>
+    <div class="arrow frag" data-frag="d">→</div>
+    <div class="step c-purple frag" data-frag="d"><b>The ask</b>what to decide today</div>
   </div>
   <p class="small mt">About 130 words a minute: at most 390 words. The model script has 307.</p>
-  <aside class="notes"><p>Rehearsal in pairs, with a timer: the partner checks four things (first sentence, the three numbers, words for probabilities, the ask), then they swap. Three minutes of rehearsal is short; the point is to hear it once aloud.</p></aside>
+  <aside class="notes"><p>Ask the heading; let the room propose an order. Presses 1 to 4: three numbers, how sure, conditions, the ask.</p><p>Rehearsal in pairs, with a timer: the partner checks four things (first sentence, the three numbers, words for probabilities, the ask), then they swap. Three minutes of rehearsal is short; the point is to hear it once aloud. Lab 4.4, steps 4 and 5.</p></aside>
 </section>
 
 <section class="slide" id="capstone-brief" data-lo="LO6" data-label="Capstone">
   <div class="kicker">The capstone</div>
   <h2>Pick one programme, fix the plan, then receive the data</h2>
   <div class="cols cols-3">
-    <div class="card c-teal"><h4>Drafting assistant</h4><p class="small mb0">A new seed of the phased rollout: estimate, sensitivity, value case.</p></div>
-    <div class="card c-cyan"><h4>Chatbot</h4><p class="small mb0">A new encouragement trial: complier effect and its value.</p></div>
-    <div class="card c-coral"><h4>Data-sharing platform</h4><p class="small mb0">Design the rollout, then analyse its first year.</p></div>
+    <div class="card c-teal frag" data-frag="a"><h4>Drafting assistant</h4><p class="small mb0">A new seed of the phased rollout: estimate, sensitivity, value case.</p></div>
+    <div class="card c-cyan frag" data-frag="b"><h4>Chatbot</h4><p class="small mb0">A new encouragement trial: complier effect and its value.</p></div>
+    <div class="card c-coral frag" data-frag="c"><h4>Data-sharing platform</h4><p class="small mb0">Design the rollout, then analyse its first year.</p></div>
   </div>
-  <p class="small mt">The starter releases the data only after it finds your plan file, and prints its fingerprint. The fingerprint changes if the plan changes. An anonymised programme from your employer is possible with the trainer's approval.</p>
-  <aside class="notes"><p>Show labs/capstone/README.md. The plan comes first, as on Day 2: the fingerprint and date prove it was fixed before the data. The briefing is ten minutes with questions; the panel picks one estimate to re-run live.</p></aside>
+  <p class="small mt frag" data-frag="d">The starter releases the data only after it finds your plan file, and prints its fingerprint. The fingerprint changes if the plan changes. An anonymised programme from your employer is possible with the trainer's approval.</p>
+  <aside class="notes"><p>Presses 1 to 3: the three choices. Press 4: the rule. Show labs/capstone/README.md.</p><p>The plan comes first, as on Day 2: the fingerprint and date prove it was fixed before the data. The briefing is ten minutes with questions; the panel picks one estimate to re-run live.</p></aside>
 </section>
 
 <section class="slide" id="check-words" data-lo="LO6">
@@ -395,11 +395,11 @@ net = benefit - returns - 1_630_000</code></pre>
   <div class="kicker">Day 4 in three lines</div>
   <h2>From estimate to decision</h2>
   <div class="cols cols-3">
-    <div class="card c-teal"><h4>Value as odds</h4><p class="small mb0">A distribution of net value, and the chance it pays back.</p></div>
-    <div class="card c-coral"><h4>Read reports by flaw</h4><p class="small mb0">Code each claim, re-run the ones the decision depends on.</p></div>
-    <div class="card c-purple"><h4>One recommendation</h4><p class="small mb0">With conditions on dates, and uncertainty in words.</p></div>
+    <div class="card c-teal frag" data-frag="a"><h4>Value as odds</h4><p class="small mb0">A distribution of net value, and the chance it pays back.</p></div>
+    <div class="card c-coral frag" data-frag="b"><h4>Read reports by flaw</h4><p class="small mb0">Code each claim, re-run the ones the decision depends on.</p></div>
+    <div class="card c-purple frag" data-frag="c"><h4>One recommendation</h4><p class="small mb0">With conditions on dates, and uncertainty in words.</p></div>
   </div>
-  <aside class="notes"><p>Go back to the two lift sentences on the board from this morning. Ask the room how they would rewrite them now.</p></aside>
+  <aside class="notes"><p>Presses 1 to 3: the day in three cards. Then go back to the two lift sentences on the board from this morning. Ask the room how they would rewrite them now.</p></aside>
 </section>
 
 <section class="slide dark" id="next" data-label="Next">

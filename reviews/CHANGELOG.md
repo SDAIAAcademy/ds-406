@@ -1,5 +1,18 @@
 # Changes
 
+## 2027.3.0 (2026-12-20)
+
+Source: the Academy's teaching standard on pacing. The topics, outcomes, data, answer keys and measured numbers are unchanged.
+
+- New slides on Day 1: the course map, and "What this course assumes", a one-slide refresher of four ideas, so the course stands alone.
+- Terms are introduced where the room first meets them, in the order problem, name, definition; the list is in `course.json` (`terms`). Ideas from other courses are recalled in one line on the slide that needs them.
+- Slides reveal their points in speaking order, with the answer last. The notes say what each press shows and which question to ask before it.
+- Headings, kickers and breadcrumbs no longer give away a result that the notes ask the room to predict.
+- Day 1, session 1: `vague-claim` now comes before `estimand-parts`, and `adoption-framework` after it.
+- Checkpoints: two explanations of wrong options reworded (`check-measures`, `check-selection`) so they do not use a later result or term. Keys unchanged.
+- Corrected in the notes of `one-cohort`: an office serves as a control until its own training week begins, as the code does.
+- Labs 2.1 and 3.2: three sentences no longer presume another course. No code changed.
+
 ## 2027.2.2 (2026-12-15)
 
 - Day 3, session 4: the notes of `novelty` open with one recall line citing DS-302 for the novelty effect (a lift that fades, read by week since first exposure); the slide is unchanged. DS-302 is already a prerequisite.

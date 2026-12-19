@@ -10,7 +10,7 @@
 # The data-sharing platform is installed office by office, and every office must have it
 # within a year. That rule decides which designs are possible before any power is computed. You choose
 # the unit that is randomised, read the intraclass correlation from eight weeks before the rollout,
-# apply DS-205's design effect to it, and compare what a year-long parallel trial and a half-year
+# apply the design effect to it, and compare what a year-long parallel trial and a half-year
 # waitlist can detect.
 #
 # **AI policy: AI-tutor.** It may explain the formulas; the choice of unit and design is yours.
@@ -129,7 +129,7 @@ U.check(0.05 < ICC < 0.25, "about a tenth of the variance lies between offices")
 #
 # ## 3 · Recall: the design effect, and what 12 offices against 12 detect (7')
 #
-# DS-205 gave the design effect, DE = 1 + (m - 1) ICC, for m units per cluster: the variance of a mean
+# The design effect is DE = 1 + (m - 1) ICC, for m units per cluster: the variance of a mean
 # is multiplied by DE, so N units are worth N / DE independent ones. It is given below. Apply it to one
 # year of applications that need other agencies' records: `m` is the mean per office per week in the data, times 48 weeks.
 

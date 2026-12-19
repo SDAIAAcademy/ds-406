@@ -9,7 +9,7 @@
 #
 # The permit-decision drafting assistant reached offices in four waves. Each wave can be compared with the offices that had not
 # adopted yet, before and after its go-live: a difference in differences per cohort and week (a
-# group-time effect, in the manner of Callaway and Sant'Anna). DS-303 taught the estimator; here you
+# group-time effect, in the manner of Callaway and Sant'Anna). The estimator is supplied; here you
 # apply it to a rollout and make the choices it forces: the controls, the base window around the
 # training week, the horizon and the weights. You audit the helper on one wave by hand, aggregate all
 # waves by size with a bootstrap interval, read the event study, and write the result for the committee.
