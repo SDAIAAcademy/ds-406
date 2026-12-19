@@ -303,7 +303,7 @@ IV2SLS.from_formula(
 
 <section class="slide" id="who-compliers" data-lo="LO2" data-label="About whom">
   <div class="kicker">Reading the estimate</div>
-  <h2>Whom does the -6.3 speak for?</h2>
+  <h2>The -6.3 is about the 22% who were moved. How do the others split?</h2>
   <div class="bars">
     <div class="row"><span><dfn data-term="always-taker">Always-takers</dfn>: use it anyway</span><div class="bar c-teal frag" data-frag="a" style="--w:8%"></div><span class="val frag" data-frag="a">8%</span></div>
     <div class="row"><span>Compliers: use it when texted</span><div class="bar c-coral" style="--w:22%"></div><span class="val">22%</span></div>
@@ -408,7 +408,10 @@ IV2SLS.from_formula(
 U.fingerprint(text)     # SHA-256
 # 3fd0deaffffda276dbfc0cc06f4ef488265fd2d116370e6c5ce9acc91c384f5a</code></pre>
   </div>
-  <pre class="code mt-s frag" data-frag="b" data-file="One word of the plan changed"><code class="language-python"># e169db1ea43b1e4f6ec4d255ad13151ee84060f6f9cbc6765cebc65e92eb9f54</code></pre>
+  <div class="mt-s frag" data-frag="b">
+    <p class="small">One word of the plan changed:</p>
+    <pre class="code" data-file="Lab 2.4"><code class="language-python"># e169db1ea43b1e4f6ec4d255ad13151ee84060f6f9cbc6765cebc65e92eb9f54</code></pre>
+  </div>
   <div class="callout warn mt frag" data-frag="c"><b>Record it where nobody can edit it.</b> In the capstone, your plan is fingerprinted and dated before the starter releases your data.</div>
   <aside class="notes"><p>Ask the heading; people suggest emails, dates, signatures. Press 1: a fingerprint. Before press 2, ask: "I change one word of the plan. How much of the code changes?" Press 2: all of it.</p><p>Press 3: where to keep it. The fingerprint proves the plan has not changed since it was recorded; the date proves when. A commit in a public repository, a signed email to the committee, or the minutes do both. In the capstone, the starter refuses to release data without a plan file and prints the fingerprint it saw. Lab 2.4, step 5.</p></aside>
 </section>
