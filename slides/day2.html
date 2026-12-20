@@ -193,8 +193,8 @@ b = (xd * yd).sum() / (xd ** 2).sum()
 score = (xd * (yd - b * xd)).sum(axis=1)  # one score per office
 se = sqrt(k / (k - 1) * (score ** 2).sum()) / (xd ** 2).sum()</code></pre>
   <div class="callout tip mt frag" data-frag="a"><b>Standard errors <dfn data-term="clustered by office|clustered standard error">clustered by office</dfn>.</b> The weeks of one office resemble each other, so each office counts once.</div>
-  <div class="callout note mt-s frag" data-frag="b"><b>Few clusters.</b> Use the t distribution with 23 degrees of freedom, not the normal.</div>
-  <aside class="notes"><p>Read the first two lines: they are the estimate. Ask: "Line 3 sums over an office's weeks. Why not use every office-week on its own?" Press 1: they are not independent.</p><p>Press 2: with 24 clusters the normal critical value makes intervals too narrow; the lab checks how often the analysis finds an effect when there is none.</p><p>With a balanced panel, two-way demeaning is exactly the regression with office and week dummies.</p></aside>
+  <div class="callout note mt-s frag" data-frag="b"><b>Only 24 offices.</b> With so few, make the intervals slightly wider: use the t distribution with 23 degrees of freedom, one fewer than the offices.</div>
+  <aside class="notes"><p>Read the first two lines: they are the estimate. Ask: "Line 3 sums over an office's weeks. Why not use every office-week on its own?" This recalls the design effect of Session 1. Press 1: they are not independent.</p><p>Press 2: with 24 clusters the normal critical value makes intervals too narrow; the lab checks how often the analysis finds an effect when there is none.</p><p>With a balanced panel, two-way demeaning is exactly the regression with office and week dummies.</p></aside>
 </section>
 
 <section class="slide" id="wedge-power" data-lo="LO2" data-label="Two designs">
@@ -206,7 +206,7 @@ se = sqrt(k / (k - 1) * (score ** 2).sum()) / (xd ** 2).sum()</code></pre>
     <div class="row frag" data-frag="c"><span>Wedge with no true effect: <dfn data-term="false positive">false positives</dfn></span><div class="bar c-navy" style="--w:6%"></div><span class="val">0.056</span></div>
   </div>
   <p class="small mt">0.7 days is the smallest effect the platform's owner would act on.</p>
-  <aside class="notes"><p>Everyone writes two numbers between 0 and 1. Press 1: the parallel trial, 32% power. Press 2: the wedge, 90%.</p><p>Before press 3, ask: "The wedge finds effects easily. How would you check that it does not invent them?" Press 3: simulate with no effect; it finds one in 5.6% of trials, close to the 5% we accept.</p><p>The wedge wins here because most of the stable variation is between offices and the wedge compares each office with itself many times. It is not a general law: with little between-office variation and strong time trends, a parallel design can win. Lab 2.2, steps 3 and 4, full mode.</p></aside>
+  <aside class="notes"><p>Everyone writes two numbers between 0 and 1. Press 1: the parallel trial, 32% power. Press 2: the wedge, 90%.</p><p>If someone compares this with Session 1: there, 12 offices against 12 could only find 2.38 days, which would give power of about 0.13 for 0.7 days. That calculation compares plain means. Here the parallel trial also has four baseline weeks and the same office and week effects as the wedge, so it does better. Both numbers are right.</p><p>Before press 3, ask: "The wedge finds effects easily. How would you check that it does not invent them?" Press 3: simulate with no effect; it finds one in 5.6% of trials, close to the 5% we accept.</p><p>The wedge wins here because most of the stable variation is between offices and the wedge compares each office with itself many times. It is not a general law: with little between-office variation and strong time trends, a parallel design can win. Lab 2.2, steps 3 and 4, full mode.</p></aside>
 </section>
 
 <section class="slide" id="wedge-risk" data-lo="LO2" data-label="The price">
@@ -266,10 +266,10 @@ se = sqrt(k / (k - 1) * (score ** 2).sum()) / (xd ** 2).sum()</code></pre>
     <ul class="bullets small">
       <li class="frag">Applicants who open a chatbot before applying also read the requirements.</li>
       <li class="frag">That difference exists without the chatbot.</li>
-      <li class="frag">Most of the 15.5 points is who they are, not what the chatbot did.</li>
+      <li class="frag">About half of the 15.5 points is who they are, not what the chatbot did.</li>
     </ul>
   </div>
-  <aside class="notes"><p>Ask the room to describe an applicant who opens a chatbot before applying, and one who does not. Press 1: careful people. Press 2: careful with or without it. Press 3: so most of the gap is not the chatbot's.</p><p>Keep this number on the board and compare it with the trial's answer in a few minutes. Day 3 meets the same problem with offices. Lab 2.3, step 1.</p></aside>
+  <aside class="notes"><p>Ask the room to describe an applicant who opens a chatbot before applying, and one who does not. Press 1: careful people. Press 2: careful with or without it. Press 3: so about half of the gap is not the chatbot's. For you, not yet for the room: the planted effect is 8.0 points, so 7.5 of the 15.5 are who they are.</p><p>Keep this number on the board and compare it with the trial's answer in a few minutes. Day 3 meets the same problem with offices. Lab 2.3, step 1.</p></aside>
 </section>
 
 <section class="slide" id="itt-first-stage" data-lo="LO2" data-label="Texted or not">
@@ -281,7 +281,7 @@ se = sqrt(k / (k - 1) * (score ** 2).sum()) / (xd ** 2).sum()</code></pre>
     <tr><td>Returned as incomplete</td><td class="num">-</td><td class="num">-</td><td class="num frag" data-frag="b">-1.39 points (standard error 0.62)</td></tr>
   </table>
   <div class="callout note mt frag" data-frag="c"><b>Two names.</b> The take-up that the message caused is the <dfn>first stage</dfn>. The effect on everyone texted, whether they used the chatbot or not, is the <dfn data-term="intention to treat|ITT">intention to treat</dfn> effect (ITT).</div>
-  <aside class="notes"><p>Without the text, 8.1% use the chatbot. Ask for a guess at the share among those texted. Press 1: 30.3%, so the message moved 22.2 points.</p><p>Before press 2, ask: "70% of those texted never opened it. Will their applications show any change on average?" Press 2: 1.39 points fewer incomplete, over everyone. Press 3: the names.</p><p>Both numbers are unbiased because the message was randomised. Depth on analysing as assigned is in DS-205. Lab 2.3, steps 2 and 3.</p></aside>
+  <aside class="notes"><p>Without the text, 8.1% use the chatbot. Ask for a guess at the share among those texted. Press 1: 30.3%, so the message moved 22.2 points.</p><p>Before press 2, ask: "Most of those texted never opened it. Will there be any change on average over everyone texted?" Press 2: 1.39 points fewer incomplete, over everyone. Press 3: the names.</p><p>Both numbers are unbiased because the message was randomised. Depth on analysing as assigned is in DS-205. Lab 2.3, steps 2 and 3.</p></aside>
 </section>
 
 <section class="slide" id="wald" data-lo="LO2" data-label="Those it moved">
@@ -321,7 +321,7 @@ IV2SLS.from_formula(
     <div class="opts">
       <div class="opt" data-why="Answers a different population: the applicants the message moves, not all applicants texted">The complier effect, -6.3 points</div>
       <div class="opt" data-ok>The intention-to-treat effect, -1.4 points</div>
-      <div class="opt" data-why="Keeps the selection bias of comparing applicants who chose to use the chatbot">Users against non-users, -15.5 points</div>
+      <div class="opt" data-why="Compares applicants who chose the chatbot with those who did not, and the two differ anyway">Users against non-users, -15.5 points</div>
       <div class="opt" data-why="Treats take-up as the outcome, when the question is about incomplete applications">The first stage, +22 points of take-up</div>
     </div>
     <div class="callout tip why"><b>Why.</b> His decision is to send the message to everyone, so the effect averaged over everyone texted, including those who ignore it, is the answer.</div>
@@ -357,7 +357,7 @@ IV2SLS.from_formula(
     <tr><td>Primary outcome</td><td class="frag" data-frag="a">days from complete application to signed decision, averaged per office-week; withdrawals counted separately</td></tr>
     <tr><td>Secondary</td><td class="frag" data-frag="b">handling minutes; returns by group; share of applicants asked for a record</td></tr>
     <tr><td>Design</td><td class="frag" data-frag="c">stepped wedge, order drawn with a published seed before week 1</td></tr>
-    <tr><td>Analysis</td><td class="frag" data-frag="c">office and week effects, clustered by office, t on 23 degrees of freedom</td></tr>
+    <tr><td>Analysis</td><td class="frag" data-frag="c">office and week effects, clustered by office, t distribution (23 degrees of freedom)</td></tr>
     <tr><td>Power</td><td class="frag" data-frag="c">0.90 for 0.7 days, 1,000 simulated trials</td></tr>
   </table>
   <aside class="notes"><p>Ask: "We write 'days to decision'. Where could two analysts differ?" Collect answers. Press 1: when the clock starts, when it stops, and what happens to withdrawals. "Complete application" and "withdrawals" are the two words most often left undefined; each can move the number by itself.</p><p>Press 2: secondary outcomes are listed and labelled, never promoted later. Press 3: the rest comes from Session 2. Lab 2.4, step 1.</p></aside>
@@ -440,7 +440,7 @@ U.fingerprint(text)     # SHA-256
   <div class="kicker">Day 2 in three lines</div>
   <h2>Design before the rollout</h2>
   <div class="cols cols-3">
-    <div class="card c-teal frag" data-frag="a"><h4>Unit and clusters</h4><p class="small mb0">Randomise offices; power comes from the number of offices and their own baselines.</p></div>
+    <div class="card c-teal frag" data-frag="a"><h4>Unit and sample</h4><p class="small mb0">Randomise offices; power comes from the number of offices and their own baselines.</p></div>
     <div class="card c-coral frag" data-frag="b"><h4>Wedge or encouragement</h4><p class="small mb0">Randomise the order when all must get it; the invitation when use cannot be forced.</p></div>
     <div class="card c-purple frag" data-frag="c"><h4>Fixed in advance</h4><p class="small mb0">Outcome, analysis, decision rule, data terms and notice, fingerprinted.</p></div>
   </div>
