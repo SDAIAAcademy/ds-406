@@ -80,7 +80,8 @@ print(DASH.to_string())
 U.check(int(DASH.loc["drafts_generated"].iloc[1]) > int(DASH.loc["drafts_generated"].iloc[0]), "drafts grew in the second half")
 
 # %% [markdown]
-# Every count grows because more offices adopted. That is all they can show.
+# Four of the five counts grow because more offices adopted; training hours fall because most offices
+# had trained already. That is all they can show.
 #
 # ## 2 · Speed (6')
 #
@@ -174,7 +175,7 @@ U.keep("d1_2_cost", COST)
 print(f"cost of 100 decisions: week 1 SAR {COST.iloc[0]:,.0f}, week 52 SAR {COST.iloc[-1]:,.0f}")
 share_rework = (pan.rework.sum() / pan.decisions.sum() * RETURN_SAR) / (COST.mean() / 100)
 print(f"rework is {100 * share_rework:.1f}% of the cost of a decision")
-U.check(10_000 < COST.mean() < 20_000, "about SAR 14,000 per 100 decisions")
+U.check(10_000 < COST.mean() < 20_000, "about SAR 15,000 per 100 decisions over the year")
 
 # %% [markdown]
 # ## 5 · The measure table (5')

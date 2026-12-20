@@ -25,9 +25,9 @@ was planted and why.
 | Lab | Key results |
 |---|---|
 | 1.1 | five claims C1 to C5; logic model with five levels; no activity count among outcomes |
-| 1.2 | drafts tripled in the second half; individual applicants' returns 10.5% before, 13.0% with the drafting assistant |
+| 1.2 | drafts tripled in the second half; individual applicants' returns 10.5% without the drafting assistant, 13.0% with it |
 | 1.3 | percent agreement 0.72; Cohen's kappa 0.44; weighted kappa 0.52; blind gap +0.5 (permutation p about 0.05); manager +0.8 |
-| 1.4 | reported 18.0 minutes saved; measured about 6 to 9 by office; the gap is larger in volunteer offices (13.1 against 9.4) |
+| 1.4 | reported 18.0 minutes saved; measured about 6 to 10 by office; the gap is larger in volunteer offices (13.1 against 9.4) |
 | 2.1 | ICC 0.109 (0.055 to 0.143); design effect 105; 22,932 applications worth 219; MDE 2.38 days (0.23 ignoring clustering) |
 | 2.2 | one trial -0.66 (se 0.19); power 0.90 for -0.7 days with six steps; false positives 0.056; parallel 12 and 12: power 0.32 |
 | 2.3 | users minus non-users -15.5 points; ITT -1.39 (se 0.62); first stage 22.2 points; complier effect -6.3 (-11.7 to -0.8) |
@@ -39,7 +39,7 @@ was planted and why.
 | 4.1 | 140,511 decisions; use 77%; fixed cost SAR 1.63 m; net median SAR +0.02 m (90%: -0.43 to +0.50 m); P(break even) 53%, 91% with templates fixed; use for 50%: 76%, for 80%: 87% |
 | 4.2 | -10% against -40%; individual +2.6 points; 53%; 77%; weeks 49 to 52: observed 47.4, without the drafting assistant 51.8 |
 | 4.3 | main flaws R1 before-after, R2 self-report, R3 activity, R4 unblinded, R5 self-report, R6 selection, R7 extrapolation; R1 and R4 partly, the rest unsupported; R1 re-run -16%; R4 blind +0.5 |
-| 4.4 | recommendation: continue with conditions; three-minute script 307 words |
+| 4.4 | recommendation: continue with conditions; three-minute script 306 words |
 
 Why the main Day 3 interval misses the truth: the planted spillover improves the not-yet offices
 used as controls. Lab 3.4's correction moves the estimate onto the truth. Two-way fixed effects
@@ -62,4 +62,5 @@ uv run python capstone/starter.py --programme drafting --seed 1234 --truth
 
 Check in each repository that the commit adding `plan.md` precedes the commit adding
 `data/RELEASE.md`, and that the fingerprint in `RELEASE.md` matches the committed plan
-(`sha256sum plan.md`). A changed plan is acceptable when the change log says what changed and why.
+(`tr -d '\r' < plan.md | sha256sum`; the starter hashes the text with Unix line endings, so a plan
+saved with Windows line endings fails a plain `sha256sum plan.md`). A changed plan is acceptable when the change log says what changed and why.

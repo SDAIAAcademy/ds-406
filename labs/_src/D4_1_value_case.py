@@ -169,8 +169,8 @@ U.show(fig, "d4_1_value_case.png")
 U.check(summary["lo90"] < 0 < summary["hi90"], "the 90% range of net value spans zero")
 
 # %% [markdown]
-# Nowhere near SAR 6 million, nor 3.4. Whether the drafting assistant pays for itself depends mostly on how much of
-# the saved time goes to other work, and on use.
+# Nowhere near SAR 6 million, nor 3.4. Whether the drafting assistant pays for itself depends on how much of
+# the saved time goes to other work, on the returns of individual applicants, and on use.
 #
 # ## 3 · The probability of breaking even (5')
 #

@@ -3,7 +3,7 @@
   "engine": "1",
   "id": "ds-406",
   "code": "DS-406",
-  "version": "2027.3.0",
+  "version": "2027.3.1",
   "lang": "en",
   "title": {
     "en": "Measuring the Impact of Data and AI Programmes",
@@ -472,7 +472,7 @@
             "id": "3.2",
             "title": "The drafting assistant's phased rollout, read for the committee",
             "minutes": 25,
-            "summary": "Apply the staggered estimator to the drafting assistant's four waves: audit one wave by hand, aggregate by wave size with a bootstrap interval, read the event study, and write the result in three sentences.",
+            "summary": "Apply the staggered estimator to the drafting assistant's four waves: audit one wave by hand, aggregate all waves with a bootstrap interval, read the event study, and write the result in three sentences.",
             "href": "D3_2_staggered_rollout.ipynb",
             "steps": [
               {
@@ -484,7 +484,7 @@
                 "minutes": 6
               },
               {
-                "text": "All waves, weighted by size, with a bootstrap interval",
+                "text": "All waves, each office-week counted once, with a bootstrap interval",
                 "minutes": 6
               },
               {

@@ -147,8 +147,8 @@ U.check(HARMED == ["individual"] and ALL_REWORK["lo"] < 0 < ALL_REWORK["hi"], "n
 #
 # ## 4 · An honest subgroup table (6')
 #
-# You looked at 3 sizes, 4 regions and 3 groups, for two outcomes: 20 intervals. At 95%, about one
-# of 20 intervals misses by chance. The individual finding was expected from Day 1 (the raw return
+# You looked at 3 sizes, 4 regions and 3 groups for minutes, and 3 groups for returns: 13 intervals.
+# At 95%, about one interval in 20 misses by chance. The individual finding was expected from Day 1 (the raw return
 # rates, the rubric's template problem) and is large; a lone region that "differs" is not evidence.
 #
 # ✏️ **Exercise** · Build `TABLE`: every subgroup estimate in one DataFrame with columns `outcome`,

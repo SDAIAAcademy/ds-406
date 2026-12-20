@@ -1,5 +1,15 @@
 # Changes
 
+## 2027.3.1 (2026-12-20)
+
+Source: a check of every figure against the labs' full-mode runs. The data, lab computations, results, answer keys and outcomes are unchanged.
+
+- Reasons corrected beside figures that were right: the last 0.7 minutes in `before-after` and `two-biases` are mostly weighting, not noise; in `time-entangled` the simple comparison misses because slower offices have more weeks with the data-sharing platform, not because of the season; the overall estimate in `rollout-choices` counts each office-week once, not each wave by its size; the gap in `counterfactual` is smaller because three offices never had the drafting assistant and the effect has faded. Labs 2.2, 3.1 and 3.2 say the same.
+- Other slides: satisfaction, not logins, comes from volunteers (`vendor-dashboard`); the model script has 306 words (`three-minutes`).
+- Trainer notes: the width of the kappa interval at 40 cases is 0.4 (`sample-size-kappa`); the early effect is about 8 minutes (`gap-result`); extra returns are a small part of the time saved for the whole authority (`rework-cost`); never-treated controls do not widen the interval (`check-staggered`); the brief carries 5.8 to 7.2 minutes (`sensitivity-table`); the value case uses the overall estimate (`novelty`).
+- Lab text: four of five counts grow and the cost is about SAR 15,000 (Lab 1.2); ten times, not four (Lab 2.1); 13 intervals, not 20 (Lab 3.3); the range in the brief and the input of Lab 4.1 (Lab 3.4); what the value case depends on (Lab 4.1); the pilot offices were 7 minutes faster than the offices R6 compares them with, not 13 (Lab 4.3, with its stored text).
+- Answer key: rows 1.2, 1.4 and 4.4, and a fingerprint check that also works for a plan saved with Windows line endings.
+
 ## 2027.3.0 (2026-12-20)
 
 Source: the Academy's teaching standard on pacing. The topics, outcomes, data, answer keys and measured numbers are unchanged.

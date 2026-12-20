@@ -139,8 +139,10 @@ print(f"treated weeks minus untreated weeks, ignoring time: {naive:.2f} days")
 U.check(abs(ONE[0] - EFFECT) < 3 * ONE[1], "the estimate is within three standard errors of the truth")
 
 # %% [markdown]
-# 🔍 **Look at** the naive difference. Treated weeks are later weeks, and later weeks include the
-# summer: in a stepped wedge, time and treatment are entangled, so the week effects are not optional.
+# 🔍 **Look at** the naive difference. In this draw the slower offices have more weeks with the
+# data-sharing platform, and that hides about 0.25 days of the effect; office effects remove it. The
+# summer moves it by only 0.04 days here. But treated weeks are later weeks: in a stepped wedge, time
+# and treatment are entangled, so the week effects are not optional.
 #
 # ## 3 · Power (8')
 #

@@ -195,8 +195,8 @@ U.check((staggered.hi < 0).all(), "every staggered specification finds a reducti
 
 # %% [markdown]
 # Read the table for the decision, not for the decimals: in every specification the drafting assistant saves between
-# about 5 and 8 minutes a decision, nowhere near 40%. The range of the rows is the honest uncertainty
-# the brief carries, wider than any single interval.
+# about 5 and 8 minutes a decision, nowhere near 40%. The brief carries the range of the six
+# staggered rows, 5.8 to 7.2, beside the interval of the main estimate.
 #
 # ## ✱ Stretch · The last cohort alone
 #
@@ -213,5 +213,5 @@ U.check((staggered.hi < 0).all(), "every staggered specification finds a reducti
 # 3. What is a sensitivity table for? <details><summary>Answer</summary>To show whether the decision
 #    depends on one modelling choice; a robust finding survives every reasonable row.</details>
 #
-# **Carry forward.** `artifacts/sensitivity_table.csv` completes LO3's evidence; Lab 4.1 uses the late
-# weeks' effect.
+# **Carry forward.** `artifacts/sensitivity_table.csv` completes LO3's evidence; Lab 4.1 uses the draws
+# of the overall effect from Lab 3.2, about -5.9, close to the late weeks' -6.0.

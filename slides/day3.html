@@ -76,7 +76,7 @@
     </ul>
     <div class="card c-coral frag" data-frag="c"><h4>Shared <dfn data-term="drift|shared drift">drift</dfn></h4><p class="small mb0">A change that every office shares. Offices never on the drafting assistant went from 66.7 minutes in weeks 1 to 4 to 59.6 in weeks 49 to 52: the case system matures for everyone.</p></div>
   </div>
-  <aside class="notes"><p>Comparing offices with themselves removes the head start. Ask the heading. Press 1: offices without the tool got faster too. Press 2: subtract that; the gap that remains is noise, from five offices. The rounded figures give 8.2; unrounded, the difference is 8.29.</p><p>Before press 3, ask: "1.3 minutes is small. Would it stay small over a whole year?" Press 3: no; over a year the shared change is as large as the drafting assistant's effect. Lab 3.1, step 3.</p></aside>
+  <aside class="notes"><p>Comparing offices with themselves removes the head start. Ask the heading. Press 1: offices without the tool got faster too. Press 2: subtract that. Most of the 0.7 minutes that remain come from weighting: the estimate counts each decision once, the truth each office-week once. Weighted by decisions, the truth is -8.5. The rounded figures give 8.2; unrounded, the difference is 8.29.</p><p>Before press 3, ask: "1.3 minutes is small. Would it stay small over a whole year?" Press 3: no; over a year the shared change is as large as the drafting assistant's effect. Lab 3.1, step 3.</p></aside>
 </section>
 
 <section class="slide" id="two-biases" data-lo="LO3" data-label="Three comparisons">
@@ -86,10 +86,10 @@
     <tr><th>Comparison</th><th class="num">Estimate</th><th class="num">Truth</th><th class="num">Bias</th><th>Source</th></tr>
     <tr><td>Adopters against non-adopters, weeks 27-30</td><td class="num">-13.3</td><td class="num">-7.8</td><td class="num frag" data-frag="a">-5.6</td><td class="frag" data-frag="a">selection</td></tr>
     <tr><td>Pilot before-after, weeks 12-17</td><td class="num">-9.5</td><td class="num">-9.0</td><td class="num frag" data-frag="a">-0.6</td><td class="frag" data-frag="a">shared drift</td></tr>
-    <tr><td>Before-after minus the untreated offices' change</td><td class="num">-8.3</td><td class="num">-9.0</td><td class="num frag" data-frag="a">+0.7</td><td class="frag" data-frag="a">noise</td></tr>
+    <tr><td>Before-after minus the untreated offices' change</td><td class="num">-8.3</td><td class="num">-9.0</td><td class="num frag" data-frag="a">+0.7</td><td class="frag" data-frag="a">mostly weighting</td></tr>
   </table>
   <div class="callout tip mt frag" data-frag="b"><b>Hold two things fixed:</b> each office's own level, and each week's shared change.</div>
-  <aside class="notes"><p>Press 1: the bias of each comparison and where it comes from. The first two biases have a cause that more data would not cure; the third is noise. The bias is computed before rounding (5.56 and 0.58), so subtracting the columns can miss by 0.1.</p><p>Before press 2, ask: "An estimator must remove both causes. What must it hold fixed?" This recalls the office and week effects of Day 2. Press 2: two things.</p><p>The estimator of Session 2 does the last row for every wave and every week, with the offices not yet treated as the comparison. The vendor's report uses rows one and two. Lab 3.1, step 4.</p></aside>
+  <aside class="notes"><p>Press 1: the bias of each comparison and where it comes from. The first two biases have a cause that more data would not cure; the third is mostly weighting. The pilot estimates count each decision once, the truth counts each office-week once; weighted by decisions, the truth is -8.5 and the last bias is +0.2. The bias is computed before rounding (5.56 and 0.58), so subtracting the columns can miss by 0.1.</p><p>Before press 2, ask: "An estimator must remove both causes. What must it hold fixed?" This recalls the office and week effects of Day 2. Press 2: two things.</p><p>The estimator of Session 2 does the last row for every wave and every week, with the offices not yet treated as the comparison. The vendor's report uses rows one and two. Lab 3.1, step 4.</p></aside>
 </section>
 
 <section class="slide" id="what-hold-fixed" data-lo="LO3" data-label="What remains">
@@ -212,10 +212,10 @@ effect_gt = d_t - d_c       # wave 18, weeks 18-25: -8.28 minutes</code></pre>
     <tr><td>Controls</td><td class="frag" data-frag="a">offices not yet treated, nor training</td><td class="frag" data-frag="a">more offices than never-treated alone</td></tr>
     <tr><td>Base window</td><td class="frag" data-frag="a">four weeks before the training week</td><td class="frag" data-frag="a">training slowed officers down</td></tr>
     <tr><td>Horizon</td><td class="frag" data-frag="b">only weeks with untreated controls left</td><td class="frag" data-frag="b">from week 39, only the three not-yet offices remain</td></tr>
-    <tr><td>Weights</td><td class="frag" data-frag="c">waves by their size</td><td class="frag" data-frag="c">the committee decides for all offices</td></tr>
+    <tr><td>Weights</td><td class="frag" data-frag="c">each office-week after go-live once</td><td class="frag" data-frag="c">the average over the rollout so far</td></tr>
   </table>
   <div class="callout tip mt frag" data-frag="d"><b>Write them down before you run it.</b> Each one changes the number.</div>
-  <aside class="notes"><p>Press 1: the two choices we have already made. Before press 2, ask: "Why not follow the effect to week 52 for every wave?" Press 2: late weeks rest on three offices; the event study's band widens there.</p><p>Before press 3, ask: "Four waves of 5, 6, 6 and 4 offices. Does each wave count the same, and why?" Press 3: by size. That answers "what did the programme do per decision"; equal weights answer a question nobody asked. Press 4: when to decide.</p><p>The table at the end of Session 4 varies the first two.</p></aside>
+  <aside class="notes"><p>Press 1: the two choices we have already made. Before press 2, ask: "Why not follow the effect to week 52 for every wave?" Press 2: late weeks rest on three offices; the event study's band widens there.</p><p>Before press 3, ask: "Four waves of 5, 6, 6 and 4 offices. Does each wave count the same, and why?" Press 3: no. Each office-week counts once, so larger and earlier waves count more: 34%, 33%, 25% and 8%. That answers "what did the programme do in an average office-week so far"; equal weights answer a question nobody asked. Weighted by the number of offices alone, the waves give -6.1. Press 4: when to decide.</p><p>The table at the end of Session 4 varies the first two.</p></aside>
 </section>
 
 <section class="slide" id="committee-sentence" data-lo="LO3" data-label="For the committee">
@@ -239,7 +239,7 @@ effect_gt = d_t - d_c       # wave 18, weeks 18-25: -8.28 minutes</code></pre>
     </div>
     <div class="callout tip why"><b>Why.</b> A control must be untreated at both ends of the comparison; the week-40 wave and the three not-yet offices are, the earlier waves are not.</div>
   </div>
-  <aside class="notes"><p>Answer: C. D is valid but wasteful: the stretch shows it widens the interval. A is what two-way fixed effects implicitly does.</p></aside>
+  <aside class="notes"><p>Answer: C. D is valid but wasteful: it leaves three offices where seven can serve. The stretch of Lab 3.2 shows that here it changes the estimate and its interval little. A is what two-way fixed effects implicitly does.</p></aside>
 </section>
 
 <section class="slide lab" id="lab-3-2" data-auto="lab" data-lab="3.2">
@@ -353,7 +353,7 @@ effect_gt = d_t - d_c       # wave 18, weeks 18-25: -8.28 minutes</code></pre>
     <div class="stat frag" data-frag="b"><div class="big">+1.4 to +2.1</div><div class="lbl">95% interval of the change, about 1.8 minutes</div></div>
   </div>
   <div class="callout recap mt frag" data-frag="c"><b>Recap.</b> A gain that comes from being new, and fades, is a <dfn data-term="novelty effect|novelty">novelty effect</dfn>.</div>
-  <aside class="notes"><p>The event study showed a fade; ask for a number. Press 1: 6.0 minutes last. Press 2: the change is clear of zero.</p><p>Before press 3, ask: "Why would a tool help most in its first weeks?" New tools get used on every file at first, then only where they help; the first weeks also get extra attention. Press 3: the name. Depth is in DS-302; here the fade is measured across a staggered rollout and carried into the value case.</p><p>Truth: -8.5 in weeks 0 to 7, -6.5 later. The vendor measured weeks 12 to 17 of the pilot: the peak. The value case uses the later weeks for offices already past their first eight; for offices that start next year, weight each period by the weeks it covers. Lab 3.4, step 1.</p></aside>
+  <aside class="notes"><p>The event study showed a fade; ask for a number. Press 1: 6.0 minutes last. Press 2: the change is clear of zero.</p><p>Before press 3, ask: "Why would a tool help most in its first weeks?" New tools get used on every file at first, then only where they help; the first weeks also get extra attention. Press 3: the name. Depth is in DS-302; here the fade is measured across a staggered rollout and carried into the value case.</p><p>Truth: -8.5 in weeks 0 to 7, -6.5 later. The vendor measured weeks 12 to 17 of the pilot: the peak. The value case uses the overall estimate, about 5.9, which is close to the later weeks' 6.0; for offices that start next year, weight each period by the weeks it covers. Lab 3.4, step 1.</p></aside>
 </section>
 
 <section class="slide" id="spillover-idea" data-lo="LO3" data-label="Neighbours">
@@ -396,7 +396,7 @@ effect_gt = d_t - d_c       # wave 18, weeks 18-25: -8.28 minutes</code></pre>
     <tr><td>Two-way fixed effects, for contrast</td><td class="num frag" data-frag="c">-7.8</td><td class="num frag" data-frag="c">-8.6 to -7.0</td></tr>
   </table>
   <p class="small mt-s frag" data-frag="d">A <dfn>sensitivity table</dfn>: every reasonable version saves 5 to 8 minutes, never 40%.</p>
-  <aside class="notes"><p>Press 1: the controls and the base window move the number by half a minute at most.</p><p>Before press 2, ask: "Drop the five volunteer offices, the keenest ones. Does the saving disappear?" Press 2: no, -6.3. Press 3: the two numbers the room has seen already. Press 4: the name and the reading.</p><p>One choice changes per row. The range of the rows, about 5.5 to 8, is the honest uncertainty the brief carries; it is wider than any single interval. Rambachan and Roth (2023) formalise a related question, how large a violation of parallel trends would overturn the result; their approach is the next step for a contested evaluation. Sources: course sources. Lab 3.4, step 4: part of LO3's evidence.</p></aside>
+  <aside class="notes"><p>Press 1: the controls and the base window move the number by half a minute at most.</p><p>Before press 2, ask: "Drop the five volunteer offices, the keenest ones. Does the saving disappear?" Press 2: no, -6.3. Press 3: the two numbers the room has seen already. Press 4: the name and the reading.</p><p>One choice changes per row. The rows run from 5.8 to 7.8, and from 5.8 to 7.2 without two-way fixed effects, which is there for contrast. The brief carries 5.8 to 7.2 beside the main interval. Rambachan and Roth (2023) formalise a related question, how large a violation of parallel trends would overturn the result; their approach is the next step for a contested evaluation. Sources: course sources. Lab 3.4, step 4: part of LO3's evidence.</p></aside>
 </section>
 
 <section class="slide" id="what-to-report" data-lo="LO3" data-label="What to report">

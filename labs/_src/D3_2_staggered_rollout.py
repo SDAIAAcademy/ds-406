@@ -12,7 +12,7 @@
 # group-time effect, in the manner of Callaway and Sant'Anna). The estimator is supplied; here you
 # apply it to a rollout and make the choices it forces: the controls, the base window around the
 # training week, the horizon and the weights. You audit the helper on one wave by hand, aggregate all
-# waves by size with a bootstrap interval, read the event study, and write the result for the committee.
+# waves with each office-week counted once and a bootstrap interval, read the event study, and write the result for the committee.
 #
 # **AI policy: AI-tutor.** It explains estimators; it does not choose the specification.
 #
@@ -22,7 +22,7 @@
 # **Tasks**
 # - [ ] 1 · The training week and the base window (4')
 # - [ ] 2 · One wave by hand, to audit the helper (6')
-# - [ ] 3 · All waves, weighted by size, with a bootstrap interval (6')
+# - [ ] 3 · All waves, each office-week counted once, with a bootstrap interval (6')
 # - [ ] 4 · The event study: anticipation, peak and fade (6')
 # - [ ] 5 · Fixed effects for contrast, and the result in three sentences (3')
 # - [ ] ✱ Stretch · Offices never treated in the window as the only controls
@@ -122,7 +122,8 @@ U.check(abs(HAND - lib) < 1e-9, "your cohort matches the helper")
 # %% [markdown]
 # ## 3 · All cohorts, with an interval (6')
 #
-# `U.aggregate(gt)` averages the post-adoption group-time effects, weighting cohorts by size. The
+# `U.aggregate(gt)` averages the post-adoption group-time effects, each weighted by the number of
+# offices in its cohort. So every office-week after go-live counts once, and earlier waves count more. The
 # interval comes from resampling **offices** (the cluster), recomputing everything.
 #
 # ✏️ **Exercise** · Compute `ATT` and its 95% bootstrap interval with

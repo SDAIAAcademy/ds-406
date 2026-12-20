@@ -110,7 +110,7 @@ def grade() -> dict:
         "R3": ("unsupported", "drafts are activity, not impact; they rise whatever happens to decisions"),
         "R4": ("partly", "blind raters see a smaller gain, 0.5 points on 40 cases, at the edge of chance"),
         "R5": ("unsupported", "satisfaction of volunteers is not an outcome for citizens or the authority"),
-        "R6": ("unsupported", "the pilot offices were 13 minutes faster before the drafting assistant"),
+        "R6": ("unsupported", "the pilot offices were already 7 minutes faster than the others before the drafting assistant"),
         "R7": ("unsupported", "scales a biased 18% with no costs; the value case is near break-even"),
     }
     # END SOLUTION
@@ -218,8 +218,8 @@ U.check(n_words <= 200, "the memo fits in 200 words")
 # ## Checkpoint
 #
 # 1. Why is R1 "partly" and R6 "unsupported"? <details><summary>Answer</summary>R1's direction holds
-#    once drift is removed; R6 compares offices that already differed by more than the effect.
-#    </details>
+#    once drift is removed; R6 compares the pilot offices with offices that were already about 7 minutes slower, so it
+#    cannot separate the drafting assistant from that head start.</details>
 # 2. Why does the manager's rating gap not count? <details><summary>Answer</summary>The manager knew
 #    which letters the drafting assistant drafted; expectation enters the score.</details>
 # 3. What should a memo on a report lead with? <details><summary>Answer</summary>The answer to the

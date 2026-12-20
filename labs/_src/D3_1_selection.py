@@ -181,6 +181,9 @@ print(BIASES.round(2).to_string(index=False))
 U.check(abs(BIASES.bias.iloc[0]) > abs(BIASES.bias.iloc[2]), "subtracting the untreated offices' change removes most of the bias")
 
 # %% [markdown]
+# The last row is still 0.7 minutes from the truth. Most of that is weighting: the pilot estimates count
+# each decision once, the truth counts each office-week once. Weighted by decisions, the truth is -8.5.
+#
 # Two things the estimator of Lab 3.2 must hold fixed: each office's own level (selection is mostly
 # in levels here) and each week's shared shocks (drift and season). That is a difference in
 # differences, done for every cohort with the offices not yet treated as controls.
