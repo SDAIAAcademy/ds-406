@@ -10,6 +10,7 @@ Source: the Academy's teaching standard on pacing. The topics, outcomes, data, a
 - Headings, kickers and breadcrumbs no longer give away a result that the notes ask the room to predict.
 - Day 1, session 1: `vague-claim` now comes before `estimand-parts`, and `adoption-framework` after it.
 - Checkpoints: two explanations of wrong options reworded (`check-measures`, `check-selection`) so they do not use a later result or term. Keys unchanged.
+- Checkpoints: the correct option of `check-staggered` names the offices, so it no longer repeats `rollout-choices`; the stem of `review-day3` gives the weeks the vendor measured (12 to 17, the third to eighth after go-live), not "the first six weeks". Keys unchanged.
 - Corrected on `users-nonusers`: about half, not most, of the 15.5 points is who the users are; the planted effect is 8.0.
 - `words-scale` now shows the last step of the scale, "almost certainly not" below 5%, as Lab 4.4 uses it.
 - Corrected in the notes of `one-cohort`: an office serves as a control until its own training week begins, as the code does.
