@@ -63,9 +63,9 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
-      "slide": 11
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
+      "slide": 13
     },
     {
       "id": "check-measures-q1",
@@ -92,16 +92,16 @@
       "explanation": "A speed measure must travel with a quality measure; returns by group show whether speed was bought with errors for one group.",
       "misconceptions": [
         "Treats use as speed: drafts count the tool's activity, not the time a decision takes",
-        "Relies on what officers feel, which runs well above what the logs show",
+        "Relies on what officers feel, not on what was logged",
         "Measures the citizen's wait twice and leaves quality out",
         ""
       ],
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
-      "slide": 21
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
+      "slide": 23
     },
     {
       "id": "check-blind-q1",
@@ -135,9 +135,9 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
-      "slide": 30
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
+      "slide": 32
     },
     {
       "id": "check-perceived-q1",
@@ -171,9 +171,9 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
-      "slide": 38
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
+      "slide": 40
     },
     {
       "id": "review-day1-q1",
@@ -207,8 +207,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 3
     },
     {
@@ -243,8 +243,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 12
     },
     {
@@ -279,8 +279,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 21
     },
     {
@@ -309,14 +309,14 @@
       "misconceptions": [
         "Answers a different population: the applicants the message moves, not all applicants texted",
         "",
-        "Keeps the selection bias of comparing applicants who chose to use the chatbot",
+        "The two groups already differed before anyone used the chatbot",
         "Treats take-up as the outcome, when the question is about incomplete applications"
       ],
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 29
     },
     {
@@ -351,8 +351,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 38
     },
     {
@@ -387,8 +387,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 3
     },
     {
@@ -417,14 +417,14 @@
       "misconceptions": [
         "Blames the sample size, when the bias stays however many offices adopt",
         "",
-        "Treats the novelty peak as the main problem, which inflates the effect less than selection here",
+        "Treats the strong first weeks as the main problem, which inflate the effect less than selection here",
         "Thinks the survey is the issue, when this comparison uses logs"
       ],
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 11
     },
     {
@@ -434,7 +434,7 @@
       "options": [
         "Every office not in the week-26 wave",
         "Every office that adopted before week 30",
-        "Offices not yet treated, nor training, in week 30",
+        "The week-40 wave and the three not-yet offices",
         "Only the three offices never treated in the year"
       ],
       "key": {
@@ -459,8 +459,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 22
     },
     {
@@ -495,8 +495,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 30
     },
     {
@@ -531,14 +531,14 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 38
     },
     {
       "id": "review-day3-q1",
       "type": "single",
-      "prompt": "The drafting assistant saved about 7.8 minutes a decision in its first eight weeks and about 6 afterwards. The vendor measured the pilot's first six weeks. Which effect should a value case for next year use?",
+      "prompt": "The drafting assistant saved about 7.8 minutes a decision in its first eight weeks and about 6 afterwards. The vendor measured weeks 12 to 17 of the pilot, inside those first eight weeks. Which effect should a value case for next year use?",
       "options": [
         "7.8 minutes, what the drafting assistant can do",
         "About 6 minutes, the effect after the first weeks",
@@ -567,8 +567,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 3
     },
     {
@@ -603,8 +603,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 11
     },
     {
@@ -639,8 +639,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 19
     },
     {
@@ -675,8 +675,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 26
     },
     {
@@ -711,8 +711,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 34
     },
     {
@@ -747,9 +747,9 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
-      "slide": 8
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
+      "slide": 10
     },
     {
       "id": "q-d1-kappa-chance",
@@ -783,9 +783,9 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
-      "slide": 26
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
+      "slide": 28
     },
     {
       "id": "q-d1-unblinded",
@@ -819,9 +819,9 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
-      "slide": 28
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
+      "slide": 30
     },
     {
       "id": "q-d2-design-effect",
@@ -855,8 +855,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 9
     },
     {
@@ -891,8 +891,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 6
     },
     {
@@ -927,8 +927,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 15
     },
     {
@@ -963,8 +963,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 33
     },
     {
@@ -999,8 +999,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 6
     },
     {
@@ -1035,8 +1035,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 23
     },
     {
@@ -1071,8 +1071,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 25
     },
     {
@@ -1107,8 +1107,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 29
     },
     {
@@ -1143,9 +1143,9 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
-      "slide": 6
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
+      "slide": 8
     },
     {
       "id": "q-d1-x-rework-price",
@@ -1179,9 +1179,9 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
-      "slide": 18
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
+      "slide": 20
     },
     {
       "id": "q-d1-x-kappa-pass-rates",
@@ -1215,9 +1215,9 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
-      "slide": 26
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
+      "slide": 28
     },
     {
       "id": "q-d1-x-survey-gap",
@@ -1251,9 +1251,9 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
-      "slide": 37
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
+      "slide": 39
     },
     {
       "id": "q-d2-x-paired-order",
@@ -1287,8 +1287,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 7
     },
     {
@@ -1323,8 +1323,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 11
     },
     {
@@ -1360,8 +1360,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 17
     },
     {
@@ -1396,8 +1396,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 27
     },
     {
@@ -1432,8 +1432,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 26
     },
     {
@@ -1468,8 +1468,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 34
     },
     {
@@ -1504,8 +1504,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 9
     },
     {
@@ -1540,8 +1540,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 10
     },
     {
@@ -1576,8 +1576,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 20
     },
     {
@@ -1612,8 +1612,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 28
     },
     {
@@ -1648,8 +1648,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 35
     },
     {
@@ -1684,8 +1684,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 9
     },
     {
@@ -1720,8 +1720,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 8
     },
     {
@@ -1756,8 +1756,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 17
     },
     {
@@ -1793,8 +1793,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 22
     },
     {
@@ -1829,8 +1829,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797346849000,
-      "updatedAt": 1797346849000,
+      "createdAt": 1797731568000,
+      "updatedAt": 1797731568000,
       "slide": 31
     }
   ]

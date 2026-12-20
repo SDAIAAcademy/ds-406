@@ -1,7 +1,7 @@
 ---
 course: "Measuring the Impact of Data and AI Programmes"
 code: "DS-406"
-version: "2027.2.2"
+version: "2027.3.0"
 deck: "day2"
 day: 2
 language: "en"
@@ -61,11 +61,11 @@ Course map: Day 2 of 4, session 1 of 4
 - Applicants no longer bring those records themselves.
 - Claim: decisions on these files arrive sooner.
 
-- **The constraint.** No office may wait more than a year. A design that keeps half the offices without the data-sharing platform all year is ruled out before it is drawn.
+- **What the rule forbids.** No office may wait more than a year. A design that keeps half the offices without the data-sharing platform all year is ruled out before it is drawn.
 
-#### [day2#three-units] Randomise the unit the tool is installed in, and that contains its spillover
+#### [day2#three-units] Randomise applications, officers or offices: what would leak in each case?
 
-*Lab 2.1, step 1*
+*Choosing what to randomise*
 
 | Unit | What leaks between treated and untreated | Possible? |
 | --- | --- | --- |
@@ -73,60 +73,64 @@ Course map: Day 2 of 4, session 1 of 4
 | Officer | colleagues share the records clerk and the queue | barely |
 | Office | little: own queue, own clerk | yes |
 
-> **What goes wrong.** A smaller unit gives more units and a contaminated comparison: the estimate shrinks towards zero.
+> **The leak has a name: spillover,** treatment that reaches the untreated. The comparison is contaminated, and the estimate shrinks towards zero. Randomise the unit that the tool is installed in and that contains its spillover.
 
-#### [day2#rollout-rules] The one-year rule leaves four designs, and rules out the classic trial
+#### [day2#rollout-rules] Which designs does the one-year rule leave?
 
 *The rollout decides first*
 
 | Design | Who waits, and how long | Meets the rule? |
 | --- | --- | --- |
-| Parallel trial for a year | 12 offices, 48 weeks | no |
-| Waitlist: half now, half after 24 weeks | 12 offices, 24 weeks | yes: this session |
-| Stepped wedge | offices in turn, until their step | yes: session 2 |
-| Encouragement | nobody: use is invited, not forced | yes: session 3 |
+| Parallel trial: half with the tool, half without, for a year | 12 offices, 48 weeks | no |
+| Waitlist: half now, half later | 12 offices, 24 weeks | yes: this session |
+| Stepped wedge: offices switch on in turn, in random order | each office, until its step | yes: session 2 |
+| Invitation: applicants are invited at random | nobody: use is invited, not forced | yes: session 3 |
 
-> **In plain words.** Ask what the rollout allows before you ask what is most powerful.
+> **In plain words.** Ask what the rollout allows before you ask which design is most sensitive.
 
-#### [day2#icc-result] About a tenth of the variance lies between offices
+#### [day2#icc-result] How alike are the files of one office?
 
-*Lab 2.1, full mode*
+*Days to decision, eight weeks before the platform*
 
-- **0.11** ICC of days to decision, eight weeks before the data-sharing platform
+> **Recap.** The intraclass correlation (ICC) is the share of all variation that lies between groups, here offices: 0 is none, 1 is all.
+
+- **0.11** ICC of days to decision, about a tenth
 - **0.06 to 0.14** 95% interval, resampling offices
-- **0.12** the generator's truth
+- **0.12** the truth planted in the data
 
-#### [day2#design-effect] 23,000 applications in 24 offices are worth about 220 independent ones
+#### [day2#design-effect] 22,932 applications from 24 offices: worth how many independent ones?
 
-*Recall from DS-205 · Lab 2.1, step 3*
+*Files from the same office*
+
+> **Recap.** The design effect, 1 + (files per office - 1) x ICC, divides the sample size, because files of one office resemble each other.
 
 - **105** design effect: 1 + (956 - 1) x 0.109
 - **219** effective applications out of 22,932
 
-- **Why more files do not help.** With many applications per office, the effective sample is close to the number of offices over the ICC: 24 / 0.11. More offices help; more files per office barely do.
+- **More offices, not more files.** With many applications per office, the effective sample is close to the number of offices over the ICC: 24 / 0.11. More files per office barely help.
 
-#### [day2#mde-means] Compared on means alone, 12 offices against 12 detect only an effect above two days
+#### [day2#mde-means] What is the smallest effect that 12 offices against 12 can find?
 
-*Lab 2.1, step 4*
+*Comparing the means of two groups of offices*
+
+> **Recap.** Power is the chance that a trial finds an effect that is there. The minimum detectable effect is the smallest effect found with 80% power.
 
 | Item | Value |
 | --- | --- |
-| Ignoring clustering | 0.23 days |
+| Ignoring the design effect | 0.23 days |
 | With the design effect | 2.38 days |
 
-Minimum detectable effect at 80% power and a two-sided 5% test, sigma 6.3 days.
+Two-sided 5% test, standard deviation 6.3 days.
 
-#### [day2#waitlist-half-year] Half a year of waiting detects almost what a full year would
+#### [day2#waitlist-half-year] The waitlist compares for half a year. How much sensitivity does that cost?
 
-*Lab 2.1, step 4*
+*Minimum detectable effect, 12 offices against 12, comparing means*
 
 | Item | Value |
 | --- | --- |
 | Parallel, 48 weeks | 2.38 days |
 | Waitlist, 24 weeks | 2.39 days |
 | Waitlist, 12 weeks | 2.41 days |
-
-Minimum detectable effect, 12 offices against 12, comparing means.
 
 > **Why.** The effective sample is close to offices over the ICC, whatever the period. The waitlist meets the rule at no real cost, but two days is still too coarse.
 
@@ -179,9 +183,9 @@ Course map: Day 2 of 4, session 2 of 4
 
 #### [day2#wedge-schedule] Six steps of four offices, after four baseline weeks
 
-*Lab 2.2, step 1*
+*The wedge, week by week*
 
-| Step | Starts in week | Offices on the data-sharing platform | Weeks on the data-sharing platform by week 52 |
+| Step | Starts in week | Offices on the data-sharing platform | Weeks on it by week 52 |
 | --- | --- | --- | --- |
 | Baseline | 1 | 0 | - |
 | 1 | 5 | 4 | 48 |
@@ -191,16 +195,19 @@ Course map: Day 2 of 4, session 2 of 4
 | 5 | 37 | 20 | 16 |
 | 6 | 45 | 24 | 8 |
 
-#### [day2#time-entangled] Treated weeks are later weeks, so week effects are not optional
+#### [day2#time-entangled] The simple comparison says -0.46 days. What went wrong?
 
-*Lab 2.2, step 2*
+*One simulated trial, with a true effect of -0.7 days*
 
-- **-0.66** days, with office and week effects (true -0.7, standard error 0.19)
-- **-0.46** days, treated weeks minus untreated weeks
+**-0.46** days, office-weeks with the data-sharing platform minus office-weeks without
 
-One simulated trial. The summer season falls in the middle of the rollout and inflates waits in treated and untreated weeks unevenly.
+**Treated weeks are later weeks.** The summer season falls in the middle of the rollout and inflates waits in treated and untreated weeks unevenly.
 
-#### [day2#wedge-code] Demean by office and by week, take one slope, cluster by office
+**Week effects** remove what each week did to every office; office effects remove each office's usual level.
+
+**-0.66** days, with office and week effects (standard error 0.19)
+
+#### [day2#wedge-code] Subtract office and week means, then take one slope
 
 *The estimator, in a balanced panel*
 
@@ -212,23 +219,27 @@ score = (xd * (yd - b * xd)).sum(axis=1)  # one score per office
 se = sqrt(k / (k - 1) * (score ** 2).sum()) / (xd ** 2).sum()
 ```
 
-> **Few clusters.** Use the t distribution with 23 degrees of freedom, not the normal.
+> **Standard errors clustered by office.** The weeks of one office resemble each other, so each office counts once.
 
-#### [day2#wedge-power] The wedge has 90% power for 0.7 days; the parallel trial has 32%
+> **Only 24 offices.** With so few, make the intervals slightly wider: use the t distribution with 23 degrees of freedom, one fewer than the offices.
 
-*Lab 2.2, full mode, 1,000 simulated trials each*
+#### [day2#wedge-power] The true effect is 0.7 days. How often does each design find it?
+
+*1,000 simulated trials of each design*
 
 | Item | Value |
 | --- | --- |
-| Stepped wedge, six steps | 0.90 |
 | Parallel, 12 against 12 | 0.32 |
-| Wedge, no effect: false positives | 0.056 |
+| Stepped wedge, six steps | 0.90 |
+| Wedge with no true effect: false positives | 0.056 |
 
-#### [day2#wedge-risk] The effect is identified partly through time: an unplanned trend can bias it
+0.7 days is the smallest effect the platform's owner would act on.
+
+#### [day2#wedge-risk] Part of the comparison runs through time, so it has weak points
 
 *The price of the wedge*
 
-- A trend that differs by step (the first offices also got a new manager) looks like the treatment.
+- A trend that differs by step looks like the treatment: say, the first offices also got a new manager.
 - An effect that grows with time on the data-sharing platform is averaged with short exposures.
 - Late steps carry little information; dropping out of the order breaks the randomisation.
 
@@ -277,32 +288,32 @@ Course map: Day 2 of 4, session 3 of 4
 2. **Chosen** using the chatbot
 3. **Outcome** application returned as incomplete
 
-> **Two numbers come out.** The effect of the invitation, and the effect of using the chatbot on those the invitation moved.
+> **This is an encouragement design.** Two numbers come out: the effect of the invitation, and the effect of using the chatbot on those the invitation moved.
 
-#### [day2#users-nonusers] Users look 15.5 points better than non-users; most of that is who they are
+#### [day2#users-nonusers] Users send 15.5 points fewer incomplete applications. Who are the users?
 
-*Lab 2.3, step 1*
+*The quick comparison*
 
 **-15.5** points, incomplete rate of users minus non-users
 
 - Applicants who open a chatbot before applying also read the requirements.
 - That difference exists without the chatbot.
-- The comparison is the one Day 3 calls selection into adoption.
+- About half of the 15.5 points is who they are, not what the chatbot did.
 
-#### [day2#itt-first-stage] The message cut incomplete applications by 1.4 points by moving 22% to use the chatbot
+#### [day2#itt-first-stage] What did the text message change?
 
-*Recall from DS-205 · Lab 2.3, steps 2 and 3*
+*Everyone texted against everyone not texted*
 
 |  | Not texted | Texted | Difference |
 | --- | --- | --- | --- |
 | Used the chatbot | 8.1% | 30.3% | +22.2 points |
-| Returned as incomplete | - | - | -1.39 points (se 0.62) |
+| Returned as incomplete | - | - | -1.39 points (standard error 0.62) |
 
-DS-205 analysed as assigned and divided by take-up. Here take-up is far from complete, so the next slides ask about whom that ratio speaks.
+> **Two names.** The take-up that the message caused is the first stage. The effect on everyone texted, whether they used the chatbot or not, is the intention to treat effect (ITT).
 
-#### [day2#wald] Divide the effect of the invitation by the take-up it caused
+#### [day2#wald] 1.4 points, spread over everyone texted. How much is it for the 22% who were moved?
 
-*Lab 2.3, step 4*
+*From everyone texted to those the text moved*
 
 ```python
 # file: Lab 2.3
@@ -312,20 +323,22 @@ IV2SLS.from_formula(
 ).fit(cov_type="robust")
 ```
 
-- **-6.3** points among compliers, 95% interval -11.7 to -0.8
-- **-8.0** the generator's truth
+- **-6.3** points among compliers, who use the chatbot because they were texted; 95% interval -11.7 to -0.8
+- **-8.0** the truth planted in the data
 
-#### [day2#who-compliers] The estimate is about the 22% the message moved, not about everyone
+It holds if the message acts only through the chatbot, and puts nobody off using it.
 
-*Lab 2.3, step 5*
+#### [day2#who-compliers] The -6.3 is about the 22% who were moved. How do the others split?
+
+*Reading the estimate*
 
 | Item | Value |
 | --- | --- |
-| Always-takers | 8% |
-| Compliers | 22% |
-| Never-takers | 70% |
+| Always-takers: use it anyway | 8% |
+| Compliers: use it when texted | 22% |
+| Never-takers: do not use it | 70% |
 
-> **Do not extrapolate.** Making the chatbot the default channel would reach never-takers, about whom this trial says nothing.
+> **Do not extrapolate.** The estimate is about the 22% the message moved. Making the chatbot the default channel would reach never-takers, about whom this trial says nothing.
 
 #### [day2#check-encourage] Which number answers the committee?
 
@@ -367,41 +380,41 @@ Course map: Day 2 of 4, session 4 of 4
 
 #### [day2#why-fix-plan] Decide what counts as success before anyone sees a result
 
-*The measurement plan*
+*Before week 1*
 
-- **One primary outcome.** Otherwise the team reports whichever moved.
-- **The analysis.** Otherwise the model is chosen for its answer.
-- **The decision rule.** Otherwise the result is argued into a decision.
+- **One primary outcome.** The single result that decides. Otherwise the team reports whichever moved.
+- **The analysis.** The model and its options. Otherwise the model is chosen for its answer.
+- **The decision rule.** Which result leads to which decision. Otherwise the result is argued into a decision.
 
-Recall from DS-205: this is a pre-registration, written for a programme and its committee.
+Together they are the measurement plan: a pre-registration, choices recorded before the data, written for a programme and its committee.
 
 #### [day2#plan-design] The primary outcome is defined so two analysts compute the same number
 
-*Lab 2.4, step 1*
+*The plan, part 1*
 
 | Part | Data-sharing platform |
 | --- | --- |
 | Primary outcome | days from complete application to signed decision, averaged per office-week; withdrawals counted separately |
 | Secondary | handling minutes; returns by group; share of applicants asked for a record |
 | Design | stepped wedge, order drawn with a published seed before week 1 |
-| Analysis | office and week effects, clustered by office, t on 23 degrees of freedom |
+| Analysis | office and week effects, clustered by office, t distribution (23 degrees of freedom) |
 | Power | 0.90 for 0.7 days, 1,000 simulated trials |
 
 #### [day2#plan-decision] Write the result that would change the decision, in terms of the interval
 
-*Lab 2.4, step 2*
+*The plan, part 2*
 
 | Decision | If the 95% interval of the effect on days |
 | --- | --- |
 | Stop | lies wholly above -0.7: even the best case is too small to act on |
-| Continue | any other result: fix the record feeds, measure another quarter |
 | Scale | lies below 0 with the estimate at or below -0.7: add record sources |
+| Continue | any other result: fix the record feeds, measure another quarter |
 
-> **Stopping rule.** No stop for benefit. Stop for harm if returns rise by 3 points or more for any applicant group.
+> **Stopping rule: when the trial may end early.** Never for benefit. For harm, if returns rise by 3 points or more for any applicant group.
 
 #### [day2#plan-data] Measuring officers and applicants is processing personal data: write the terms
 
-*Lab 2.4, step 3: responsible use*
+*Responsible use*
 
 - **Purpose:** evaluate the data-sharing platform; never to rank or assess officers.
 - **Minimisation:** office, week, group, timestamps; officer codes, no names; no free text.
@@ -412,25 +425,33 @@ Recall from DS-205: this is a pre-registration, written for a programme and its 
 
 #### [day2#plan-notice] Tell officers what is measured, why, and what it will not be used for
 
-*Lab 2.4, step 4*
+*The people being measured*
 
 - "From the week the data-sharing platform starts in your office, the evaluation unit will measure how long permit files that need land registry or civil defence records take. The purpose is to learn whether the data-sharing platform helps. It will not be used to assess, rank or discipline anyone. Results are reported for offices, never for individuals, and the data are deleted 12 months after the committee decides."
 
 From the solution's notice, 106 words in full, with the contact for questions.
 
-#### [day2#plan-fingerprint] Fingerprint the plan, and record the fingerprint where nobody can edit it
+#### [day2#plan-fingerprint] How will you prove, a year from now, that nobody changed the plan?
 
-*Lab 2.4, step 5*
+*Proof for later*
+
+Record its fingerprint: a short code computed from the whole text.
 
 ```python
 # file: Lab 2.4
 text = json.dumps(PLAN, sort_keys=True, ensure_ascii=False)
 U.fingerprint(text)     # SHA-256
 # 3fd0deaffffda276dbfc0cc06f4ef488265fd2d116370e6c5ce9acc91c384f5a
-# one changed word: e169db1ea43b1e4f6ec4d255ad13151ee84060f6f9cbc6765cebc65e92eb9f54
 ```
 
-> **The capstone rule.** Your plan is fingerprinted and dated before the starter releases your data.
+One word of the plan changed:
+
+```python
+# file: Lab 2.4
+# e169db1ea43b1e4f6ec4d255ad13151ee84060f6f9cbc6765cebc65e92eb9f54
+```
+
+> **Record it where nobody can edit it.** In the capstone, your plan is fingerprinted and dated before the starter releases your data.
 
 #### [day2#check-plan] What should the plan have said?
 
@@ -462,7 +483,7 @@ Write the primary outcome, analysis, stopping rule, the result that would change
 
 *Day 2 in three lines*
 
-- **Unit and clusters.** Randomise offices; power comes from the number of offices and their own baselines.
+- **Unit and sample.** Randomise offices; power comes from the number of offices and their own baselines.
 - **Wedge or encouragement.** Randomise the order when all must get it; the invitation when use cannot be forced.
 - **Fixed in advance.** Outcome, analysis, decision rule, data terms and notice, fingerprinted.
 
@@ -470,6 +491,6 @@ Write the primary outcome, analysis, stopping rule, the result that would change
 
 *Tomorrow*
 
-- Refresh the staggered difference-in-differences estimator and the event study (DS-303, staggered adoption).
+- Refresh difference in differences: one group's change, minus the change of a group without the tool.
 - Look at `labs/data/offices.csv`: who volunteered, and when each office adopted.
 - Guess: did the keenest offices gain more or less than the others?

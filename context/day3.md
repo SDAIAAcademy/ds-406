@@ -1,7 +1,7 @@
 ---
 course: "Measuring the Impact of Data and AI Programmes"
 code: "DS-406"
-version: "2027.2.2"
+version: "2027.3.0"
 deck: "day3"
 day: 3
 language: "en"
@@ -26,7 +26,7 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 *Today*
 
 - **Session 1 · Selection into adoption**: The keenest offices adopted first, so simple comparisons flatter the tool
-- **Session 2 · Reading a phased rollout for the committee**: DS-303's staggered estimator applied to a rollout: controls, base window, horizon and weights, and the result in three sentences
+- **Session 2 · Reading a phased rollout for the committee**: The staggered estimator applied to a rollout: controls, base window, horizon and weights, and the result in three sentences
 - **Session 3 · Who gains and who loses**: Effects by office and applicant group, and the harm an average can hide
 - **Session 4 · Effects that spill or fade**: Novelty that wears off, neighbours that benefit, and the sensitivity table
 
@@ -53,7 +53,7 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 
 Course map: Day 3 of 4, session 1 of 4
 
-#### [day3#rollout-waves] The drafting assistant reached the offices in four waves, the keenest first
+#### [day3#rollout-waves] The drafting assistant reached the offices in four waves
 
 *What happened*
 
@@ -65,9 +65,9 @@ Course map: Day 3 of 4, session 1 of 4
 | Fourth | 40 | 4 | by the director |
 | Not yet | - | 3 | next year |
 
-#### [day3#faster-before] The earlier a wave adopted, the faster it already was before the drafting assistant
+#### [day3#faster-before] How fast was each wave in weeks 1 to 9, before any office had the tool?
 
-*Lab 3.1, step 1*
+*Handling minutes per decision*
 
 | Item | Value |
 | --- | --- |
@@ -77,29 +77,29 @@ Course map: Day 3 of 4, session 1 of 4
 | Week 40 | 62.4 min |
 | Not yet | 66.5 min |
 
-Mean handling minutes per decision in weeks 1 to 9, before any office had the drafting assistant.
+> **Selection into adoption:** the units that take up a programme first differ from the others before it does anything.
 
-#### [day3#naive-cross] Adopters against non-adopters says 13 minutes; the truth is under 8
+#### [day3#naive-cross] Adopters are 13.3 minutes faster than the others. How much of that is the tool?
 
-*Lab 3.1, step 2*
+*Weeks 27 to 30*
 
-- **-13.3** minutes: office-weeks with the drafting assistant minus without, weeks 27 to 30
+- **-13.3** minutes: office-weeks with the drafting assistant minus without
 - **-7.8** the truth for those office-weeks
 - **-5.6** minutes of bias, all selection
 
-#### [day3#before-after] Before and after counts every shared change as the drafting assistant's
+#### [day3#before-after] The pilot offices got 9.5 minutes faster. What else could have done that?
 
-*Lab 3.1, step 3*
+*The same offices, weeks 12 to 17 against weeks 1 to 9*
 
-- Pilot offices, weeks 12 to 17 against 1 to 9: **-9.5** minutes.
+- Pilot offices: **-9.5** minutes.
 - Offices without the drafting assistant, the same weeks: **-1.3**.
 - The difference of the two: **-8.3**; the truth: **-9.0**.
 
-- **The drift.** Offices never on the drafting assistant went from 66.7 minutes in weeks 1 to 4 to 59.6 in weeks 49 to 52: the case system matures for everyone.
+- **Shared drift.** A change that every office shares. Offices never on the drafting assistant went from 66.7 minutes in weeks 1 to 4 to 59.6 in weeks 49 to 52: the case system matures for everyone.
 
-#### [day3#two-biases] Hold each office's level and each week's shared change fixed
+#### [day3#two-biases] Three comparisons, one truth
 
-*Lab 3.1, step 4*
+*Side by side*
 
 | Comparison | Estimate | Truth | Bias | Source |
 | --- | --- | --- | --- | --- |
@@ -107,12 +107,14 @@ Mean handling minutes per decision in weeks 1 to 9, before any office had the dr
 | Pilot before-after, weeks 12-17 | -9.5 | -9.0 | -0.6 | shared drift |
 | Before-after minus the untreated offices' change | -8.3 | -9.0 | +0.7 | noise |
 
-#### [day3#what-hold-fixed] Correcting for levels does not prove the paths would have stayed parallel
+> **Hold two things fixed:** each office's own level, and each week's shared change.
 
-*What remains assumed*
+#### [day3#what-hold-fixed] What does even the corrected comparison take on trust?
 
-- Differences in differences assume adopters would have moved like not-yet offices without the drafting assistant.
-- Flat leads in the event study support it before go-live; nothing tests it after.
+*After the correction*
+
+- Without the drafting assistant, adopters would have moved like the not-yet offices: parallel trends.
+- The weeks before go-live can support it; nothing tests it after.
 - Keen offices that also improve faster would bias even the best estimator: say so in the brief.
 
 #### [day3#check-selection] Why is the dashboard's comparison too good?
@@ -154,28 +156,28 @@ Course map: Day 3 of 4, session 2 of 4
 
 #### [day3#group-time] Compare each wave with the offices not yet treated, week by week
 
-*Recall from DS-303*
+*One estimator for all the waves*
 
 1. **Wave g, week t** change from its base window to week t
 2. **Not-yet offices** the same change, same weeks
 3. **Effect (g, t)** one group-time effect
 
-Average the post-adoption effects, weighting waves by size, for one number; by weeks since go-live for the event study.
+> **Recap.** Average the effects after go-live and you have the staggered estimate, for units that start at different times.
 
-DS-303 taught the estimator. Today makes the choices a real rollout forces, and reports them.
+#### [day3#training-week] If the training week stays in the base, does the tool look better or worse?
 
-#### [day3#training-week] Leave the training week out of the base, or every later week looks faster
+*The week before go-live*
 
-*Lab 3.2, step 1*
-
+- **+0.27** minutes, average of weeks -10 to -6 before go-live
 - **+1.75** minutes in the training week, against the base
-- **+0.27** minutes, average of the leads, weeks -10 to -6
 
 The activity log shows 1,326 training hours, all in the week before go-live.
 
+> **Anticipation:** a programme acts before it starts. Training slows officers down, so with that week in the base every later week looks faster. Leave it out.
+
 #### [day3#one-cohort] One wave by hand matches the helper to the third decimal
 
-*Lab 3.2, step 2: audit the tool*
+*Audit the tool*
 
 ```python
 # file: Lab 3.2
@@ -187,29 +189,33 @@ d_c = (m.loc[ctrl, t] - m.loc[ctrl, base].mean(axis=1)).mean()
 effect_gt = d_t - d_c       # wave 18, weeks 18-25: -8.28 minutes
 ```
 
-#### [day3#att-result] The drafting assistant saves about 6 minutes a decision, a tenth, not the 40% claimed
+> **The control set changes with the week.** An office serves as a control until its own training week begins.
 
-*Lab 3.2, full mode*
+#### [day3#att-result] The charter promised 40%. What did the drafting assistant save?
 
-- **-5.9** minutes per decision, all waves
-- **-6.7 to -5.4** 95% interval, 400 resamples of offices
+*All four waves together*
+
+- **-5.9** minutes per decision: about a tenth, not 40%
+- **-6.7 to -5.4** 95% interval from a bootstrap: 400 resamples of whole offices
 - **-7.1** the truth: just outside the interval
 
-The interval comes from resampling whole offices, the unit that adopted. The truth lies just outside it, because some comparison offices were already touched by their neighbours: Session 4 measures that.
+Some comparison offices were already touched by their neighbours: Session 4 measures that.
 
-#### [day3#event-study] Flat before go-live, a peak in the first weeks, then a fade
+#### [day3#event-study] An event study shows the effect for each week since go-live
 
-*Lab 3.2, step 4*
+*The shape over time*
 
 Figure: Minutes per decision by weeks since go-live, 95% band from resampling offices; dashed: the truth.
 
-#### [day3#twfe-contrast] Two-way fixed effects gives another number for reasons you did not choose
+**Before:** flat, so the comparison was fair. **Weeks 2 to 8:** the peak. **Later:** a fade.
 
-*Recall from DS-303 · Lab 3.2, step 5*
+#### [day3#twfe-contrast] Two-way fixed effects, one regression with office and week effects, says something else
+
+*The other common estimator*
 
 **-7.8** minutes, two-way fixed effects (standard error 0.43)
 
-- It uses earlier adopters as controls for later ones.
+- It also uses earlier adopters as controls for later ones.
 - With a fading effect, those comparisons distort the average.
 - Closer to the truth here by luck: two biases offset.
 
@@ -228,7 +234,7 @@ Figure: Minutes per decision by weeks since go-live, 95% band from resampling of
 
 > **Write them down before you run it.** Each one changes the number.
 
-#### [day3#committee-sentence] A number, its interval and its limits, and the fixed-effects figure left out
+#### [day3#committee-sentence] Give the committee a number, its interval and its limits
 
 *The result, in three sentences*
 
@@ -244,14 +250,14 @@ Figure: Minutes per decision by weeks since go-live, 95% band from resampling of
 
 - A. Every office not in the week-26 wave
 - B. Every office that adopted before week 30
-- C. Offices not yet treated, nor training, in week 30
+- C. The week-40 wave and the three not-yet offices
 - D. Only the three offices never treated in the year
 
 #### [day3#lab-3-2] The drafting assistant's phased rollout, read for the committee
 
 Lab 3.2 · 25 min
 
-Apply DS-303's staggered estimator to the drafting assistant's four waves: audit one wave by hand, aggregate by wave size with a bootstrap interval, read the event study, and write the result in three sentences.
+Apply the staggered estimator to the drafting assistant's four waves: audit one wave by hand, aggregate by wave size with a bootstrap interval, read the event study, and write the result in three sentences.
 
 [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_2_staggered_rollout.ipynb)
 
@@ -274,19 +280,19 @@ Apply DS-303's staggered estimator to the drafting assistant's four waves: audit
 
 Course map: Day 3 of 4, session 3 of 4
 
-#### [day3#published-heterogeneity] An assistant for 5,179 support agents raised output 14% on average, 34% for novices
+#### [day3#published-heterogeneity] An assistant raised support agents' output by 14% on average. For whom did it do most?
 
 *A published staggered rollout*
 
-- The average hid a large spread by experience.
+- Novices gained most: 34%.
 - The most experienced agents gained little.
-- Who gains is a finding, not a footnote.
+- The average hid that spread. Who gains is a finding, not a footnote.
 
-- **Brynjolfsson, Li and Raymond.** Generative AI at Work, NBER working paper 31161: a conversational assistant introduced in stages to customer support agents.
+- **Brynjolfsson, Li and Raymond.** Generative AI at Work, NBER working paper 31161: a conversational assistant introduced in stages to 5,179 customer support agents.
 
-#### [day3#by-size] Small offices gain more minutes; regions differ within the noise
+#### [day3#by-size] Does the saving depend on the office's size or region?
 
-*Lab 3.3, step 1*
+*Minutes saved, by kind of office*
 
 | Subgroup | Offices | Minutes | 95% interval |
 | --- | --- | --- | --- |
@@ -296,37 +302,41 @@ Course map: Day 3 of 4, session 3 of 4
 | East region | 6 | -7.6 | -10.1 to -6.4 |
 | Other regions | 5 to 7 | -5.5 to -5.8 | overlapping |
 
-#### [day3#by-group-minutes] Developers' files gain twice the minutes of individual applicants' files
+> **Description, not a finding.** Small offices gain somewhat more; regions differ within the noise.
 
-*Lab 3.3, step 2*
+#### [day3#by-group-minutes] Whose files gain the most minutes?
+
+*Minutes saved, by applicant group*
 
 | Item | Value |
 | --- | --- |
-| Developer | -8.7 min |
 | Business | -7.1 min |
+| Developer | -8.7 min |
 | Individual | -4.0 min |
 
 Staggered estimates on each group's office-weeks; all 24 offices in each.
 
-#### [day3#hidden-harm] No change in returns on average; more returns for individual applicants
+The templates were written from long, standard business and developer files. Individual applicants' files vary.
 
-*Lab 3.3, step 3*
+#### [day3#hidden-harm] Day 1's raw table showed a gap in returns for every group. Which gaps are effects?
 
-| Returned within 30 days | Effect, points | 95% interval |
+*Returned within 30 days*
+
+| Applicant group | Effect, points | 95% interval |
 | --- | --- | --- |
 | All applicants | +0.4 | -0.9 to +1.5 |
 | Business | -2.0 | -3.4 to -0.7 |
 | Developer | -0.8 | -3.8 to +2.1 |
-| Individual | +2.6 | +0.1 to +5.2 |
+| Individual | **+2.6** | **+0.1 to +5.2** |
 
-> **One more return in every 40 decisions** for citizens who are neither businesses nor developers.
+> **One more return in every 40 decisions** for citizens who are neither businesses nor developers, behind an average that shows no change.
 
 #### [day3#honest-subgroups] Say how many subgroups you looked at, and which you planned
 
-*Lab 3.3, step 4*
+*Reporting subgroups*
 
 - 13 estimates: 3 sizes, 4 regions, 3 groups for minutes, 3 groups for returns.
-- At 95%, about one interval in 20 misses by chance.
+- At 95%, about one interval in 20 misses by chance: the problem of multiple comparisons.
 - Applicant groups were planned: Day 1 already showed the raw return gap.
 
 - **In the brief.** Planned subgroups as findings; the others as description, with the count.
@@ -368,17 +378,19 @@ Estimate effects by office size, region and citizen group (individual, business 
 
 Course map: Day 3 of 4, session 4 of 4
 
-#### [day3#novelty] The effect shrinks by about 1.8 minutes after eight weeks
+#### [day3#novelty] The first eight weeks save 7.8 minutes. How much of that lasts?
 
-*Lab 3.4, step 1*
+*Early weeks against later weeks*
 
 - **-7.8** minutes, weeks 0 to 7
 - **-6.0** minutes, weeks 8 to 20
-- **+1.4 to +2.1** 95% interval of the change
+- **+1.4 to +2.1** 95% interval of the change, about 1.8 minutes
+
+> **Recap.** A gain that comes from being new, and fades, is a novelty effect.
 
 #### [day3#spillover-idea] When neighbours adopt, untreated offices improve too, and the estimate shrinks
 
-*Spillover*
+*Spillover between offices*
 
 - Offices of a region share templates and a coordinator.
 - The drafting assistant's letter templates travel to offices without it.
@@ -386,9 +398,9 @@ Course map: Day 3 of 4, session 4 of 4
 
 - **The test.** On untreated office-weeks only, regress minutes on the share of the region's other offices that have the drafting assistant, with office and week effects.
 
-#### [day3#spillover-result] Correcting the controls for spillover moves the estimate onto the truth
+#### [day3#spillover-result] Take the spillover out of the controls: what does the estimate become?
 
-*Lab 3.4, steps 2 and 3*
+*Correcting the controls*
 
 | Item | Value |
 | --- | --- |
@@ -398,11 +410,11 @@ Course map: Day 3 of 4, session 4 of 4
 
 Spillover: -1.5 minutes when all neighbours have the drafting assistant (standard error 0.6; planted: -1.0).
 
-#### [day3#sensitivity-table] Every reasonable specification saves 5 to 8 minutes, never 40%
+#### [day3#sensitivity-table] Change one choice at a time: does the answer survive?
 
-*Lab 3.4, step 4: LO3's evidence*
+*Other reasonable choices*
 
-| Specification | Minutes | 95% interval |
+| What changes | Minutes | 95% interval |
 | --- | --- | --- |
 | Main: not-yet controls, training week excluded, 4-week base | -5.9 | -6.7 to -5.4 |
 | Never-treated offices only as controls | -5.8 | -6.5 to -5.3 |
@@ -411,6 +423,8 @@ Spillover: -1.5 minutes when all neighbours have the drafting assistant (standar
 | Without the five volunteer offices | -6.3 | -7.3 to -5.5 |
 | Spillover-corrected controls | -7.2 | -7.8 to -6.7 |
 | Two-way fixed effects, for contrast | -7.8 | -8.6 to -7.0 |
+
+A sensitivity table: every reasonable version saves 5 to 8 minutes, never 40%.
 
 #### [day3#what-to-report] The answer for the committee, in four lines
 

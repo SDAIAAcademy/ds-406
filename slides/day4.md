@@ -1,7 +1,7 @@
 ---
 course: "Measuring the Impact of Data and AI Programmes"
 code: "DS-406"
-version: "2027.2.2"
+version: "2027.3.0"
 deck: "day4"
 day: 4
 language: "en"
@@ -34,7 +34,7 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 
 *Review of Day 3*
 
-**Question:** The drafting assistant saved about 7.8 minutes a decision in its first eight weeks and about 6 afterwards. The vendor measured the pilot's first six weeks. Which effect should a value case for next year use?
+**Question:** The drafting assistant saved about 7.8 minutes a decision in its first eight weeks and about 6 afterwards. The vendor measured weeks 12 to 17 of the pilot, inside those first eight weeks. Which effect should a value case for next year use?
 
 - A. 7.8 minutes, what the drafting assistant can do
 - B. About 6 minutes, the effect after the first weeks
@@ -53,19 +53,21 @@ Data Science Track · 4 teaching days + capstone day · 4 sessions · 4 labs · 
 
 Course map: Day 4 of 4, session 1 of 4
 
-#### [day4#three-promises] Three numbers for the drafting assistant's yearly value, and only one has a range
+#### [day4#three-promises] The charter says SAR 6.0 million a year, the vendor 3.4. What do we say?
 
 *What the drafting assistant is worth*
 
 - **SAR 6.0 m** the charter's promise, claim C5
 - **SAR 3.4 m** the vendor's report, claim R7: 18% of officer time at 24 offices
-- **SAR 0.0 m** net, typical year; -0.4 to +0.5 m in 90% of simulated years, Lab 4.1
+- **SAR 0.0 m** net, typical year; -0.4 to +0.5 m in 90% of simulated years
 
-> **In plain words.** SAR m means millions of Saudi riyals. The first two count benefits only, with no costs and no range. Net value subtracts the costs.
+SAR m means millions of Saudi riyals.
+
+> **Net value** is benefits minus costs. The first two numbers count benefits only, with no costs and no range.
 
 #### [day4#value-inputs] Each input has a source, and the uncertain ones have a range
 
-*Lab 4.1, step 1*
+*What goes into the value case*
 
 | Input | Value | Source |
 | --- | --- | --- |
@@ -81,7 +83,7 @@ Course map: Day 4 of 4, session 1 of 4
 
 #### [day4#value-formula] Draw every uncertain input together, and compute the year many times
 
-*Lab 4.1, step 2*
+*From inputs to a year*
 
 ```python
 # file: Lab 4.1
@@ -93,19 +95,21 @@ returns = sum(d_g * rng.normal(est_g, sd_g, n) * 180 for each group g)
 net = benefit - returns - 1_630_000
 ```
 
-> **In plain words.** Each run draws one value for every uncertain input and computes one possible year. Together, the runs form a distribution: the values a year can take, and how often each occurs.
+> **This is a Monte Carlo simulation.** Each run draws one value for every uncertain input and computes one possible year. Together, the runs form a distribution: the values a year can take, and how often each occurs.
 
-#### [day4#value-distribution] As it is, a year pays back about half the time; fixing one harm makes it very likely
+#### [day4#value-distribution] How often does a year pay back?
 
-*Lab 4.1, steps 2 and 3*
+*One year, simulated 20,000 times*
 
-Figure: 20,000 simulated years. As is: median SAR +0.02 m, P(break even) 53%. Templates fixed: 91%.
+Figure: Two histograms of one year's net value in SAR million: as is, centred near zero from about -1.0 to +1.2; with the individual applicants' templates fixed, shifted right by about 0.3 million, with most of its mass above zero
 
-**P(break even)**, the probability of breaking even: the share of simulated years whose net value is zero or more.
+The probability of breaking even is the share of simulated years whose net value is zero or more.
 
-#### [day4#break-even-use] At 87% use, a year pays back four times in five
+**As is:** 53%, with a median of SAR +0.02 m. **With the templates for individual applicants fixed:** 91%.
 
-*Lab 4.1, step 4*
+#### [day4#break-even-use] How much use would make a year pay back four times in five?
+
+*The other lever*
 
 - **77%** decisions drafted by the assistant now
 - **76%** use at which a year pays back half the time
@@ -113,14 +117,14 @@ Figure: 20,000 simulated years. As is: median SAR +0.02 m, P(break even) 53%. Te
 
 > **A lever, not a forecast.** The committee can set a use target and buy a known chance of paying back.
 
-#### [day4#dvr] National standards ask for payback and return on investment; give them as distributions
+#### [day4#dvr] National standards ask whether a programme pays; answer with a distribution
 
 *National references*
 
-- **NDMO Data Value Realization.** By the National Data Management Office (NDMO). Each data use case documented with its projected payback period and return on investment.
+- **NDMO Data Value Realization.** By the National Data Management Office (NDMO). Each data use case documented with its projected payback period, the time until benefits cover the costs, and its return on investment, net value divided by costs.
 - **SDAIA AI Adoption Framework.** By the Saudi Data and Artificial Intelligence Authority (SDAIA). Link each initiative to measurable outputs such as work hours saved, and evaluate its return on investment.
 
-> **Two terms.** The payback period is the time until benefits cover the costs. Return on investment is net value divided by costs.
+> **Neither asks for a single number.** Give the typical value and the chance of paying back.
 
 #### [day4#check-value] What should you tell the committee?
 
@@ -169,11 +173,9 @@ Course map: Day 4 of 4, session 2 of 4
 
 - **The committee's question.** Keep the drafting assistant as it is, keep it with conditions, or stop it?
 
-> **In plain words.** Activity counts how much the tool is used. It can rise while decisions get no faster and no better.
-
 #### [day4#four-numbers] Four numbers bear on the decision
 
-*Lab 4.2, step 1*
+*The top of the screen*
 
 - **-10%** officer time per decision; target -40%
 - **+2.6** points of returns, individual applicants
@@ -182,29 +184,27 @@ Course map: Day 4 of 4, session 2 of 4
 
 > **One number each** for speed, quality, value and use. A point is one percentage point of the return rate.
 
-#### [day4#programme-view] One screen: the counterfactual line, the target, who pays, and the odds
+#### [day4#programme-view] What would the deputy chief executive look at first?
 
-*Lab 4.2, the screen*
+*One screen for the committee*
 
 Figure: Dashboard of four panels under four headline numbers: observed minutes per decision falling below a dashed line of estimated minutes without the drafting assistant from week 10 on; the effect at -10% with a short interval far from the -40% target and the -18% vendor claim; returns by group with individual applicants above zero in red; a histogram of net value centred on zero
 
-**Counterfactual:** what would have happened without the drafting assistant. The dashed line estimates it.
+**The dashed line** is the counterfactual: what would have happened without the drafting assistant, as we estimate it.
 
-#### [day4#counterfactual] Draw what would have happened, or the drift is credited to the programme
+#### [day4#counterfactual] Minutes fell from 58.7 to 47.4 over the year. Who gets the credit?
 
-*Lab 4.2, step 2*
+*Reading the first panel*
 
-- All offices fell from 58.7 to 47.4 minutes over the year.
-- Without the drafting assistant: 51.8 by weeks 49 to 52.
-- The drafting assistant's part: **4.5 minutes**; the rest is the case system maturing.
+- Without the drafting assistant: 51.8 minutes by weeks 49 to 52.
+- The drafting assistant's part: **4.5 minutes**.
+- The rest is drift, the change every office shared: the case system maturing.
 
-- **A line, not a sentence.** A trend chart without the counterfactual line invites the before-after reading the committee will make anyway.
-
-**Drift** is the change that every office shared, with or without the drafting assistant.
+- **Draw the line.** A trend chart without the counterfactual line credits the drift to the programme.
 
 #### [day4#view-rules] Four rules for the screen
 
-*Lab 4.2, steps 3 and 4*
+*Building the next one*
 
 - **Intervals next to targets.** The gap between promise and result is seen, not argued.
 - **Harm in a colour of its own.** A group whose interval lies entirely on the wrong side stands out.
@@ -250,7 +250,7 @@ Course map: Day 4 of 4, session 3 of 4
 
 #### [day4#flaw-catalogue] Seven flaws cover most impact reports, and you have met all of them
 
-*Lab 4.3, step 1*
+*A reading tool*
 
 | Flaw | What it does | Met on |
 | --- | --- | --- |
@@ -264,9 +264,9 @@ Course map: Day 4 of 4, session 3 of 4
 
 Use it to read a report: tag each claim with one or two flaws from this list.
 
-#### [day4#grades] Two claims partly hold; none holds as stated
+#### [day4#grades] How would you grade the vendor's seven claims?
 
-*Lab 4.3, step 2*
+*The vendor's report*
 
 | Claim | Main flaw | Grade |
 | --- | --- | --- |
@@ -278,11 +278,13 @@ Use it to read a report: tag each claim with one or two flaws from this list.
 | R6 · 43.5 against 58.7 minutes | selection | unsupported |
 | R7 · SAR 3.4 million a year | extrapolation | unsupported |
 
-**Partly:** the direction holds, but not the size or scope. **Unsupported:** the evidence cannot show the claim.
+**Supported:** the evidence shows the claim. **Partly:** the direction holds, but not the size or scope. **Unsupported:** the evidence cannot show the claim.
 
-#### [day4#rerun] Re-run from the data, both partly supported claims shrink
+**Two claims partly hold; none holds as stated.**
 
-*Lab 4.3, step 3*
+#### [day4#rerun] Re-run the two claims that partly hold: what is left of them?
+
+*From the data*
 
 - **R1 · speed.** Before-after in the pilot: -18%. Minus the change in offices without the drafting assistant: **-16%**, still in the pilot's first weeks. All offices over the year: about -10%.
 - **R4 · quality.** Manager, who knew: +0.8 points. Blind raters, who did not know: **+0.5**, on 40 decisions, at the edge of chance.
@@ -291,7 +293,7 @@ Use it to read a report: tag each claim with one or two flaws from this list.
 
 #### [day4#memo] The memo answers the question in its first sentence
 
-*Lab 4.3, step 4*
+*Writing the review down*
 
 1. The answer: the report does not support scaling immediately.
 2. The two re-run claims, with numbers.
@@ -337,21 +339,21 @@ Mark the seeded flaws in a vendor impact report, grade each claim, re-run two cl
 
 Course map: Day 4 of 4, session 4 of 4
 
-#### [day4#one-recommendation] One recommendation, with conditions the committee can check on a date
+#### [day4#one-recommendation] Stop, continue or scale: make one recommendation the committee can check
 
-*Lab 4.4, step 1*
+*The decision*
+
+**Continue** in the 21 offices, with three conditions
 
 1. Rewrite the templates for individual applicants within 8 weeks; confirm in the next blind review.
 2. Raise decisions drafted by the assistant from 77% to 87% by the end of next quarter.
 3. Decide on the last three offices at the next quarterly review, against both targets.
 
-**Continue** in the 21 offices, with three conditions
-
 > **In plain words.** One decision now, plus the dates and targets on which it is checked again.
 
 #### [day4#numbers-intervals] Every number in the brief carries its interval, and traces to a cell
 
-*Lab 4.4, step 2*
+*The evidence in the brief*
 
 - 5.9 minutes saved per decision (95% interval 5.4 to 6.7), about 10%.
 - 5.8 to 7.2 minutes across six reasonable specifications.
@@ -361,7 +363,9 @@ Course map: Day 4 of 4, session 4 of 4
 
 #### [day4#words-scale] Say probabilities in words from one fixed scale
 
-*Lab 4.4, step 3*
+*Uncertainty in plain words*
+
+**Scale:** almost certain 95%+, very likely 80%+, likely 60%+, about as likely as not 40%+, unlikely 20%+, very unlikely 5%+, almost certainly not below 5%.
 
 | Statement | Probability | In words |
 | --- | --- | --- |
@@ -371,13 +375,11 @@ Course map: Day 4 of 4, session 4 of 4
 | A year pays back as it is | 53% | about as likely as not |
 | The drafting assistant saves 40% of officer time | 0% | almost certainly not |
 
-Scale: almost certain 95%+, very likely 80%+, likely 60%+, about as likely as not 40%+, unlikely 20%+, very unlikely 5%+.
-
 > **Why it matters.** A fixed scale stops "likely" from meaning 55% in one paragraph and 90% in the next.
 
-#### [day4#three-minutes] Three minutes: recommendation, three numbers, how sure, conditions, the ask
+#### [day4#three-minutes] Three minutes with the committee: what comes after the recommendation?
 
-*Lab 4.4, steps 4 and 5*
+*The spoken version*
 
 1. **Recommend** first sentence
 2. **Three numbers** time, harm, money

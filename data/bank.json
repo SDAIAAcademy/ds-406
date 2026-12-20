@@ -6,7 +6,7 @@
     "code": "DS-406",
     "title": "Measuring the Impact of Data and AI Programmes",
     "lang": "en",
-    "version": "2027.2.2"
+    "version": "2027.3.0"
   },
   "questions": [
     {
@@ -55,7 +55,7 @@
       "explanation": "A speed measure must travel with a quality measure; returns by group show whether speed was bought with errors for one group.",
       "misconceptions": [
         "Treats use as speed: drafts count the tool's activity, not the time a decision takes",
-        "Relies on what officers feel, which runs well above what the logs show",
+        "Relies on what officers feel, not on what was logged",
         "Measures the citizen's wait twice and leaves quality out",
         ""
       ],
@@ -235,7 +235,7 @@
       "misconceptions": [
         "Answers a different population: the applicants the message moves, not all applicants texted",
         "",
-        "Keeps the selection bias of comparing applicants who chose to use the chatbot",
+        "The two groups already differed before anyone used the chatbot",
         "Treats take-up as the outcome, when the question is about incomplete applications"
       ],
       "lo": [
@@ -324,7 +324,7 @@
       "misconceptions": [
         "Blames the sample size, when the bias stays however many offices adopt",
         "",
-        "Treats the novelty peak as the main problem, which inflates the effect less than selection here",
+        "Treats the strong first weeks as the main problem, which inflate the effect less than selection here",
         "Thinks the survey is the issue, when this comparison uses logs"
       ],
       "lo": [
@@ -344,7 +344,7 @@
       "options": [
         "Every office not in the week-26 wave",
         "Every office that adopted before week 30",
-        "Offices not yet treated, nor training, in week 30",
+        "The week-40 wave and the three not-yet offices",
         "Only the three offices never treated in the year"
       ],
       "correct": [
@@ -430,7 +430,7 @@
     {
       "id": "review-day3-q1",
       "type": "single",
-      "prompt": "The drafting assistant saved about 7.8 minutes a decision in its first eight weeks and about 6 afterwards. The vendor measured the pilot's first six weeks. Which effect should a value case for next year use?",
+      "prompt": "The drafting assistant saved about 7.8 minutes a decision in its first eight weeks and about 6 afterwards. The vendor measured weeks 12 to 17 of the pilot, inside those first eight weeks. Which effect should a value case for next year use?",
       "options": [
         "7.8 minutes, what the drafting assistant can do",
         "About 6 minutes, the effect after the first weeks",
