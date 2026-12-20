@@ -10,7 +10,7 @@ The drafting assistant is a proven success and should be scaled to every office 
 
 - R1 · **18% faster decisions.** In the five pilot offices, officer minutes per
   decision fell from 53.1 in weeks 1 to 9 to 43.5 in weeks 12 to 17,
-  the first six weeks after go-live.
+  from the third week after go-live.
 - R2 · **Officers save 21 minutes per decision.** In our survey, officers in the pilot
   offices reported saving 21 minutes per decision on average.
 - R3 · **Strong adoption.** Officers in the pilot offices generated 10,284 drafts in their

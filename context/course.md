@@ -1,7 +1,7 @@
 ---
 course: "Measuring the Impact of Data and AI Programmes"
 code: "DS-406"
-version: "2027.3.1"
+version: "2027.4.0"
 scope: "course"
 language: "en"
 view: "trainee"

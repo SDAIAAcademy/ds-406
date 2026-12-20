@@ -1,7 +1,7 @@
 ---
 course: "Measuring the Impact of Data and AI Programmes"
 code: "DS-406"
-version: "2027.3.1"
+version: "2027.4.0"
 language: "en"
 view: "trainee"
 source: "https://sdaiaacademy.github.io/ds-406/index.html"
@@ -19,7 +19,7 @@ Participants evaluate three programmes of a fictional municipal services authori
 
 **Who it is for:** Specialists. Data scientists who have completed the level 300 core and practicum, or can show equivalent work: an analysis they led from question to recommendation and defended.
 
-**Format:** Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
+**Format:** Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 
 ## The case study
 
@@ -211,4 +211,4 @@ An impact evaluation and value case for one of three synthetic programmes, or an
 
 SDAIA Academy · Data Science Track · Measuring the Impact of Data and AI Programmes
 
-Course version 2027.3.1 · engine 1.1.2 · built 2026-12-20 · commit e180364
+Course version 2027.4.0 · engine 1.1.2 · built 2026-12-20 · commit 436f57a
