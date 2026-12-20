@@ -1,10 +1,10 @@
 {
   "v": 1,
-  "engine": "1.1.1",
+  "engine": "1.1.2",
   "build": {
-    "at": "2026-12-20T01:52:48Z",
-    "version": "2027.3.0",
-    "commit": "408fcbf"
+    "at": "2026-12-20T09:44:28Z",
+    "version": "2027.3.1",
+    "commit": "e180364"
   },
   "lang": "en",
   "dir": "ltr",
@@ -546,7 +546,7 @@
       "n": 17,
       "session": 2,
       "title": "The simple comparison says -0.46 days. What went wrong?",
-      "text": "One simulated trial, with a true effect of -0.7 days The simple comparison says -0.46 days. What went wrong? -0.46 days, office-weeks with the data-sharing platform minus office-weeks without Treated weeks are later weeks. The summer season falls in the middle of the rollout and inflates waits in treated and untreated weeks unevenly. Week effects remove what each week did to every office; office effects remove each office's usual level. -0.66 days, with office and week effects (standard error 0.19)",
+      "text": "One simulated trial, with a true effect of -0.7 days The simple comparison says -0.46 days. What went wrong? -0.46 days, office-weeks with the data-sharing platform minus office-weeks without Slower offices have more weeks with the data-sharing platform. The draw fell that way, and that alone hides about 0.25 days of the effect. Office effects remove each office's usual level. Week effects remove what each week did to every office: treated weeks are later weeks. -0.66 days, with office and week effects (standard error 0.19)",
       "href": "../slides/day2.html#time-entangled"
     },
     {
@@ -843,7 +843,7 @@
       "n": 9,
       "session": 1,
       "title": "Three comparisons, one truth",
-      "text": "Side by side Three comparisons, one truth Comparison Estimate Truth Bias Source Adopters against non-adopters, weeks 27-30 -13.3 -7.8 -5.6 selection Pilot before-after, weeks 12-17 -9.5 -9.0 -0.6 shared drift Before-after minus the untreated offices' change -8.3 -9.0 +0.7 noise Hold two things fixed: each office's own level, and each week's shared change.",
+      "text": "Side by side Three comparisons, one truth Comparison Estimate Truth Bias Source Adopters against non-adopters, weeks 27-30 -13.3 -7.8 -5.6 selection Pilot before-after, weeks 12-17 -9.5 -9.0 -0.6 shared drift Before-after minus the untreated offices' change -8.3 -9.0 +0.7 mostly weighting Hold two things fixed: each office's own level, and each week's shared change.",
       "href": "../slides/day3.html#two-biases"
     },
     {
@@ -942,7 +942,7 @@
       "n": 20,
       "session": 2,
       "title": "Four choices sit behind the one number the committee hears",
-      "text": "What the rollout forces you to decide Four choices sit behind the one number the committee hears Choice Answer for the drafting assistant Why Controls offices not yet treated, nor training more offices than never-treated alone Base window four weeks before the training week training slowed officers down Horizon only weeks with untreated controls left from week 39, only the three not-yet offices remain Weights waves by their size the committee decides for all offices Write them down before you run it. Each one changes the number.",
+      "text": "What the rollout forces you to decide Four choices sit behind the one number the committee hears Choice Answer for the drafting assistant Why Controls offices not yet treated, nor training more offices than never-treated alone Base window four weeks before the training week training slowed officers down Horizon only weeks with untreated controls left from week 39, only the three not-yet offices remain Weights each office-week after go-live once the average over the rollout so far Write them down before you run it. Each one changes the number.",
       "href": "../slides/day3.html#rollout-choices"
     },
     {
@@ -969,7 +969,7 @@
       "n": 23,
       "session": 2,
       "title": "The drafting assistant's phased rollout, read for the committee",
-      "text": "Lab 3.2 · 25 min The drafting assistant's phased rollout, read for the committee Apply the staggered estimator to the drafting assistant's four waves: audit one wave by hand, aggregate by wave size with a bootstrap interval, read the event study, and write the result in three sentences. Open in Colab The training week and the base window 4 min One wave by hand, to audit the helper 6 min All waves, weighted by size, with a bootstrap interval 6 min The event study: anticipation, peak and fade 6 min Fixed effects for contrast, and the result in three sentences 3 min ✱ Stretch: Offices never treated in the window as the only controls",
+      "text": "Lab 3.2 · 25 min The drafting assistant's phased rollout, read for the committee Apply the staggered estimator to the drafting assistant's four waves: audit one wave by hand, aggregate all waves with a bootstrap interval, read the event study, and write the result in three sentences. Open in Colab The training week and the base window 4 min One wave by hand, to audit the helper 6 min All waves, each office-week counted once, with a bootstrap interval 6 min The event study: anticipation, peak and fade 6 min Fixed effects for contrast, and the result in three sentences 3 min ✱ Stretch: Offices never treated in the window as the only controls",
       "href": "../slides/day3.html#lab-3-2"
     },
     {
@@ -1257,7 +1257,7 @@
       "n": 14,
       "session": 2,
       "title": "The vendor's dashboard showed activity; none of it answers the decision",
-      "text": "What the committee saw before The vendor's dashboard showed activity; none of it answers the decision Drafts generated: rises whatever happens to decisions. Logins and satisfaction: from volunteers. Minutes saved, as officers reported them: more than twice what the logs show. The committee's question Keep the drafting assistant as it is, keep it with conditions, or stop it?",
+      "text": "What the committee saw before The vendor's dashboard showed activity; none of it answers the decision Drafts generated: rises whatever happens to decisions. Logins: activity again. Satisfaction: from volunteers. Minutes saved, as officers reported them: more than twice what the logs show. The committee's question Keep the drafting assistant as it is, keep it with conditions, or stop it?",
       "href": "../slides/day4.html#vendor-dashboard"
     },
     {
@@ -1419,7 +1419,7 @@
       "n": 32,
       "session": 4,
       "title": "Three minutes with the committee: what comes after the recommendation?",
-      "text": "The spoken version Three minutes with the committee: what comes after the recommendation? Recommend first sentence → Three numbers time, harm, money → How sure in words → Conditions with dates → The ask what to decide today About 130 words a minute: at most 390 words. The model script has 307.",
+      "text": "The spoken version Three minutes with the committee: what comes after the recommendation? Recommend first sentence → Three numbers time, harm, money → How sure in words → Conditions with dates → The ask what to decide today About 130 words a minute: at most 390 words. The model script has 306.",
       "href": "../slides/day4.html#three-minutes"
     },
     {

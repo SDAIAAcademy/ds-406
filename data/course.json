@@ -1,10 +1,10 @@
 {
   "v": 1,
-  "engine": "1.1.1",
+  "engine": "1.1.2",
   "build": {
-    "at": "2026-12-20T01:52:48Z",
-    "version": "2027.3.0",
-    "commit": "408fcbf"
+    "at": "2026-12-20T09:44:28Z",
+    "version": "2027.3.1",
+    "commit": "e180364"
   },
   "lang": "en",
   "dir": "ltr",
@@ -15,7 +15,7 @@
   "course": {
     "id": "ds-406",
     "code": "DS-406",
-    "version": "2027.3.0",
+    "version": "2027.3.1",
     "title": "Measuring the Impact of Data and AI Programmes",
     "tagline": "Show whether a data or AI programme worked, how sure you are, and what to do next",
     "description": "Participants evaluate three programmes of a fictional municipal services authority (the case organisation): a drafting assistant rolled out in phases to 24 permit offices, a citizen service chatbot and a data-sharing platform. They turn claims into outcome measures, design a trial for a rollout still to come, estimate the effect of one that has happened while correcting for the keenest offices adopting first, carry the uncertainty into a value case, and brief a panel playing the executive committee on whether to stop, continue or scale. DS-302 and DS-303 teach the methods; this course applies them to programmes.",
@@ -532,7 +532,7 @@
             "lab": {
               "id": "3.2",
               "title": "The drafting assistant's phased rollout, read for the committee",
-              "summary": "Apply the staggered estimator to the drafting assistant's four waves: audit one wave by hand, aggregate by wave size with a bootstrap interval, read the event study, and write the result in three sentences.",
+              "summary": "Apply the staggered estimator to the drafting assistant's four waves: audit one wave by hand, aggregate all waves with a bootstrap interval, read the event study, and write the result in three sentences.",
               "minutes": 25,
               "href": "../labs/D3_2_staggered_rollout.ipynb",
               "steps": [
@@ -545,7 +545,7 @@
                   "minutes": 6
                 },
                 {
-                  "text": "All waves, weighted by size, with a bootstrap interval",
+                  "text": "All waves, each office-week counted once, with a bootstrap interval",
                   "minutes": 6
                 },
                 {

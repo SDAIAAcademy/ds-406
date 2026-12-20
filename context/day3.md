@@ -1,7 +1,7 @@
 ---
 course: "Measuring the Impact of Data and AI Programmes"
 code: "DS-406"
-version: "2027.3.0"
+version: "2027.3.1"
 deck: "day3"
 day: 3
 language: "en"
@@ -105,7 +105,7 @@ Course map: Day 3 of 4, session 1 of 4
 | --- | --- | --- | --- | --- |
 | Adopters against non-adopters, weeks 27-30 | -13.3 | -7.8 | -5.6 | selection |
 | Pilot before-after, weeks 12-17 | -9.5 | -9.0 | -0.6 | shared drift |
-| Before-after minus the untreated offices' change | -8.3 | -9.0 | +0.7 | noise |
+| Before-after minus the untreated offices' change | -8.3 | -9.0 | +0.7 | mostly weighting |
 
 > **Hold two things fixed:** each office's own level, and each week's shared change.
 
@@ -230,7 +230,7 @@ Figure: Minutes per decision by weeks since go-live, 95% band from resampling of
 | Controls | offices not yet treated, nor training | more offices than never-treated alone |
 | Base window | four weeks before the training week | training slowed officers down |
 | Horizon | only weeks with untreated controls left | from week 39, only the three not-yet offices remain |
-| Weights | waves by their size | the committee decides for all offices |
+| Weights | each office-week after go-live once | the average over the rollout so far |
 
 > **Write them down before you run it.** Each one changes the number.
 
@@ -257,13 +257,13 @@ Figure: Minutes per decision by weeks since go-live, 95% band from resampling of
 
 Lab 3.2 · 25 min
 
-Apply the staggered estimator to the drafting assistant's four waves: audit one wave by hand, aggregate by wave size with a bootstrap interval, read the event study, and write the result in three sentences.
+Apply the staggered estimator to the drafting assistant's four waves: audit one wave by hand, aggregate all waves with a bootstrap interval, read the event study, and write the result in three sentences.
 
 [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-406/blob/main/labs/D3_2_staggered_rollout.ipynb)
 
 - [ ] The training week and the base window (4 min)
 - [ ] One wave by hand, to audit the helper (6 min)
-- [ ] All waves, weighted by size, with a bootstrap interval (6 min)
+- [ ] All waves, each office-week counted once, with a bootstrap interval (6 min)
 - [ ] The event study: anticipation, peak and fade (6 min)
 - [ ] Fixed effects for contrast, and the result in three sentences (3 min)
 - [ ] ✱ Stretch: Offices never treated in the window as the only controls

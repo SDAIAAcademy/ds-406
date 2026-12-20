@@ -1,7 +1,7 @@
 ---
 course: "Measuring the Impact of Data and AI Programmes"
 code: "DS-406"
-version: "2027.3.0"
+version: "2027.3.1"
 deck: "day2"
 day: 2
 language: "en"
@@ -201,9 +201,9 @@ Course map: Day 2 of 4, session 2 of 4
 
 **-0.46** days, office-weeks with the data-sharing platform minus office-weeks without
 
-**Treated weeks are later weeks.** The summer season falls in the middle of the rollout and inflates waits in treated and untreated weeks unevenly.
+**Slower offices have more weeks with the data-sharing platform.** The draw fell that way, and that alone hides about 0.25 days of the effect.
 
-**Week effects** remove what each week did to every office; office effects remove each office's usual level.
+**Office effects** remove each office's usual level. **Week effects** remove what each week did to every office: treated weeks are later weeks.
 
 **-0.66** days, with office and week effects (standard error 0.19)
 

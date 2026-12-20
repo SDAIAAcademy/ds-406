@@ -1,7 +1,7 @@
 ---
 course: "Measuring the Impact of Data and AI Programmes"
 code: "DS-406"
-version: "2027.3.0"
+version: "2027.3.1"
 deck: "day4"
 day: 4
 language: "en"
@@ -168,7 +168,7 @@ Course map: Day 4 of 4, session 2 of 4
 *What the committee saw before*
 
 - Drafts generated: rises whatever happens to decisions.
-- Logins and satisfaction: from volunteers.
+- Logins: activity again. Satisfaction: from volunteers.
 - Minutes saved, as officers reported them: more than twice what the logs show.
 
 - **The committee's question.** Keep the drafting assistant as it is, keep it with conditions, or stop it?
@@ -387,7 +387,7 @@ Course map: Day 4 of 4, session 4 of 4
 4. **Conditions** with dates
 5. **The ask** what to decide today
 
-About 130 words a minute: at most 390 words. The model script has 307.
+About 130 words a minute: at most 390 words. The model script has 306.
 
 #### [day4#capstone-brief] Pick one programme, fix the plan, then receive the data
 
