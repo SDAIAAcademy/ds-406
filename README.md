@@ -9,7 +9,7 @@ Show whether a data or AI programme worked, how sure you are, and what to do nex
 
 Participants evaluate three programmes of a fictional municipal services authority (the case organisation): a drafting assistant rolled out in phases to 24 permit offices, a citizen service chatbot and a data-sharing platform. They turn claims into outcome measures, design a trial for a rollout still to come, estimate the effect of one that has happened while correcting for the keenest offices adopting first, carry the uncertainty into a value case, and brief a panel playing the executive committee on whether to stop, continue or scale. DS-302 and DS-303 teach the methods; this course applies them to programmes.
 
-**Format:** Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
+**Format:** Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 
 **Course page:** https://sdaiaacademy.github.io/ds-406/
 <!-- /academy:title -->
@@ -58,7 +58,7 @@ Four teaching days of four sessions, then a capstone day. Each session is about 
 | 3 | What did the last rollout do? | the naive comparison, a staggered estimate with an event study, effects by group, a sensitivity table |
 | 4 | Stop, continue or scale? | a value case as a distribution, a one-screen view, a graded report review, a two-page brief |
 
-AI policy: AI-off for the supervised check and the Day 1 logic model; an AI tutor may explain estimators in the labs but does not choose the design; AI-full in the capstone, which is presented and defended live.
+AI policy: AI-off for the Day 1 logic model; an AI tutor may explain estimators in the labs but does not choose the design; AI-full in the capstone, which is presented and defended live.
 
 Measuring officers and applicants is processing personal data: the labs report aggregates only, and the measurement plan of Day 2 includes purpose, minimisation and retention terms and the notice given to staff whose work is measured.
 
@@ -101,11 +101,14 @@ Rubric: design 25, analysis 25, value case 15, communication 25, reproducibility
 
 | Part | Weight |
 |---|---:|
-| Supervised check of design and inference fundamentals, without AI assistance | 20% |
-| Capstone, scored on the rubric above | 60% |
-| Live briefing before a panel playing the executive committee | 20% |
+| Capstone, scored on the rubric above | 75% |
+| Live briefing before a panel playing the executive committee | 25% |
 
 Passing needs 70% overall and at least 60% on the capstone rubric. The measurement plan is time-stamped before the capstone data are released, and in the briefing the participant re-runs one estimate the panel selects. Completion with assessed work earns the certificate.
+
+## Before Day 1
+
+Revise three topics the course assumes: experiments and power calculation by simulation (DS-302), difference-in-differences (DS-303), and reading an event-study plot. Run `labs/00_setup_check.ipynb` once. Then try some questions on the [practice page](https://sdaiaacademy.github.io/ds-406/practice.html) as a self-check: no marks.
 
 ## Prerequisites
 

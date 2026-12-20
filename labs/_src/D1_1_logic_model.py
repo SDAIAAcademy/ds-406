@@ -12,7 +12,7 @@
 # which unit, which outcome, compared with what, over how long. Then you mark which claims the data
 # the authority (the case organisation) already holds can test.
 #
-# **AI policy: AI-off.** The logic model is assessed without AI assistance; write it yourself.
+# **AI policy: AI-off.** Write the logic model yourself, without an assistant.
 #
 # **Reference state.** `data/drafting_charter.md` and the list of available data at its end. Nothing
 # from another lab.

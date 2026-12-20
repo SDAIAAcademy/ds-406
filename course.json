@@ -3,7 +3,7 @@
   "engine": "1",
   "id": "ds-406",
   "code": "DS-406",
-  "version": "2027.3.1",
+  "version": "2027.4.0",
   "lang": "en",
   "title": {
     "en": "Measuring the Impact of Data and AI Programmes",
@@ -71,7 +71,7 @@
     "summary": "The case organisation is a fictional municipal services authority (هيئة للخدمات البلدية) with 24 permit offices and three programmes: a permit-decision drafting assistant rolled out in phases with five volunteer offices first; a citizen service chatbot tested with a randomised text-message encouragement; and a data-sharing platform still to be rolled out. Participants work as its head of programme evaluation on a synthetic 52-week panel of 24 offices and three applicant groups, generated with a fixed seed, with planted selection into adoption, a fading effect, spillover to neighbouring offices and harm to one applicant group, so every estimate can be checked against the truth."
   },
   "format": "intensive",
-  "format_note": "Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task",
+  "format_note": "Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task",
   "hours": {
     "instruction": 6,
     "lab": 7,

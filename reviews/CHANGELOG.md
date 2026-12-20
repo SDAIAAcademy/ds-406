@@ -1,5 +1,13 @@
 # Changes
 
+## 2027.4.0 (2026-12-20)
+
+The course promises only what it has, and one error in the vendor's report is corrected. No topic, outcome, answer key or measured figure changes.
+
+- Removed: the supervised check, which had no paper in the course. Its 20% of the marks goes to the other two parts in proportion: the capstone rubric is now 75% (was 60%) and the live briefing 25% (was 20%). The points inside the rubric are unchanged, and so is passing: 70% overall and at least 60% on the capstone rubric. AI stays off for the Day 1 logic model; Lab 1.1 and its notes now say "write it yourself" instead of "assessed".
+- Replaced: "guided pre-work", which had no file, with a short list in the README of what to revise before Day 1.
+- Corrected: claim R1 of the vendor's report called weeks 12 to 17 "the first six weeks after go-live". The pilot went live in week 10, so the report now says "from the third week after go-live". The trainer note of `grades` that explained the slip is removed. The flaws and grades of Lab 4.3 are unchanged.
+
 ## 2027.3.1 (2026-12-20)
 
 Source: a check of every figure against the labs' full-mode runs. The data, lab computations, results, answer keys and outcomes are unchanged.
