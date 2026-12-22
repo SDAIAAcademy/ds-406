@@ -106,6 +106,8 @@ Rubric: design 25, analysis 25, value case 15, communication 25, reproducibility
 
 Passing needs 70% overall and at least 60% on the capstone rubric. The measurement plan is time-stamped before the capstone data are released, and in the briefing the participant re-runs one estimate the panel selects. Completion with assessed work earns the certificate.
 
+**Follow-up task.** Within four weeks of the capstone day, choose a data or AI programme at your organisation whose rollout has not started and write its measurement plan in the form of Lab 2.4: the primary outcome, the analysis, the stopping rule, the result that would change the decision, the data terms and the notice to staff. Fingerprint the plan. Remove names and restricted details first, then send the trainer the plan with its fingerprint and date. The trainer reviews it.
+
 ## Before Day 1
 
 Revise three topics the course assumes: experiments and power calculation by simulation (DS-302), difference-in-differences (DS-303), and reading an event-study plot. Run `labs/00_setup_check.ipynb` once. Then try some questions on the [practice page](https://sdaiaacademy.github.io/ds-406/practice.html) as a self-check: no marks.

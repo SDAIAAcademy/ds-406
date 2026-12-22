@@ -38,7 +38,7 @@ was planted and why.
 | 3.4 | fade +1.82 (1.44 to 2.14); spillover -1.53 (se 0.62); spillover-corrected -7.15; sensitivity rows from -5.8 to -7.8 |
 | 4.1 | 140,511 decisions; use 77%; fixed cost SAR 1.63 m; net median SAR +0.02 m (90%: -0.43 to +0.50 m); P(break even) 53%, 91% with templates fixed; use for 50%: 76%, for 80%: 87% |
 | 4.2 | -10% against -40%; individual +2.6 points; 53%; 77%; weeks 49 to 52: observed 47.4, without the drafting assistant 51.8 |
-| 4.3 | main flaws R1 before-after, R2 self-report, R3 activity, R4 unblinded, R5 self-report, R6 selection, R7 extrapolation; R1 and R4 partly, the rest unsupported; R1 re-run -16%; R4 blind +0.5 |
+| 4.3 | main flaws R1 before-after, R2 self-report, R3 activity, R4 unblinded, R5 self-report, R6 selection, R7 extrapolation; R1 and R4 partly, the rest unsupported; R1 re-run -16%; R4 blind +0.5. R6 is not "partly": it gives no figure from before the launch, 6.9 of its 15.2 minutes are the pilot offices' head start, and the 8.3 that remain are the R1 re-run again |
 | 4.4 | recommendation: continue with conditions; three-minute script 306 words |
 
 Why the main Day 3 interval misses the truth: the planted spillover improves the not-yet offices

@@ -1,5 +1,10 @@
 # Changes
 
+## 2027.5.0 (2026-12-22)
+
+- Added: one explanation of why claim R6 of the vendor's report is "unsupported" while R1 is "partly", in the first checkpoint answer of Lab 4.3, the trainer notes of `grades` and the answer key. R6 gives no figure from before the launch; 6.9 of its 15.2 minutes are a head start, and the 8.3 that remain are the R1 re-run again. The grades do not change.
+- Changed: the tracked follow-up task now says what to hand in, to whom and by when: the measurement plan of one programme at the participant's organisation, in the form of Lab 2.4, sent to the trainer within four weeks of the capstone day. It is in the README and on the closing slide, where it replaces two lines that asked for nearly the same thing. No topic, dataset, outcome or lab result changes.
+
 ## 2027.4.0 (2026-12-20)
 
 The course promises only what it has, and one error in the vendor's report is corrected. No topic, outcome, answer key or measured figure changes.

@@ -219,7 +219,9 @@ U.check(n_words <= 200, "the memo fits in 200 words")
 #
 # 1. Why is R1 "partly" and R6 "unsupported"? <details><summary>Answer</summary>R1's direction holds
 #    once drift is removed; R6 compares the pilot offices with offices that were already about 7 minutes slower, so it
-#    cannot separate the drafting assistant from that head start.</details>
+#    cannot separate the drafting assistant from that head start. Our data can: of R6's 15.2 minutes, 6.9 were there
+#    before the launch and 8.3 remain. But R6 gives no figure from before the launch, and those 8.3 minutes are the
+#    R1 re-run again, not new evidence for R6.</details>
 # 2. Why does the manager's rating gap not count? <details><summary>Answer</summary>The manager knew
 #    which letters the drafting assistant drafted; expectation enters the score.</details>
 # 3. What should a memo on a report lead with? <details><summary>Answer</summary>The answer to the
