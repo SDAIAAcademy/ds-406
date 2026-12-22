@@ -1,7 +1,7 @@
 ---
 course: "Measuring the Impact of Data and AI Programmes"
 code: "DS-406"
-version: "2027.4.0"
+version: "2027.5.0"
 deck: "capstone"
 day: 5
 language: "en"
@@ -106,9 +106,9 @@ Rehearse once aloud, open your repository on this screen, run your main estimate
 
 *After the course*
 
-- **Your next real programme:** write its measurement plan before its rollout starts, and fingerprint it
+- **Follow-up task, within four weeks:** write the measurement plan of one programme at your organisation before its rollout starts, as in Lab 2.4
+- **Send the trainer** the plan with its fingerprint and date, without names or restricted details; the trainer reviews it
 - **Your repository stays yours:** it is the template for the quarterly review
-- **The follow-up task:** one evaluation plan for a programme at your organisation, reviewed by the trainer
 
 #### [capstone#thanks] Thank you
 

@@ -1,7 +1,7 @@
 ---
 course: "Measuring the Impact of Data and AI Programmes"
 code: "DS-406"
-version: "2027.4.0"
+version: "2027.5.0"
 language: "en"
 view: "trainee"
 source: "https://sdaiaacademy.github.io/ds-406/index.html"
@@ -211,4 +211,4 @@ An impact evaluation and value case for one of three synthetic programmes, or an
 
 SDAIA Academy · Data Science Track · Measuring the Impact of Data and AI Programmes
 
-Course version 2027.4.0 · engine 1.1.2 · built 2026-12-20 · commit 436f57a
+Course version 2027.5.0 · engine 1.1.2 · built 2026-12-22 · commit c2a811a

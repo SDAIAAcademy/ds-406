@@ -2,16 +2,16 @@
   "v": 1,
   "engine": "1.1.2",
   "build": {
-    "at": "2026-12-20T13:37:48Z",
-    "version": "2027.4.0",
-    "commit": "436f57a"
+    "at": "2026-12-22T13:13:39Z",
+    "version": "2027.5.0",
+    "commit": "c2a811a"
   },
   "lang": "en",
   "dir": "ltr",
   "totals": {
     "decks": 5,
     "slides": 173,
-    "words": 11462,
+    "words": 11473,
     "notes": 156,
     "notes_ratio": 0.9,
     "activities": 19,
@@ -881,7 +881,7 @@
       "label": "Capstone",
       "title": "Capstone: the impact briefing",
       "slides": 11,
-      "words": 394,
+      "words": 405,
       "notes": 10,
       "notes_ratio": 0.91,
       "activities": 0,
