@@ -1,5 +1,11 @@
 # Changes
 
+## 2027.5.1 (2026-12-24)
+
+No slide, lab, data, outcome or question changed.
+
+- The audience line now opens with "Practitioners", the word the Academy uses for people who do, or are training to do, the hands-on work of a field. It said "Specialists". Who the course is for has not changed.
+
 ## 2027.5.0 (2026-12-22)
 
 - Added: one explanation of why claim R6 of the vendor's report is "unsupported" while R1 is "partly", in the first checkpoint answer of Lab 4.3, the trainer notes of `grades` and the answer key. R6 gives no figure from before the launch; 6.9 of its 15.2 minutes are a head start, and the 8.3 that remain are the R1 re-run again. The grades do not change.
