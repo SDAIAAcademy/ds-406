@@ -1,7 +1,7 @@
 ---
 course: "Measuring the Impact of Data and AI Programmes"
 code: "DS-406"
-version: "2027.5.1"
+version: "2027.5.2"
 deck: "day3"
 day: 3
 language: "en"
